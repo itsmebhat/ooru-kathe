@@ -14,6 +14,7 @@ Full workflow and rules live in the `ooru-kathe-reel-builder` skill; this folder
 | `mix.py` | `nomusic`, `ig <music>`, `yt` (ambient), `song` mixes with SFX + zoom punches |
 | `cover.py` | Cover image |
 | `frames.py` | One frame per scene, to check before sending |
+| `remotion-intro/` | Optional animated title/chips overlay (Remotion, free for individuals). `sh remotion-intro/render.sh props.json t.mov`, then `sh remotion-intro/overlay.sh reel.mp4 t.mov <start_sec> out.mp4`. First run: `npm install` inside the folder. Props: `{lines:[{t,size,color}], chips:[], seconds}`. Overlay lies on top of the reel, so leave that scene's own title blank (TT("")) to avoid a double title. |
 | `sfx/`, `music/ambient.py`, `fonts/` | Assets |
 
 Not included: the Oppenheimer music (copyrighted, too big). Ask Praveen for the track if he wants that version.
