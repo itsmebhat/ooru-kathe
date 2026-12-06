@@ -10,6 +10,7 @@ Your surname and your Bari: same or different? 👇
 Send this to your family WhatsApp group 📲
 Follow @oorukathe for more ooru kathegalu ❤️
 Sources: Dr. Ravindra Mundkur (TuLu Research blog), Indira Hegde's compilation as cited there. Customs vary by family. AI images marked Illustration. Inscription photos are representative, not the actual stones. Photo credits on screen.
+📸 Photo credits: Anoop Soorinje, @anoop_soorinje, Beauty of Tulunad, @biruva_heritage, daijiworld.com, Mohana Bangera | Snapshots, KshitizBathwal (Wikimedia, CC BY-SA 4.0), Al Jazeera (Wikimedia, CC BY-SA 2.0), Tulu Aksharamale (Wikimedia, CC0). Other photos are from the web, representative only. Credit owners, tell us to add or remove.
 #Bari #Tulunadu #Mangaluru #Udupi #Kudla
 Bari system Tulunadu clan surname Bangera Salian Kotian Puthran Kundar Billava Mogaveera Koraga Tulu history
 
