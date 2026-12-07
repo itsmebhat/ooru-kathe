@@ -21,5 +21,5 @@ Title: Does Tulu really have no script? Tulu Tigalari #shorts
 Can you write your name in Tulu script? Drop it below 👇
 
 ## Status
-- Not shared yet (waiting for "share").
+- Ready. Praveen said (7 Dec): when he says "upload tulu script", post straight away to IG, FB and YouTube Shorts, no questions. Then write links here.
 - TODO: voice says "5,000+ manuscripts at Krishnamatta", "since 1250", "Dharmasthala 500+" (kept as recorded, unverified, see research.md). "Tulu is Official Now" poster at the end is unverified.
