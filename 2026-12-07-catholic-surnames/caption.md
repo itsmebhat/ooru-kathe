@@ -1,26 +1,30 @@
-# DATE-place
+# Catholic surnames caption
 
-- Instagram: (link after posting)
-- Posted: 
-- Facebook: 
-- YouTube: 
+Some D'Souzas were once Kamats… and your surname may be Portuguese 🐺
 
-## Instagram / Facebook caption
+⛪ One community history says new Catholics were often given the name of the priest or godparent
+🐺 Lobo = wolf, Coelho = rabbit, Pereira = pear tree
+👨 Fernandes = son of Fernando, Rodrigues = son of Rodrigo
+📜 "de Sousa" (of Sousa) later became D'Souza as records changed the spelling
 
-Hook line with emoji
-
-2-4 short story lines
-
-This or that? 👇
-Send this to someone from PLACE 📲
-
+Does your surname mean something? Drop it below 👇
+Send this to your Mangalorean Catholic family group 📲
 Follow @oorukathe for more ooru kathegalu ❤️
 
-#Place #Mangaluru #Kudla
-plain search keywords without hash
+Sources: Portuguese surname meanings; community history (as told locally). Maps: Livro das cidades, portos e fortalezas da conquista da India Oriental (c. 1700) and a 1500s Portuguese map of Mangalor. AI images marked "Illustration". Goa churches shown as representative.
 
-## YouTube Shorts title and description
-Title: 
-Description (keep #shorts here):
+#MangaloreanCatholic #Mangaluru #Kudla #Surnames #Tulunadu
 
-## Location tag
+Mangalorean Catholic surnames meaning D'Souza Lobo Coelho Pereira Fernandes Rodrigues Portuguese Kudla history
+
+## Pinned comment
+Does your surname mean something? Tell us below 👇
+
+## YouTube title
+D'Souza, Lobo, Pereira: what Mangalorean Catholic surnames mean #shorts
+
+## Status
+- Final = NO_MUSIC, 71.9 s, 31 scenes. Not posted.
+- TODO: photo creators unknown (church photos from the web); maps credited by title only.
+- TODO: "some D'Souzas were once Kamats" rests on the earlier Catholic reel; add source if asked.
+- Minor: on "Fernandes / Rodrigues" and "How did we get it?" scenes the title sits close to the photo top.
