@@ -38,6 +38,8 @@ Before planning the renovation, a deva prashne (Ashtamangala) was held at the te
 
 Following the prashne, the doshas it revealed were removed through ritual, and **navaka kalashabhisheka, shatarudrabhisheka**, aradhana, pooja, dana and santarpane were performed under the guidance of the Agama scholar **the late Sri K. P. Ramakrishna Tantri (Kalu Tantri)**.
 
+**Temple tradition:** apart from the booklet, the temple's own tradition also speaks of a **Kharasura pratishthe**, that the linga here was installed by Kharasura. This is a belief handed down in the temple, not something recorded in the 1974 booklet.
+
 ### Shramadana at the temple tank
 To the north-east of the temple is a medium-sized **laterite tank**, which had become half-filled with silt. For **one month, day and night**, the villagers worked together through shramadana and removed about **10,000 cubic feet of mud**. In 1974, the tank still needed repair.
 
@@ -90,6 +92,8 @@ More than fifty years after this appeal, the Jeernodhara of Sri Mahalingeshwara 
 - ಅದು ಓರ್ವ ರಾಜನ ಆಡಳಿತಕ್ಕೆ ಬಂದ ನಂತರ, ಉದ್ಭವಲಿಂಗ ಬಹಳ ಸಣ್ಣದಿದ್ದ ಕಾರಣ **ಲಿಂಗ ಪ್ರತಿಷ್ಠೆ** ಮಾಡಲಾಯಿತು.
 
 ಪ್ರಶ್ನೆಯಲ್ಲಿ ತೋರಿಬಂದ ದೋಷಗಳನ್ನು ಮಾಂತ್ರಿಕ ರೀತಿಯಿಂದ ನಿವಾರಿಸಿ, ಕಲಾ ಸಾನ್ನಿಧ್ಯಕ್ಕೆ **ನವಕ ಕಲಶಾಭಿಷೇಕ, ಶತರುದ್ರಾಭಿಷೇಕ**, ಆರಾಧನೆ, ಪೂಜೆ, ದಾನ, ಧರ್ಮ, ಸಂತರ್ಪಣೆಗಳನ್ನು ಆಗಮ ಶಾಸ್ತ್ರಜ್ಞ **ದಿ| ಶ್ರೀ ಕೆ. ಪಿ. ರಾಮಕೃಷ್ಣ ತಂತ್ರಿ (ಕಾಳು ತಂತ್ರಿ)** ಅವರ ನೇತೃತ್ವದಲ್ಲಿ ನಡೆಸಲಾಯಿತು.
+
+**ದೇವಾಲಯದ ಪರಂಪರೆ:** ಕಿರುಹೊತ್ತಗೆಯ ಹೊರತಾಗಿ, ಇಲ್ಲಿನ ಲಿಂಗವನ್ನು ಖರಾಸುರನು ಪ್ರತಿಷ್ಠಾಪಿಸಿದನು ಎಂಬ **ಖರಾಸುರ ಪ್ರತಿಷ್ಠೆಯ** ನಂಬಿಕೆಯೂ ದೇವಾಲಯದ ಪರಂಪರೆಯಲ್ಲಿದೆ. ಇದು ಪರಂಪರೆಯಿಂದ ಬಂದ ನಂಬಿಕೆ; 1974ರ ಕಿರುಹೊತ್ತಗೆಯಲ್ಲಿ ದಾಖಲಾಗಿಲ್ಲ.
 
 ### ಕೆರೆಯ ಶ್ರಮದಾನ
 ಕ್ಷೇತ್ರದ ಈಶಾನ್ಯ ಭಾಗದಲ್ಲಿ ಮಧ್ಯಮ ಗಾತ್ರದ **ಮುರಕಲ್ಲಿನ ಕೆರೆ** ಹೂಳು ಮಣ್ಣಿನಿಂದ ಅರ್ಧ ಮುಚ್ಚಿಹೋಗಿತ್ತು. **ಒಂದು ತಿಂಗಳ ಕಾಲ ರಾತ್ರಿ-ಹಗಲು** ಗ್ರಾಮಸ್ಥರ ಶ್ರಮದಾನದಿಂದ ಸುಮಾರು **10,000 ಘನ ಅಡಿಯಷ್ಟು ಮಣ್ಣು** ತೆಗೆಯಲಾಯಿತು. 1974ರಲ್ಲಿ ಕೆರೆಯ ರಿಪೇರಿ ಇನ್ನೂ ಆಗಬೇಕಿತ್ತು.
