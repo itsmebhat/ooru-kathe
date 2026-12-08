@@ -8,7 +8,8 @@ Can you write your name in Tulu? Yes / No 👇
 Send this to someone who says Tulu has no script 📲
 Follow @oorukathe for more ooru kathegalu ❤️
 
-Sources: Unicode 16.0 (Sept 2024), Shri Krishna Matha Udupi photo (Shajinsk, CC BY-SA 3.0), Tigalari manuscript Vidyamadhaviyam (CC BY-SA 3.0), Tulu script posters shared online. AI images marked Illustration. Tibetan and Nag Mundari charts are other scripts, shown as examples.
+Photo credits: Shri Krishna Matha Udupi by Shajinsk (CC BY-SA 3.0, Wikimedia Commons). Tigalari manuscript Vidyamadhaviyam (CC BY-SA 3.0, Wikimedia Commons). Tulu script posters shared online, original makers unknown (tell us and we'll credit you 🙏). AI images marked Illustration. Tibetan and Nag Mundari charts are other scripts, shown as examples.
+Sources: Unicode 16.0 (Sept 2024).
 
 #Tulu #TuluTigalari #Tulunadu #Udupi #Mangaluru
 
