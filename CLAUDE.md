@@ -14,3 +14,10 @@ This is Praveen's Ooru Kathe content library. One folder per video, named `YYYY-
 - Make targeted edits instead of rewriting whole files; crop long tool output (tail/head, grep) before reading it.
 - Do not re-render a video for a small change unless asked; check frames on a contact sheet first.
 - One reel per session where possible; long sessions get compacted and lose detail.
+
+# Model tiers (cost control)
+
+- Default model is Sonnet. Run `/advisor opus` once per session so Opus is consulted only at hard decision points.
+- Sonnet: captions, carousel copy, comment replies, fact checks, QA, publishing.
+- Opus (advisor): hooks, script strategy, tricky facts or sensitive history, anything where a wrong call is costly.
+- Haiku subagents (`formatter`, `searcher` in `.claude/agents/`): meta.json, hashtags, caption formatting, folder setup, file lookups.
