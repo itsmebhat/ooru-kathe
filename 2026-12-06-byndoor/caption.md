@@ -28,3 +28,6 @@ Rama's bridge to Lanka from Byndoor? The legend and the records #shorts
 - Final = NO_MUSIC mix, 67.6 s, 38 scenes (new image every ~2 s). Not posted.
 - Spoken line "rice gift" (1359) is wrong per SII (land + coconut garden); on-screen text says only "Gift to the god Seneshwara". Caption has the correct detail.
 - TODO credits: photos other than Srihari CK and Vishwas Kallur have no named creator. Hands (AI) image is cropped from a 6-up sheet (low-res).
+
+## Post links
+- YouTube: https://youtube.com/shorts/-MiJ3ZPJgvY (uploaded 8 Dec 2026)

@@ -25,3 +25,6 @@ Who were the 12 young girls of Barakanyapura? Tell us your elders' version 👇
 - Not shared yet (waiting for "share").
 - Post the Alupas reel BEFORE this one (voice says "the same Alupas from our last reel").
 - Voice keeps "inscription from 1156" (unverified, see research.md).
+
+## Post links
+- YouTube: https://youtube.com/shorts/MmvG2fGK_F8 (uploaded 8 Dec 2026)

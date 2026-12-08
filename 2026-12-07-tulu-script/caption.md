@@ -24,3 +24,6 @@ Can you write your name in Tulu script? Drop it below 👇
 ## Status
 - Ready. Praveen said (7 Dec): when he says "upload tulu script", post straight away to IG, FB and YouTube Shorts, no questions. Then write links here.
 - TODO: voice says "5,000+ manuscripts at Krishnamatta", "since 1250", "Dharmasthala 500+" (kept as recorded, unverified, see research.md). "Tulu is Official Now" poster at the end is unverified.
+
+## Post links
+- YouTube: https://youtube.com/shorts/JZzp6J8q0S8 (uploaded 8 Dec 2026)

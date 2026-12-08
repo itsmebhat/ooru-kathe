@@ -28,3 +28,6 @@ D'Souza, Lobo, Pereira: what Mangalorean Catholic surnames mean #shorts
 - TODO: photo creators unknown (church photos from the web); maps credited by title only.
 - TODO: "some D'Souzas were once Kamats" rests on the earlier Catholic reel; add source if asked.
 - Minor: on "Fernandes / Rodrigues" and "How did we get it?" scenes the title sits close to the photo top.
+
+## Post links
+- YouTube: https://youtube.com/shorts/gja4J9pLttY (uploaded 8 Dec 2026)

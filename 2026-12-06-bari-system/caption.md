@@ -24,3 +24,6 @@ Description: same as caption, keep #shorts.
 ## Status
 Not posted. Waiting for "post".
 Note: voice says "61 Bunt Baris" (source counts Bunt Baris only). Tingalaya / Tadpenar / Padjanar spellings from the recording; verify before posting if unsure.
+
+## Post links
+- YouTube: https://youtube.com/shorts/ROVs7Ye85UI (uploaded 8 Dec 2026)
