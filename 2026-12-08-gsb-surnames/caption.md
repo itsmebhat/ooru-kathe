@@ -5,7 +5,7 @@ Your surname may once have been your JOB 📜
 👑 Prabhu = lord · 🌾 Kamath = farm manager · 🧭 Nayak = leader · 🪔 Bhat = priest
 ⚠️ Pai and Kini have more than one explanation, even the community's own writers disagree
 Kamat became "Camotim" in Portuguese records
-Do you know what your surname means? Comment below 👇
+Drop your surname in the comments, I'll reply with what it means 👇
 Send this to your GSB gang 📲
 Follow @oorukathe for more ooru kathegalu ❤️
 Sources: community surname studies, Herald Goa. Photos marked Representative, AI images marked Illustration.
@@ -16,7 +16,7 @@ GSB surnames meaning Shenoy Shanbhog Kamath Prabhu Pai Kini Nayak Bhat Konkani M
 Your surname was once your JOB (GSB surnames) #shorts
 
 # Pinned comment
-Which GSB surname is yours, and what did your elders say it means?
+Drop your surname here and I'll reply with what it means 👇
 
 # TODO
 - "Hegde became Egdo" has no source (shown on screen as unverified). Re-record or cut?
