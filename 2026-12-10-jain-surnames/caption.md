@@ -1,0 +1,27 @@
+# Jain surnames: Chowta, Banga, Ajila were kingdoms
+
+## Instagram / Facebook caption
+👑 Chowta, Banga, Ajila. These surnames were once kingdoms.
+🏰 Chowtas at Moodbidri, Puttige and Ullal. Bangas at Bangadi. Ajilas at Venur. Bairarasas at Karkala. All a bus ride apart.
+📜 A 1902 government record still has it: Karkala Gommata raised in A.D. 1432, Venur's in A.D. 1604.
+🗣️ Jain kings, but they spoke Tulu and many followed appe santana, the mother's line.
+💌 That surname on a wedding card may once have been a royal court.
+Which royal house ruled your village? Comment below 👇
+Send this to your friend with a Chowta, Banga or Ajila surname 📲
+Follow @oorukathe for more ooru kathegalu ❤️
+Sources: Epigraphia Indica Vol. VII (1902), Saletore's History of Tuluva, local records. Photos: web. AI images marked Illustration.
+#Tulunadu #Moodbidri #Karkala #JainHeritage #Kudla
+Jain surnames Tulunadu Chowta Banga Ajila Bairarasa Moodbidri Venur Karkala Ullal Bangadi Gommata appe santana
+
+## YouTube Shorts
+Title: Chowta, Banga, Ajila: these surnames were kingdoms | Tulunadu #shorts
+Description: same as above, keep #shorts.
+
+## Pinned comment
+Elders, which royal house ruled your village? Tell us the story you heard 👇
+
+## Status / notes
+- Voice: single clean take, 1x, nothing cut. "Appe santana" as spoken (Praveen confirmed).
+- 1504 Moodbidri copper plate and the Chowta + Banga inscription: Praveen says true; no published source found yet. Shown with AI illustrations, not as a document.
+- Photos: web photos sent by Praveen (credited "Photo: web"); Shravanabelagola and Dharmasthala statue photos left out on purpose. Bangadi image has a "Chigurida Kanasu" text overlay.
+- Post links to be added after sharing.

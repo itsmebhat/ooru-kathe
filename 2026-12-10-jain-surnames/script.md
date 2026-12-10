@@ -13,4 +13,4 @@
 11. Which royal house ruled your village? Comment below. Follow Ooru Kathe for more.
 
 Notes: Whisper heard line 9 as "Appa Santana"; with a prompt it reads "Aliyasantana". Confirm.
-Status: voice clean (nothing to cut). Waiting on: AI images, his own photos, source for lines 6-7.
+Status: built 10 Dec (NO_MUSIC version saved as final.mp4). Line 9 spoken as "appe santana" (confirmed).
