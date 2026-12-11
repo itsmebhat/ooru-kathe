@@ -48,6 +48,20 @@ body{{width:{W*N}px;height:{H}px;overflow:hidden}}
 els = []
 def add(s): els.append(s)
 
+
+def bgphoto(k, name, op, light=False, pos='center'):
+    flt = 'saturate(.85)' if light else 'brightness(.75) saturate(.9)'
+    add(f'<img class="a" src="file://{D}/ai/{name}.jpg" style="left:{X(k)}px;top:0;width:{W}px;height:{H}px;object-fit:cover;object-position:{pos};opacity:{op};filter:{flt};'
+        f'-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 170px,#000 {W-170}px,transparent {W}px);mask-image:linear-gradient(90deg,transparent 0,#000 170px,#000 {W-170}px,transparent {W}px)"/>')
+    c = MAR if light else CREAM
+    add(f'<div class="a" style="left:{X(k,W-110-240)}px;top:1236px;width:240px;text-align:right;font-size:19px;letter-spacing:3px;font-weight:600;color:{c};opacity:.6">ILLUSTRATION</div>')
+bgphoto(1,'house',.42)
+bgphoto(3,'elders',.20,True)
+bgphoto(4,'ajji',.22,True)
+bgphoto(6,'pillars',.45)
+bgphoto(7,'shrine',.34)
+bgphoto(8,'chest',.45)
+
 # ---------- continuous thread ----------
 path = f"M0 1205 "
 for k in range(N):
@@ -209,7 +223,7 @@ for i, (a, b) in enumerate(cta):
         f'<span style="color:{GOLD};font-weight:800;letter-spacing:3px">{a}</span> &nbsp;{b}</div>')
 add(f'<div class="a" style="left:{X(8,110)}px;top:1010px;width:860px;color:{CREAM};opacity:.7;font-size:22px;line-height:1.35">'
     'Sources: Thurston and Rangachari, Castes and Tribes of Southern India, Vol. I (1909, public domain); TuLu Research blog (Dr. Ravindra Mundkur); '
-    'Mangalore Heritage; Deccan Herald; Wikipedia. Palm-leaf images: Ananda Devaraj, Wikimedia Commons, CC BY-SA 4.0. Rules varied by family and community.</div>')
+    'Mangalore Heritage; Deccan Herald; Wikipedia. Palm-leaf images: Ananda Devaraj, Wikimedia Commons, CC BY-SA 4.0. Background scenes are AI illustrations. Rules varied by family and community.</div>')
 
 html = f'<html><head><meta charset="utf-8"><style>{css}</style></head><body><div id="root"><div id="glow"></div>' \
        f'<svg id="grain" width="{W*N}" height="{H}"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2"/><feColorMatrix values="0 0 0 0 .3  0 0 0 0 .2  0 0 0 0 .1  0 0 0 .5 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>' \
