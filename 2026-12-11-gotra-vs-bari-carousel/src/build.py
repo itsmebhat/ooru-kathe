@@ -83,15 +83,17 @@ def chip(k, text, light=False, right=None):
         add(f'<div class="a chip" style="left:{X(k,W-110-300)}px;width:300px;text-align:right;top:78px;color:{c};font-size:24px">{right}</div>')
 
 # ---------- S1 hook ----------
-add(f'<div class="a kn" style="left:{X(0,560)}px;top:90px;font-size:980px;line-height:1;color:{GOLD};opacity:.10;white-space:nowrap">ಬರಿ</div>')
+add(f'<div class="a kn" style="left:{X(0,500)}px;top:560px;font-size:520px;line-height:1;color:{GOLD};opacity:.10;white-space:nowrap">ಬರಿ</div>')
 chip(0, 'Tulunadu · Family history')
-add(f'<div class="a pf dk" style="left:{X(0,110)}px;top:210px;font-size:178px;width:900px;color:{CREAM}">Bari<br><span class="it" style="color:{GOLD}">tappunu.</span></div>')
-add(f'<div class="a body dk" style="left:{X(0,110)}px;top:650px;width:800px;font-size:50px;line-height:1.28">Two Tulu words elders say before a wedding can go ahead.</div>')
-add(f'<div class="a" style="left:{X(0,110)}px;top:930px;width:640px;border-top:3px solid {GOLD};padding-top:26px;color:{CREAM};font-size:40px;line-height:1.3;font-weight:600">'
-    f'Gotra or Bari?<br><span style="color:{GOLD}">Which one did your elders ask?</span></div>')
-# swipe pill crossing seam 1|2
-add(f'<div class="a" style="left:{X(0,770)}px;top:1090px;width:300px;height:76px;border-radius:38px;background:{GOLD};color:{DARK2};font-weight:800;font-size:30px;letter-spacing:4px;line-height:76px;padding-left:34px">SWIPE</div>')
-add(f'<svg class="a" style="left:{X(0,930)}px;top:1090px" width="260" height="76"><path d="M0 38 H210 M180 12 L218 38 L180 64" fill="none" stroke="{DARK2}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+add(f'<img class="a" src="file://{D}/leaf2.png" style="left:{X(0,-120)}px;top:140px;width:1270px;transform:rotate(-3.5deg);filter:drop-shadow(0 18px 26px rgba(0,0,0,.55))"/>')
+add(f'<img class="a" src="file://{D}/leaf1.png" style="left:{X(0,-60)}px;top:268px;width:1230px;transform:rotate(-1.4deg);filter:drop-shadow(0 16px 24px rgba(0,0,0,.5))"/>')
+add(f'<div class="a" style="left:{X(0,110)}px;top:420px;font-size:20px;letter-spacing:1px;color:{CREAM};opacity:.75">Palm-leaf manuscript in Kannada · Ananda Devaraj, Wikimedia Commons, CC BY-SA 4.0</div>')
+add(f'<div class="a pf dk" style="left:{X(0,110)}px;top:478px;font-size:160px;width:900px;color:{CREAM}">Bari<br><span class="it" style="color:{GOLD}">tappunu.</span></div>')
+add(f'<div class="a body dk" style="left:{X(0,110)}px;top:840px;width:820px;font-size:44px;line-height:1.28">Two Tulu words elders say before a wedding can go ahead.</div>')
+add(f'<div class="a" style="left:{X(0,110)}px;top:1010px;width:600px;border-top:3px solid {GOLD};padding-top:20px;color:{CREAM};font-size:38px;line-height:1.28;font-weight:600">'
+    f'Gotra or Bari?<br><span style="color:{GOLD}">Which did your elders ask?</span></div>')
+add(f'<div class="a" style="left:{X(0,770)}px;top:1070px;width:300px;height:76px;border-radius:38px;background:{GOLD};color:{DARK2};font-weight:800;font-size:30px;letter-spacing:4px;line-height:76px;padding-left:34px">SWIPE</div>')
+add(f'<svg class="a" style="left:{X(0,930)}px;top:1070px" width="260" height="76"><path d="M0 38 H210 M180 12 L218 38 L180 64" fill="none" stroke="{DARK2}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 # ---------- S2 definitions ----------
 chip(1, 'The two words')
@@ -207,7 +209,7 @@ for i, (a, b) in enumerate(cta):
         f'<span style="color:{GOLD};font-weight:800;letter-spacing:3px">{a}</span> &nbsp;{b}</div>')
 add(f'<div class="a" style="left:{X(8,110)}px;top:1010px;width:860px;color:{CREAM};opacity:.7;font-size:22px;line-height:1.35">'
     'Sources: Thurston and Rangachari, Castes and Tribes of Southern India, Vol. I (1909, public domain); TuLu Research blog (Dr. Ravindra Mundkur); '
-    'Mangalore Heritage; Deccan Herald; Wikipedia. Rules varied by family and community.</div>')
+    'Mangalore Heritage; Deccan Herald; Wikipedia. Palm-leaf images: Ananda Devaraj, Wikimedia Commons, CC BY-SA 4.0. Rules varied by family and community.</div>')
 
 html = f'<html><head><meta charset="utf-8"><style>{css}</style></head><body><div id="root"><div id="glow"></div>' \
        f'<svg id="grain" width="{W*N}" height="{H}"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2"/><feColorMatrix values="0 0 0 0 .3  0 0 0 0 .2  0 0 0 0 .1  0 0 0 .5 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>' \
