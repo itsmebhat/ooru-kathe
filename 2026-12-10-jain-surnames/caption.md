@@ -19,7 +19,7 @@ Title: Chowta, Banga, Ajila: these surnames were kingdoms | Tulunadu #shorts
 Description: same as above, keep #shorts.
 
 ## Pinned comment
-Elders, which royal house ruled your village? Tell us the story you heard 👇
+Drop your surname below 👇 we'll tell you if it was once a royal house 👑
 
 ## Status / notes
 - TODO: Instagram handle for Rajbantwal Photography not known; name used as shown on the watermark.
