@@ -1,6 +1,6 @@
-# Mogaveera surnames (Kannada, Mangalore style + Tulu mix) - DRAFT, voice v1 not yet approved
-Hook: Mogaveera fishermen worship Bobbarya (tradition: Muslim father, Jain mother). Second hook line 5: one surname is a river.
-Tulu words (ಮಲ್ಪುವೆರ್, ಪುದರ್‌ದ, ಇರೆನ, ಏತ್, ಮಲ್ಪುಲೆ, ಒಂಜಿ) are my best guesses: Praveen to correct.
-Sources: TuLu Research (Mundkur) 2007/2008/2011, Deccan Herald (Samudra Pooja, Bokkapatna Bobbarya shrine, Kadri matha seer), The News Minute and Suzuki (Bobbarya parentage, tradition).
-Dropped (unverified): Thurston Aane/Dyava/Tolana, Kulaguru until 1966, Abbakka fleet, Malpe biggest harbour, Salian spider, Puthran mostly Mogaveera (Mundkur: shared bari), Bobbarya pirates.
-Voice text: see voice_kn_v1 generation; 11 line groups, Kannada colloquial. Nothing built or posted.
+# Mogaveera surnames (English + Kannada-script names) - voice v1, awaiting approval
+Hook: Salian. Suvarna. Mendon. Sapaliga. One of these is a RIVER.
+Flow: surnames (Suvarna river, Sapaliga, Mendon, Kunder, Gujaran/Salian no meaning) > bari/Moolasthana > shared with Billava/Bunt > Mogaveera as fishing community (researcher: part are original coast people) > Bobbarya + Samudra Pooja > CTA "comment your surname, we will decode it".
+Removed: Bangera, Buchanan 1807/Tingalaya line.
+Sources: TuLu Research (Mundkur) 2008, 2011, 2017; Wikipedia Mogaveera; Deccan Herald; The News Minute.
+Voice text is in voice_en_v1 generation (13 lines). Nothing built or posted.
