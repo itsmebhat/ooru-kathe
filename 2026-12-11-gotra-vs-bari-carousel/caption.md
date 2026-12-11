@@ -6,7 +6,7 @@ Bari tappunu. 🌿 Two Tulu words elders say before a wedding goes ahead.
 Gotra or Bari? Which one did your elders ask for? 👇
 Send this to your Ajji's side of the family 📲
 Follow @oorukathe for more ooru kathegalu ❤️
-Sources: Thurston and Rangachari, Castes and Tribes of Southern India Vol. I p.164 (1909); TuLu Research blog (Dr. Ravindra Mundkur); Mangalore Heritage; Deccan Herald. Palm-leaf photo: Ananda Devaraj, Wikimedia Commons, CC BY-SA 4.0. Rules varied by family and community.
+Sources: Thurston and Rangachari, Castes and Tribes of Southern India Vol. I p.164 (1909); TuLu Research blog (Dr. Ravindra Mundkur); Mangalore Heritage; Deccan Herald. Palm-leaf photo: Ananda Devaraj, Wikimedia Commons, CC BY-SA 4.0. Background scenes are AI illustrations. Rules varied by family and community.
 #Tulunadu #Bari #Kudla #Mangaluru
 Bari Gotra Tulunadu Aliyasantana Bari tappunu koodu bari Bangera Thurston Tulu family lineage
 
@@ -18,4 +18,4 @@ Comment your Bari below. Did your elders ask Gotra or Bari? 👇
 - Scan: archive.org castestribesofso01thuriala, page n275 (public domain).
 - Images: palm-leaf manuscripts by Ananda Devaraj, Wikimedia Commons, CC BY-SA 4.0 (credited on slide 1 and in sources on slide 9). Thurston page 164 scan is public domain. No other photos.
 - Post at 6:40 PM IST. Link part 1 (Bangera/Salian/Kotian reel, 6 Dec).
-- Not posted yet.
+- Instagram: https://www.instagram.com/p/DgzfcdQIYWw/ (posted 11 Dec 2026, 15:45 IST, 9-slide carousel). Pinned comment still to add by hand. Not on Facebook or YouTube.
