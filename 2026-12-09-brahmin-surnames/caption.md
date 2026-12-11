@@ -26,3 +26,4 @@ Drop your surname below and we'll decode it 👇
 - Photos used as sent: in04, in10, in11, in12 carry Alamy/Dreamstime watermarks (licence risk); in03, in05 are Udupi Memes reposts (credited on screen).
 - in15 (temple meal with a "Brahmins only" sign) left out on purpose: contentious in a surname reel.
 - Post links to be added after sharing.
+- YouTube: https://youtube.com/shorts/KREGrs0GinQ (uploaded 11 Dec 2026)

@@ -21,3 +21,4 @@ Drop your surname here and I'll reply with what it means 👇
 # TODO
 - "Hegde became Egdo" has no source (shown on screen as unverified). Re-record or cut?
 - Links after sharing:
+- YouTube: https://youtube.com/shorts/O3TuH39gJPY (uploaded 11 Dec 2026)

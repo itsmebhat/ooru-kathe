@@ -27,3 +27,4 @@ Drop your surname below 👇 we'll tell you if it was once a royal house 👑
 - 1504 Moodbidri copper plate and the Chowta + Banga inscription: Praveen says true; no published source found yet. Shown with AI illustrations, not as a document.
 - Photos: web photos sent by Praveen (credited "Photo: web"); Shravanabelagola and Dharmasthala statue photos left out on purpose. Bangadi image has a "Chigurida Kanasu" text overlay.
 - Post links to be added after sharing.
+- YouTube: https://youtube.com/shorts/nvL-5DNi30s (uploaded 11 Dec 2026)

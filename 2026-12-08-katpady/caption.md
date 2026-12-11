@@ -21,3 +21,4 @@ Who first told you the horse story? Is there a spot in Katpady for it?
 # TODO
 - Confirm "Mattu Gulla, the famous brinjal" is what you said at 50 s.
 - Links after sharing:
+- YouTube: https://youtube.com/shorts/ZzN7wv5Sl-k (uploaded 11 Dec 2026)
