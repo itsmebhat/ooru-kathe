@@ -9,7 +9,8 @@
 Which royal house ruled your village? Comment below 👇
 Send this to your friend with a Chowta, Banga or Ajila surname 📲
 Follow @oorukathe for more ooru kathegalu ❤️
-Sources: Epigraphia Indica Vol. VII (1902), Saletore's History of Tuluva, local records. Photos: web. AI images marked Illustration.
+📸 Photo credits: Rajbantwal Photography (Chowtara Aramane pillars), jainheritagecentres.com (inscription stone), Epigraphia Indica Vol. VII, 1902 (old Karkala and Venur photos and text). Other photos are from the web, owners unknown. Tell us and we'll credit you 🙏
+Sources: Epigraphia Indica Vol. VII (1902), Saletore's History of Tuluva, local records. AI images marked Illustration.
 #Tulunadu #Moodbidri #Karkala #JainHeritage #Kudla
 Jain surnames Tulunadu Chowta Banga Ajila Bairarasa Moodbidri Venur Karkala Ullal Bangadi Gommata appe santana
 
@@ -21,6 +22,7 @@ Description: same as above, keep #shorts.
 Elders, which royal house ruled your village? Tell us the story you heard 👇
 
 ## Status / notes
+- TODO: Instagram handle for Rajbantwal Photography not known; name used as shown on the watermark.
 - Voice: single clean take, 1x, nothing cut. "Appe santana" as spoken (Praveen confirmed).
 - 1504 Moodbidri copper plate and the Chowta + Banga inscription: Praveen says true; no published source found yet. Shown with AI illustrations, not as a document.
 - Photos: web photos sent by Praveen (credited "Photo: web"); Shravanabelagola and Dharmasthala statue photos left out on purpose. Bangadi image has a "Chigurida Kanasu" text overlay.
