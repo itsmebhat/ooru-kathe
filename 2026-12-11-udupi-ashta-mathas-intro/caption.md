@@ -1,10 +1,11 @@
-One Swamiji changed Udupi's Krishna rule in 1522 🙏
+Paryaya Swamiji can't do Krishna's puja. Who steps in? 🙏
 
-🔸 8 mathas, each gets Krishna for just 2 years, then waits 14
+🔸 Madhwacharya paired the 8 mathas: 4 pairs, called Dwandwa
+🔸 The partner matha takes over if the Swamiji can't serve
+🔸 Each matha gets Krishna for 2 years, then waits 14
 🔸 Before 1522 it was only 2 months, says tradition
-🔸 Jan 2024 was the 252nd handover, Puthige Swamiji's turn
 
-Which of the 8 mathas is nearest YOUR ooru? 👇
+Which matha is nearest YOUR ooru? Comment its partner 👇
 
 Send this to someone from Udupi 📲
 Follow @oorukathe for more ooru kathegalu ❤️
@@ -17,7 +18,7 @@ Sources: Udayavani, Sode Matha, Wikipedia, a Tulu researcher (Dr. Ravindra Mundk
 Udupi Krishna Matha Paryaya Ashta Mathas Madhwacharya Tulunadu history
 
 Location tag: Sri Krishna Matha, Udupi
-YouTube title: 8 Villages, ONE Krishna: How Udupi's Ashta Mathas Began #shorts
+YouTube title: Who Does Udupi Krishna's Puja If the Swamiji Can't? #shorts
 Pinned comment: Which matha is nearest your ooru? Did you go to the 2024 Paryaya?
 TODO: credits for web images (Vadiraja paintings, Madhwacharya paintings, temple photos) if source is known
 Status: draft 2 video built (not yet saved as final.mp4)

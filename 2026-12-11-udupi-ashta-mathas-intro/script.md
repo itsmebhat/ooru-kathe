@@ -1,17 +1,23 @@
-# Ashta Mathas of Udupi: Intro (voice: ElevenLabs clone, v3 creative, Kannada-script names)
+# Ashta Mathas of Udupi: Intro v2 (new hook, approved 12 Dec 2026)
+v1 hook ("One Swamiji changed Udupi's Krishna rule in 1522") got ~300 views in 12h, 75% skip. Deleted. Old script: script-v1-old-hook-flop.md
 
-1. One Swamiji changed Udupi's Krishna rule in 1522. / And EIGHT mathas still follow it.
-2. Every two years, around 2:30 in the NIGHT, / the temple changes hands.
-3. Welcome to our Ashta Mathas of Udupi series. / First, how it all began.
-4. Udupi was a temple town before Krishna came. / Anantheshwara and Chandramouleshwara are far older. / Both stand on Car Street today.
-5. Even the name is a puzzle. / Locals say ODIPU. / A Tulu researcher read that as "elevated village".
-6. Madhwacharya was born at Pajaka, near Udupi. / Scholars still argue his dates, 1238 or 1199.
-7. Tradition says he found Udupi's Krishna / inside a lump of clay. / From a ship in trouble off Malpe.
-8. But the biography by Narayana Panditacharya / never says how the idol came.
-9. He made eight disciples Swamijis, to run the puja. / Each matha is named after its village: / Palimaru, Adamaru, Krishnapura, Puthige, / Shiroor, Sode, Kaniyooru, Pejawar.
-10. Tradition says each had Krishna for two MONTHS. / Then the next took over.
-11. Then Vadiraja Swamiji of Sode Matha / made it two YEARS. / So Swamijis could travel and teach.
-12. His own first two-year turn was in 1532. / He was 52.
-13. Now each matha waits FOURTEEN years for the next turn.
-14. January 2024 was the 252nd handover. / Puthige Swamiji's turn.
-15. Which of the eight is nearest YOUR ooru? / Comment below. / Part 1: the successor who flew to AMERICA. / Follow @oorukathe.
+1. Paryaya Swamiji can't do Krishna's puja today. / Who steps in?
+2. Not the next matha in line. / His PARTNER matha.
+3. Madhwacharya paired the eight mathas himself. / Four pairs. Each pair is called DWANDWA.
+4. Palimaru with Adamaru. Krishnapura with Puthige. / Shiroor with Sode. Kaniyooru with Pejawar.
+5. So whichever matha is nearest YOUR ooru, / its partner is waiting too.
+6. Welcome to our Ashta Mathas of Udupi series. / First, how it all began.
+7. The eight mathas are named after villages. / Madhwacharya was born at Pajaka, near Udupi.
+8. Tradition says he found Udupi's Krishna / inside a lump of clay, from a ship in trouble off Malpe. / His biography by Narayana Panditacharya never says how the idol came.
+9. Tradition says each matha had Krishna for two MONTHS. / Then Vadiraja Swamiji of Sode made it two YEARS, in 1522.
+10. Now each matha waits FOURTEEN years for its next turn.
+11. Which pair is nearest YOUR ooru? / Comment below. / Part 1: the successor who flew to AMERICA. / Follow @oorukathe.
+
+## Sources (checked 12 Dec 2026)
+- Pairs + partner takes over: Wikipedia "Ashta Mathas of Udupi" (4 pairs: Palimaru-Adamaru, Krishnapura-Puttige, Shirur-Sodhe, Kaniyooru-Pejavara); karnataka.com; spiritualnuggets.co.in (idea: one matha seeks help from partner)
+- 1522 two-year change by Vadiraja: Udayavani
+- Rotation order: Palimaru, Adamaru, Krishnapura, Puthige, Shiroor, Sode, Kaniyooru, Pejawar (Wikipedia Paryaya)
+## TODO
+- Verify who holds Paryaya now (Wikipedia says Shiroor from Jan 2026) before adding any "current" line. Old "252nd handover 2024" line dropped.
+- Line 1 is a hypothetical ("can't do puja today"), not a real event. Keep it as a question.
+- Check how often a partner has actually stepped in (no source found yet). Do not claim it has happened.
