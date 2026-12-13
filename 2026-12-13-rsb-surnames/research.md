@@ -29,3 +29,10 @@ Surname and community reels held viewers longest (Bangera, GSB reels). Praveen h
 - Rajapur temple: Milindoka, CC BY-SA 4.0, Wikimedia Commons (Dhootpapeshwar Mandir, Rajapur).
 - Sachin photo, community collage (Konkanis United graphic), 9 temple and Swamiji photos: sent by Praveen, source and licence unknown, shown as 'Representative image' / 'Photo from the web'.
 - 7 AI images (Gemini): marked Illustration. Map frames: own drawing, 'Illustration, not to scale'.
+
+## Comment follow-ups (13 Dec, night)
+- Baliga: written form of Bale/Ballo (Wikipedia). Some historians link Ballo to spear-wielding foot soldiers (theory). 1637 Basrur merchants' letter signed by Ballos; 1747 Manjeshwar copper inscription names Damarsa Bale. Family site (bantwalbaliga.com) offers a place-name guess, Ballikar (theory).
+- Shenoy: Geneanet says Konkani senay, accountant clerk. Another theory: Shenvi, 96 Saraswat villages (The Goan). Reddit says Shenvai, learned person (weak).
+- Nilekani: a village near Sirsi (mapcarta); Wikipedia says Nandan Nilekani's parents were from Sirsi. Surname from the village is plausible, not confirmed.
+- Askekar: listed on one GSB surname page among village-origin names (gsbkonkanis.weebly.com). Village not named. Kar suffix = from a place (Wikipedia).
+- Tilve: no solid source found. Bhagwat: follower of Bhagavan Krishna (Wikipedia). Bhakta: devotee.
