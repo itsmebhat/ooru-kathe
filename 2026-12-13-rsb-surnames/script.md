@@ -4,7 +4,7 @@ Status: hook 1 approved by Praveen (13 Dec 2026). Rest is the working draft, abo
 Route (approved): Goa, then Rajapur, then Karnataka. No dates in the voice.
 
 ## Voiceover (numbered lines, / = pause)
-1. Tendulkar. Nayak. Kini. Pai. / One community. TWO kinds of names.
+1. Tendulkar. Nayak. Kini. Pai. / One community. TWO kinds of names. / If your surname is one of these, / this is about YOU.
 2. One kind is a VILLAGE. / The other is a job or a title.
 3. Tendulkar, Borkar, Navelkar. / Kar means "from". / So Tendulkar may mean, from Tenduli, in Goa.
 4. Nayak was a leader. Kamath may mean cultivation. / Shanbhag, village accounts.
