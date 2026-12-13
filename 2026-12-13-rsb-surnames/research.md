@@ -24,3 +24,8 @@ Surname and community reels held viewers longest (Bangera, GSB reels). Praveen h
 - DNA study ("reported October 2026"): could not verify.
 - Suresh Prabhu as RSB: unconfirmed in the source.
 - Haldonkar to Aldona: report calls it only "proposed".
+
+## Image credits (final reel)
+- Rajapur temple: Milindoka, CC BY-SA 4.0, Wikimedia Commons (Dhootpapeshwar Mandir, Rajapur).
+- Sachin photo, community collage (Konkanis United graphic), 9 temple and Swamiji photos: sent by Praveen, source and licence unknown, shown as 'Representative image' / 'Photo from the web'.
+- 7 AI images (Gemini): marked Illustration. Map frames: own drawing, 'Illustration, not to scale'.
