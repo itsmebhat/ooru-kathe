@@ -11,10 +11,10 @@ If your surname is one of these, this is about you.
 You know G S B. But who are R S B?
 Rajapur Saraswat Brahmins. A Konkani community, with the same Goan roots as G S B.
 And Rajapur is not in Karnataka. It's a port town in Maharashtra.
-Community history says: Goa first. Then Rajapur. Then here, Udupi, Karkala, Bantwal.
+Community history says: Goa first. Then Rajapur. Then here, Udupi, Bantwal.
 Even their Konkani is a little different. It picked up Marathi along the way, so it doesn't sound like G S B Konkani.
 Now, the two kinds of names. One kind is a village. The other is a job, or a title.
-The "kar" means from. Tendulkar, from Tenduli. Borkar, from Borim. Navelkar, from Naveli. Madkaikar, from Madkai. Chimbalkar, from Chimbel. Bandodkar, from Bandora. All may be villages in Goa.
+The "kar" means from. Tendulkar, from Tenduli. Borkar, from Borim. All may be villages in Goa.
 Even Sachin Tendulkar's family is Rajapur Saraswat. The village stayed in the name.
 Now the other kind. Prabhu, a lord. Nayak, a leader. Kulkarni and Deshpande, the revenue officers of a village, and of a district.
 And Kini? One theory says, a herb grower. Nobody is sure. Ask your Kini friend.

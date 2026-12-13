@@ -9,7 +9,7 @@
 
 🏘️ Tendulkar. Nayak. Kini. Pai. One community, two kinds of names.
 📍 Kar means "from", so Tendulkar may mean from Tenduli, Goa
-🚢 Community history: Goa, then Rajapur, then Udupi, Karkala, Bantwal
+🚢 Community history: Goa, then Rajapur, then Udupi, Bantwal
 🔎 Pai may come from pati (lord). Kini, theories differ.
 
 Does your surname tell a place or a job? 👇
