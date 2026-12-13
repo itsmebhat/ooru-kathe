@@ -41,3 +41,6 @@ Drop your surname below and we'll explain it. Want the story of when and why the
 - Two temple photos look like the Laxminarayan (Birla) temple in Delhi; used only as 'Representative image' under the comment/share lines.
 - Check Tendulkar, Burman and Karkala pronunciation by ear.
 - Ask his RSB friends if they know their own Upanama (could be a pinned-comment line).
+
+# YouTube link
+https://youtube.com/shorts/TZbAfbGzJ0I

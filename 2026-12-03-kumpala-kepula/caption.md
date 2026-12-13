@@ -39,3 +39,6 @@ Kumpala people, what did your elders say the name means? 👇
 
 Title: Kumpala was named after a FLOWER? Kepula (Ixora) story #shorts
 Description: same caption as above, plus #shorts
+
+# YouTube link
+https://youtube.com/shorts/CvhoM1VHcns

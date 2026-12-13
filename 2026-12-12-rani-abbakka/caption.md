@@ -24,3 +24,6 @@ One Abbakka or more? What did your elders tell you?
 
 # TODO
 - Booklet wording not yet verified on screen; claim from India Post brochure (postagestamps.gov.in).
+
+# YouTube link
+https://youtube.com/shorts/iH43bntHylg

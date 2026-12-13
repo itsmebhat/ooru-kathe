@@ -35,3 +35,6 @@ Which Alupa place is closest to you: Mangaluru, Udyavara, Barkur or Moodbidri?
 
 ## Location tag
 Barkur, Udupi
+
+# YouTube link
+https://youtube.com/shorts/K8AVKdvtbBM
