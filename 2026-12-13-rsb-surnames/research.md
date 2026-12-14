@@ -36,3 +36,10 @@ Surname and community reels held viewers longest (Bangera, GSB reels). Praveen h
 - Nilekani: a village near Sirsi (mapcarta); Wikipedia says Nandan Nilekani's parents were from Sirsi. Surname from the village is plausible, not confirmed.
 - Askekar: listed on one GSB surname page among village-origin names (gsbkonkanis.weebly.com). Village not named. Kar suffix = from a place (Wikipedia).
 - Tilve: no solid source found. Bhagwat: follower of Bhagavan Krishna (Wikipedia). Bhakta: devotee.
+
+## Nilekani (14 Dec, DM from _pristine1306_)
+- No source found giving a meaning. Wikipedia surname page is a bare list. Content-farm name sites skipped.
+- Place link (solid): Inside Uttara says Nilekani Subramanya Temple, south Sirsi, was founded 1820 by Ramanayya Nilekani, a Chitrapur Saraswat, and calls him Nandan Nilekani's ancestor. Kanara Saraswat Association magazine (Nov 2008) lists "Nilekani: Shri Subramanyeshwar Temple" among Sirsi sights, belonging to the Nilekani family, Champa Shashti rathotsava.
+- Lead only (Instagram post, Jun 2025): visitor says Nilekani is a village near Sirsi; family once held the whole village, now a small part.
+- Conflict: Wikipedia says Nandan was born in Bangalore, parents originally from Sirsi; Times of India says born in Sirsi, Chitrapur Saraswat family.
+- Theory (not sourced): surname comes from the village/locality name. No source states this.
