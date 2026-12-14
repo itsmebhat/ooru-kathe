@@ -43,3 +43,10 @@ Surname and community reels held viewers longest (Bangera, GSB reels). Praveen h
 - Lead only (Instagram post, Jun 2025): visitor says Nilekani is a village near Sirsi; family once held the whole village, now a small part.
 - Conflict: Wikipedia says Nandan was born in Bangalore, parents originally from Sirsi; Times of India says born in Sirsi, Chitrapur Saraswat family.
 - Theory (not sourced): surname comes from the village/locality name. No source states this.
+
+## Kuldevta to ancestral village (14 Dec, @shanbhag.suvarna)
+- Mahalasa Narayani: older temple at Verna (Velham Mardol), Salcete, destroyed by the Portuguese in 1567; idol moved to Mardol, Ponda, current temple built 17th c. (Wikipedia, goadigest, mahalasanarayani.in). Verna = solid.
+- Ramnathi (Ramnath, Shanteri, Kamakshi): original temple at Loutolim, Salcete. Villagers moved to Bandora (Antruz Mahal) in 1566. Kamakshi from Loutolim, Shanteri from Rivona (Wikipedia, citing Konkani Vishwakosh 2000). Solid-ish (one encyclopedia).
+- Wikipedia: Ramnath kulavis are mainly Shenai (Shenvi) surname Saraswats, Vatsa and Kaundinya gotras.
+- Caveat: kuldevta temple shows where the deity came from, not always the family's own village. Many families lost the link after migrating south (gsbkonkanis.weebly.com, a community page).
+- Thakur: FamilySearch and Ancestry give Sanskrit thakkura (lord) for Thakkar only. Thakur is a related spelling.
