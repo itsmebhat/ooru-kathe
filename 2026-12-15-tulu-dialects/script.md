@@ -1,15 +1,18 @@
-# Tulu dialects reel: script DRAFT v3 (15 Dec 2026, not approved)
+# Tulu dialects reel: script DRAFT v4 (15 Dec 2026, not approved)
 
 Order (Praveen): Mangaluru vs Udupi -> Shivalli vs common -> Jain and others -> rest.
 Main source: research_praveen_report.md (Praveen's compiled report: Brigel 1872, Shankara Bhat 1970, Kekunnaya 1994, Tulu Lexicon) + his own words. ~190 words, about 80 s.
 
-## Hook (pick)
-"Head in Tulu is TARE. Or HARE. Or SARE. Or ARE. Or CHARE." Opens a loop, paid off at the end.
-Backup: "Mangaluru says tikkand. Udupi says sikkand. Same Tulu?"
+## Hook options (stop / concrete / open question / true)
+1. "In ONE Tulunadu village, a linguist heard THREE different words for 'head'." 5/5/5/4  <- PICK
+2. "Mangaluru and Udupi can't agree on one Tulu word. Udupi literally swaps T and S." 4/4/4/3
+3. "My family and my friends both speak Tulu. We don't even say 'two' the same way." 4/5/3/5
+4. "In 1962 a linguist found 5 ways to say 'head' in Tulu." 4/4/3/4
+5. "Tulu changes every few kilometres, and here's the proof." 2/2/3/4
 
 ## Voiceover
-1. (slow, curious) Head in Tulu is TARE. / Or HARE. / Or SARE. / Or ARE. / Or CHARE.
-2. Five ways. One language. / Stay till the end, / YOUR way is in there.
+1. (slow, curious) In ONE Tulunadu village, / a linguist heard THREE different words / for "head".
+2. Same village. Same language. / And YOUR family's word / might be on this list too.
 
 Part 1: Mangaluru vs Udupi
 3. Start close. / Mangaluru and Udupi.
@@ -28,7 +31,7 @@ Part 3: Jain and others
 12. Go towards Karkala. / Some Jain and Bunt families there / say HARE for head, / HAADI for path.
 13. In 1962, a linguist surveyed nine places in Tulunadu.
 14. Among Bunts alone, / head was TARA, HARE, SARE / or ARE, / depending on the area.
-15. And in one village, / he also heard CHARE.
+15. And that one village? / Peradala. / Neighbours said TARE, / SARE / and CHARE.
 
 Part 4: the rest
 16. North and south split it again. / Elder sister? / PALI up north, / PARDI down south.
@@ -39,10 +42,10 @@ Ending
 19. Comment your ooru and your word. / Follow @oorukathe.
 
 ## On-screen text
-1 TARE · HARE · SARE · ARE · CHARE | 2 = HEAD 🤯 Which one is YOURS?
+1 1 VILLAGE. 3 WORDS FOR "HEAD" 🤯 | 2 Is YOURS on the list?
 3 PART 1: MANGALURU vs UDUPI | 4 TIKKAND / SIKKAND | 5 IJJAL / IJJOL
 6 PART 2: SHIVALLI vs COMMON | 7 What? JAADO / DAADA | 8 Two: ERADU / RADDU | 9 Meal? ASHANA / ONAS | 10 Sleep: KEDONU / JEPPU | 11 Noted in 1872 (Brigel, Grammar of the Tulu Language)
-12 PART 3: KARKALA SIDE: HARE, HAADI | 13 1962 survey, 9 places | 14 Head: TARA / HARE / SARE / ARE | 15 One village: CHARE
+12 PART 3: KARKALA SIDE: HARE, HAADI | 13 1962 survey, 9 places | 14 Head: TARA / HARE / SARE / ARE | 15 PERADALA: TARE · SARE · CHARE
 16 PART 4: Elder sister: PALI (north) / PARDI (south) | 17 Kasaragod ← Malayalam, Kundapura ← Kannada
 18 YOUR word? 👇
 
