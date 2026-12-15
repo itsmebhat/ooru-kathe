@@ -41,7 +41,8 @@ def fol(o):
     o.text(110, "OORU KATHE", 130, YEL); o.text(250, "your ooru could be next", 70, CREAM, B); o.chip(400, "FOLLOW @OORUKATHE", YEL, INK, 40)
 
 S = [
-    (None,             "clip2", NT),
+    (None,             "brigel_appendix", TT("NO \u2018PURE\u2019", "TULU", 150, 170)),
+    ("sorry",          "mont", NT),
     ("in one village", "hillvillage", TT("1 VILLAGE", "3 words for HEAD", 150, 90)),
     ("which one is",   "teastall", TT("WHICH ONE", "is YOURS?", 140, 110)),
     ("start close",    "mangaluru", TT("MANGALURU", "vs", 130, 90)),
@@ -72,7 +73,7 @@ S = [
     ("kundapura",      "hillvillage", TT("KUNDAPURA", "Kannada touch", 120, 80)),
     ("in 1962 linguists", "researcher", TT("OLD vs YOUNG", "not the same words", 110, 80)),
     ("so the tulu",    "ajji", TT("ASK YOUR", "AJJI", 140, 130)),
-    ("so which one",   "clip2", NT),
+    ("so which one",   "mont", NT),
     ("which word in",  "teastall", TT("YOUR WORD?", "comment with your ooru", 130, 70)),
     ("comment it",     "phone", TT("COMMENT", "your ooru + your word", 140, 70)),
     ("follow",         "phone", fol),
