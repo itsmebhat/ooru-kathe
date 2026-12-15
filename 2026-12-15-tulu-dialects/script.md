@@ -1,11 +1,11 @@
-# Tulu dialects reel: script DRAFT v5 (15 Dec 2026, not approved)
+# Tulu dialects reel: script DRAFT v6 (hook approved) (15 Dec 2026, not approved)
 
 Order (Praveen): Mangaluru vs Udupi -> Shivalli vs common -> Jain and others -> rest.
 Main source: research_praveen_report.md (Praveen's compiled report: Brigel 1872, Shankara Bhat 1970, Kekunnaya 1994, Tulu Lexicon) + his own words. ~190 words, about 80 s.
 
 ## Hook options (stop / concrete / open question / true)
-0. "The Tulu you speak? It's NOT the Tulu." 5/4/5/5  <- PICK (debate hook)
-0b. "There's no such thing as PURE Tulu. Sorry." 5/3/4/5 (spicier, more fights in comments)
+0. "The Tulu you speak? It's NOT the Tulu." 5/4/5/5  
+0b. "There's no such thing as PURE Tulu. Sorry." 5/3/4/5  <- PICK (Praveen, 15 Dec)
 0c. "Your Tulu is wrong. So is mine." 4/3/4/5
 1. "In ONE Tulunadu village, a linguist heard THREE different words for 'head'." 5/5/5/4
 2. "Mangaluru and Udupi can't agree on one Tulu word. Udupi literally swaps T and S." 4/4/4/3
@@ -14,8 +14,8 @@ Main source: research_praveen_report.md (Praveen's compiled report: Brigel 1872,
 5. "Tulu changes every few kilometres, and here's the proof." 2/2/3/4
 
 ## Voiceover
-1. (bold, slow) The Tulu you speak? / It's NOT the Tulu.
-2. It's ONE of many. / In one village, a linguist heard / THREE words for "head". / Which one is YOURS?
+1. (bold, slow) There's no such thing / as PURE Tulu. / (beat) Sorry.
+2. Every Tulu is real. / In one village, a linguist heard / THREE words for "head". / Which one is YOURS?
 
 Part 1: Mangaluru vs Udupi
 3. Start close. / Mangaluru and Udupi.
@@ -45,7 +45,7 @@ Ending
 19. Comment your ooru and your word. / Follow @oorukathe.
 
 ## On-screen text
-1 YOUR TULU ≠ THE TULU? 🤔 | 2 1 village, 3 words for HEAD
+1 NO "PURE" TULU 😬 | 2 1 village, 3 words for HEAD
 3 PART 1: MANGALURU vs UDUPI | 4 TIKKAND / SIKKAND | 5 IJJAL / IJJOL
 6 PART 2: SHIVALLI vs COMMON | 7 What? JAADO / DAADA | 8 Two: ERADU / RADDU | 9 Meal? ASHANA / ONAS | 10 Sleep: KEDONU / JEPPU | 11 Noted in 1872 (Brigel, Grammar of the Tulu Language)
 12 PART 3: KARKALA SIDE: HARE, HAADI | 13 1962 survey, 9 places | 14 Head: TARA / HARE / SARE / ARE | 15 PERADALA: TARE · SARE · CHARE
@@ -53,12 +53,12 @@ Ending
 18 YOUR word? 👇
 
 ## Cover options
-- "YOUR TULU | is not THE Tulu"
+- "PURE TULU? | Doesn't exist"
 - "TARE or HARE?"
 - "TIKKAND or SIKKAND?"
 
 ## Caption (IG/FB)
-The Tulu you speak is not THE Tulu. It's one of many 🤔
+There's no such thing as pure Tulu. Sorry 😬 Every Tulu is real.
 
 📍 Mangaluru says tikkand, Udupi says sikkand
 🏠 At home jaado, eradu (Shivalli), outside daada, raddu
@@ -78,7 +78,7 @@ Tulu dialects Shivalli Tulu common Tulu Jain Tulu Udupi Tulu Mangalore Tulu Kark
 Tare, hare, sare, are or chare? 5 ways to say head in Tulu #shorts
 
 ## Pinned comment
-Comment your ooru + how your family says "head" 👇
+No pure Tulu, only YOUR Tulu. Comment your ooru + how your family says "head" 👇
 
 ## Fact-check notes
 - Head/leaf T/H/S/zero/Ch forms and the Dec 1962 survey: report cites D. N. Shankara Bhat, "Age-grading and Sound Change", Word (1970). Original not read. CHARE is from one village (Peradala) in Holeya and Koraga speech per the report; reel says "one village" only, no community named.
@@ -89,3 +89,6 @@ Comment your ooru + how your family says "head" 👇
 - Hare/haadi Karkala side, Jain and some Bunt families: report + boloji.
 - Kasaragod/Kundapura influence: Wikipedia + report.
 - Dropped: jeppu = open door (wrong per Praveen), Havyaka (Kannada dialect), any ranking or "pure" claims.
+
+## Comment plan
+Expect "my Tulu is the original" fights. Reply line: every dialect is real Tulu, linguists don't rank them; ask their ooru and word. Never side with a community.
