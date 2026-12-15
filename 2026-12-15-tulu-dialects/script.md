@@ -72,7 +72,7 @@ Which word in your Tulu is different from your friends'? Comment with your ooru 
 Send this to your Tulu gang and see who says what 📲
 Follow @oorukathe for more ooru kathegalu ❤️
 
-Sources: J. Brigel, Grammar of the Tulu Language (1872); D. N. Shankara Bhat (1970); K. Padmanabha Kekunnaya, A Comparative Study of Tulu Dialects; Tulu Lexicon. Words vary by family and village. Voiceover by me.
+Sources: J. Brigel, Grammar of the Tulu Language (1872); D. N. Shankara Bhat (1970); K. Padmanabha Kekunnaya, A Comparative Study of Tulu Dialects; Tulu Lexicon. Words vary by family and village. AI voiceover.
 
 #Tulu #Tulunadu #Mangaluru #Udupi #Kudla
 Tulu dialects Shivalli Tulu common Tulu Jain Tulu Udupi Tulu Mangalore Tulu Karkala
