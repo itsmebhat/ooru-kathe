@@ -50,3 +50,9 @@ Surname and community reels held viewers longest (Bangera, GSB reels). Praveen h
 - Wikipedia: Ramnath kulavis are mainly Shenai (Shenvi) surname Saraswats, Vatsa and Kaundinya gotras.
 - Caveat: kuldevta temple shows where the deity came from, not always the family's own village. Many families lost the link after migrating south (gsbkonkanis.weebly.com, a community page).
 - Thakur: FamilySearch and Ancestry give Sanskrit thakkura (lord) for Thakkar only. Thakur is a related spelling.
+
+## Narkar (follower @narkarjanki, 15 Dec 2026)
+- No solid meaning found. Wikipedia "Narkar" page only lists people with the name.
+- Anonymous Konkan surname list on Scribd (doc 431285258): "Narkar" with gotras Jamdagni, Bhargav, Kashyap; "Narkar alias Teli" with Harit gotra. No kuldevta or village given. Weak, unattributed.
+- "-kar" = from a place (Wikipedia, Kar suffix). Village for Narkar not found. Not the same as Narvekar (from Narve, Bicholim, Goa; kuldevi Kankeshwari per the same list).
+- Bhandari Kuldevat/Moolpurush diary (geocities hindubhandari) has no Narkar entry.
