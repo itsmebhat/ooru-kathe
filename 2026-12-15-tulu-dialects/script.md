@@ -44,7 +44,8 @@ Part 4: the rest
 
 Ending
 18. (smiling) So which one is YOURS? / Tare, hare, sare, are / or chare?
-19. Comment your ooru and your word. / Follow @oorukathe.
+21. Which word in YOUR Tulu / sounds totally different from your friend's? / Comment it, with your ooru.
+22. Follow @oorukathe.
 
 ## On-screen text
 1 NO "PURE" TULU 😬 | 2 1 village, 3 words for HEAD
@@ -67,7 +68,7 @@ There's no such thing as pure Tulu. Sorry 😬 Every Tulu is real.
 🌿 Karkala side: hare for head, haadi for path
 📜 A 1962 survey found four ways to say "head" among Bunts alone
 
-Which one does your family say? 👇
+Which word in your Tulu is different from your friends'? Comment with your ooru 👇
 Send this to your Tulu gang and see who says what 📲
 Follow @oorukathe for more ooru kathegalu ❤️
 
@@ -80,7 +81,7 @@ Tulu dialects Shivalli Tulu common Tulu Jain Tulu Udupi Tulu Mangalore Tulu Kark
 Tare, hare, sare, are or chare? 5 ways to say head in Tulu #shorts
 
 ## Pinned comment
-No pure Tulu, only YOUR Tulu. Comment your ooru + how your family says "head" 👇
+Which word in your Tulu sounds totally different from your friends' Tulu? Comment it with your ooru 👇
 
 ## Fact-check notes
 - Head/leaf T/H/S/zero/Ch forms and the Dec 1962 survey: report cites D. N. Shankara Bhat, "Age-grading and Sound Change", Word (1970). Original not read. CHARE is from one village (Peradala) in Holeya and Koraga speech per the report; reel says "one village" only, no community named.
