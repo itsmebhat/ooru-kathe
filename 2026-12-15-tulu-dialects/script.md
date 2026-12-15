@@ -1,4 +1,4 @@
-# Tulu dialects reel: script DRAFT v6 (hook approved) (15 Dec 2026, not approved)
+# Tulu dialects reel: script DRAFT v7 (hook approved) (15 Dec 2026, not approved)
 
 Order (Praveen): Mangaluru vs Udupi -> Shivalli vs common -> Jain and others -> rest.
 Main source: research_praveen_report.md (Praveen's compiled report: Brigel 1872, Shankara Bhat 1970, Kekunnaya 1994, Tulu Lexicon) + his own words. ~190 words, about 80 s.
@@ -19,8 +19,8 @@ Main source: research_praveen_report.md (Praveen's compiled report: Brigel 1872,
 
 Part 1: Mangaluru vs Udupi
 3. Start close. / Mangaluru and Udupi.
-4. Mangaluru says TIKKAND. / Udupi says SIKKAND.
-5. Mangaluru, IJJAL. / Udupi, IJJOL.
+4. A well? / Mangaluru says GUWEL. / Udupi says UGGEL.
+5. Curry? / Mangaluru, KAJIPU. / Udupi, KAIPU.
 
 Part 2: Shivalli vs common Tulu
 6. Now, inside one house. / At home I speak Shivalli Tulu. / Outside, common Tulu.
@@ -37,8 +37,10 @@ Part 3: Jain and others
 15. And that one village? / Peradala. / Neighbours said TARE, / SARE / and CHARE.
 
 Part 4: the rest
-16. North and south split it again. / Elder sister? / PALI up north, / PARDI down south.
+16. One researcher even drew a line. / The Netravathi river. / North of it, one Tulu. / South of it, another.
 17. Kasaragod Tulu has a Malayalam touch. / Kundapura Tulu, a Kannada touch.
+17b. (slower, softer) That 1962 linguist noticed one more thing. / Grandparents and grandkids / didn't say the same words.
+17c. So the Tulu your AJJI speaks / might stop with her. / Ask her how she says "head".
 
 Ending
 18. (smiling) So which one is YOURS? / Tare, hare, sare, are / or chare?
@@ -46,10 +48,10 @@ Ending
 
 ## On-screen text
 1 NO "PURE" TULU 😬 | 2 1 village, 3 words for HEAD
-3 PART 1: MANGALURU vs UDUPI | 4 TIKKAND / SIKKAND | 5 IJJAL / IJJOL
+3 PART 1: MANGALURU vs UDUPI | 4 Well: GUWEL / UGGEL | 5 Curry: KAJIPU / KAIPU
 6 PART 2: SHIVALLI vs COMMON | 7 What? JAADO / DAADA | 8 Two: ERADU / RADDU | 9 Meal? ASHANA / ONAS | 10 Sleep: KEDONU / JEPPU | 11 Noted in 1872 (Brigel, Grammar of the Tulu Language)
 12 PART 3: KARKALA SIDE: HARE, HAADI | 13 1962 survey, 9 places | 14 Head: TARA / HARE / SARE / ARE | 15 PERADALA: TARE · SARE · CHARE
-16 PART 4: Elder sister: PALI (north) / PARDI (south) | 17 Kasaragod ← Malayalam, Kundapura ← Kannada
+16 PART 4: NETRAVATHI = the dividing line | 17 Kasaragod ← Malayalam, Kundapura ← Kannada | 17b 1962: old vs young spoke differently | 17c Ask your ajji 👵
 18 YOUR word? 👇
 
 ## Cover options
@@ -60,7 +62,7 @@ Ending
 ## Caption (IG/FB)
 There's no such thing as pure Tulu. Sorry 😬 Every Tulu is real.
 
-📍 Mangaluru says tikkand, Udupi says sikkand
+📍 Mangaluru says guwel, Udupi says uggel
 🏠 At home jaado, eradu (Shivalli), outside daada, raddu
 🌿 Karkala side: hare for head, haadi for path
 📜 A 1962 survey found four ways to say "head" among Bunts alone
@@ -83,9 +85,10 @@ No pure Tulu, only YOUR Tulu. Comment your ooru + how your family says "head" �
 ## Fact-check notes
 - Head/leaf T/H/S/zero/Ch forms and the Dec 1962 survey: report cites D. N. Shankara Bhat, "Age-grading and Sound Change", Word (1970). Original not read. CHARE is from one village (Peradala) in Holeya and Koraga speech per the report; reel says "one village" only, no community named.
 - Brahmin vs common difference in 1872: report cites Brigel's Grammar of the Tulu Language. Original not read.
-- tikkand/sikkand, ijjal/ijjol: one Quora answer (folk). The report has no Udupi vs Mangaluru word pairs, so check by ear.
+- guwel/uggel (well), kajipu/kaipu (curry): Praveen, by ear. Meanings to confirm.
 - Shivalli words: Praveen's own. Report has Brahmin "jaane/daane"; Praveen says "jaado/daada". Both fine, we use his.
-- Pali/pardi: report's north vs south table (likely from Tulu Lexicon). Verify.
+- Pali/pardi: DROPPED (Praveen not sure).
+- Netravathi as north/south line: report, on Kekunnaya's classification ("approximate"). Age-grading (old vs young speakers differ): report, Shankara Bhat 1970.
 - Hare/haadi Karkala side, Jain and some Bunt families: report + boloji.
 - Kasaragod/Kundapura influence: Wikipedia + report.
 - Dropped: jeppu = open door (wrong per Praveen), Havyaka (Kannada dialect), any ranking or "pure" claims.
