@@ -56,3 +56,4 @@ Surname and community reels held viewers longest (Bangera, GSB reels). Praveen h
 - Anonymous Konkan surname list on Scribd (doc 431285258): "Narkar" with gotras Jamdagni, Bhargav, Kashyap; "Narkar alias Teli" with Harit gotra. No kuldevta or village given. Weak, unattributed.
 - "-kar" = from a place (Wikipedia, Kar suffix). Village for Narkar not found. Not the same as Narvekar (from Narve, Bicholim, Goa; kuldevi Kankeshwari per the same list).
 - Bhandari Kuldevat/Moolpurush diary (geocities hindubhandari) has no Narkar entry.
+- Update 15 Dec 23:20: @narkarjanki says her family names Narur village near Kudal (Sindhudurg) and kuldevta Mahalaxmi. Narur + "kar" fits Narkar. The Scribd Konkan list has "Ravalnath Mahalaxmi, Kudal-Narur" as kuldevta for some families. Family source + list, not a published etymology.
