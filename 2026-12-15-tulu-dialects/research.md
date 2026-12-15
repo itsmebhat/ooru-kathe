@@ -56,7 +56,7 @@ No ranking. "Pure Tulu" and "higher/lower" language are off. Use "Tribal/Adivasi
 
 ## Added 15 Dec (round 2, Praveen's words + more sources)
 - Praveen (Shivalli at home, common outside): jaado/daada (what), eradu/raddu (two), ashana aanda/onas aanda (had meal?), kedonu/jeppu (sleep).
-- Learn Shivalli Tulu (shivallitulu.wordpress.com): "Bakhil jeppu" = open the door; "jaado" = what; "jegh" = why; "kedhonDe" = slept; "eradh" = two; "vasthra" = clothes; "paathre" = vessels. Pattern in these words: Shivalli j where common has d (jaado/daada, jegh/daayeg). Pattern only, not sourced as a rule.
+- Learn Shivalli Tulu (shivallitulu.wordpress.com): "Bakhil jeppu" = open the door (Praveen says wrong, not used); "jaado" = what; "jegh" = why; "kedhonDe" = slept; "eradh" = two; "vasthra" = clothes; "paathre" = vessels. Pattern in these words: Shivalli j where common has d (jaado/daada, jegh/daayeg). Pattern only, not sourced as a rule.
 - Quora (Sumanth Madambadithaya, folk): coastal vs interior Tulu. Coconut tharai/sarage, morning kaande/bolpu, vessel bajana/paatre, cloth kuntu/vasthra, "what happened" daada aand/daayitha andu, "I don't know" dadana/umma enk gottijji. Udupi and Mangaluru almost the same; Puttur/Sullia side differs.
 - Quora (Mitesh Kanchan, folk): Udupi vs Mangaluru: t/s swap (tikkand/sikkand, itte/isse), a to o (ijjal/ijjol, baide/bodhe).
 - Quora (Tom Harry, folk): older named varieties Kadaba, Bellare, Marakalere, Koraga Tulu, Shivalli, Mavilan Tulu (Kannur). Unverified.

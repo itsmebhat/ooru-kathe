@@ -166,7 +166,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         for wi, w in enumerate(g):
             ws = w["s"] if wi else g[0]["s"]
             we = g[wi + 1]["s"] if wi + 1 < len(g) else end
-            txt = " ".join(("{\\c&H33CCFF&\\fscx112\\fscy112}" + x["w"].upper() + "{\\c&HFFFFFF&\\fscx100\\fscy100}") if j == wi else x["w"].upper() for j, x in enumerate(g))
+            def _t(x):
+                u = x["w"].upper()
+                return "{\\fs62}" + u + "{\\fs88}" if len(u) > 13 else u
+            txt = " ".join(("{\\c&H33CCFF&\\fscx112\\fscy112}" + _t(x) + "{\\c&HFFFFFF&\\fscx100\\fscy100}") if j == wi else _t(x) for j, x in enumerate(g))
             L.append(f"Dialogue: 0,{ass_time(ws)},{ass_time(we)},Cap,,0,0,0,,{txt}")
     open(out, "w").write(head + "\n".join(L) + "\n")
 
@@ -187,7 +190,10 @@ def main(voice, words_path, out, speed=1.1):
         o = Overlay(); build(o); o.im.save(ov)
         frames = round(length * FPS)
         zin = i % 2 == 0  # alternate push-in / pull-out
-        z = f"1+0.10*on/{frames}" if zin else f"1.10-0.10*on/{frames}"
+        zm = os.environ.get("ZMODE", "alt")
+        if zm == "in": z = f"1+0.22*on/{frames}"
+        elif zm == "out": z = f"1.20-0.20*on/{frames}"
+        else: z = f"1+0.10*on/{frames}" if zin else f"1.10-0.10*on/{frames}"
         clip = f"{WORK}/c{i}.mp4"
         run("-loop", "1", "-i", bg, "-loop", "1", "-i", ov, "-filter_complex",
             f"[0]zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps={FPS}[b];"

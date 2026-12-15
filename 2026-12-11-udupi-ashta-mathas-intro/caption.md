@@ -11,7 +11,8 @@ Send this to someone from Udupi 📲
 Follow @oorukathe for more ooru kathegalu ❤️
 Part 1 next: the successor who flew to America
 
-Sources: Udayavani, Sode Matha, Wikipedia, a Tulu researcher (Dr. Ravindra Mundkur). AI images marked Illustration.
+Sources: Udayavani, Sode Matha, Wikipedia. AI images marked Illustration.
+AI voice: the narration in this video is AI-generated audio (a cloned voice), not a live recording.
 
 #Udupi #AshtaMathas #Tulunadu #Mangaluru
 
