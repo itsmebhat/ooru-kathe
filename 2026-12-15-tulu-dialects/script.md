@@ -23,7 +23,7 @@ Part 1: Mangaluru vs Udupi
 5. Curry? / Mangaluru, KAJIPU. / Udupi, KAIPU.
 
 Part 2: Shivalli vs common Tulu
-6. Now, inside one house. / At home I speak Shivalli Tulu. / Outside, common Tulu.
+6. Now, inside one house. / In some homes, Shivalli Tulu. / Outside, common Tulu.
 7. "What?" / At home, JAADO. / Outside, DAADA.
 8. "Two." / At home, ERADU. / Outside, RADDU.
 9. "Had your meal?" / At home, ASHANA AANDA? / Outside, ONAS AANDA?
