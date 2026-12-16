@@ -77,3 +77,6 @@ Follow @oorukathe for more ooru kathegalu ❤️
 Sources: Oxford Dictionary of American Family Names, Wikipedia (Hegde), Gururaja Bhatt, Studies in Tuluva History and Culture
 #Hegde #Tulunadu #Mangaluru #Udupi #Kudla
 Hegde surname meaning Heggade Pergade Bunt Jain Havyaka Tulunadu history
+
+## Recorded (16 Dec 2026, 12:03), cleaned to 85.5 s
+Slips to fix on screen: "hung in 1800s" -> show "Hanged · 1800". Ending as recorded: "Tell us in the comment. Follow Ooru Kathe, yours could be the next." (no "Next: SHETTY").
