@@ -38,3 +38,5 @@ Barkur, Udupi
 
 # YouTube link
 https://youtube.com/shorts/K8AVKdvtbBM
+
+- Facebook: https://www.facebook.com/reel/1278641484853830 (uploaded 16 Dec 2026)

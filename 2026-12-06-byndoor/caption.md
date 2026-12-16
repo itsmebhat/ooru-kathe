@@ -31,3 +31,5 @@ Rama's bridge to Lanka from Byndoor? The legend and the records #shorts
 
 ## Post links
 - YouTube: https://youtube.com/shorts/-MiJ3ZPJgvY (uploaded 8 Dec 2026)
+
+- Facebook: https://www.facebook.com/reel/1184219034540856 (uploaded 16 Dec 2026)

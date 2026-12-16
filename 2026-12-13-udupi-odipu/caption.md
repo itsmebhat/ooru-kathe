@@ -18,3 +18,5 @@ What did your Ajji call it, Udupi or Odipu?
 Udupi or Odipu? Two origin stories #shorts
 # Status
 TODO: confirm which photo is the Chandramouleshwara temple. Not posted.
+
+- Facebook: https://www.facebook.com/reel/1728169279025404 (uploaded 16 Dec 2026)

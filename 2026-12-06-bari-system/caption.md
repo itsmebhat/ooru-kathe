@@ -27,3 +27,5 @@ Note: voice says "61 Bunt Baris" (source counts Bunt Baris only). Tingalaya / Ta
 
 ## Post links
 - YouTube: https://youtube.com/shorts/ROVs7Ye85UI (uploaded 8 Dec 2026)
+
+- Facebook: https://www.facebook.com/reel/1000920962738477 (uploaded 16 Dec 2026)

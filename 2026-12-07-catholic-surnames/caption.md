@@ -31,3 +31,5 @@ D'Souza, Lobo, Pereira: what Mangalorean Catholic surnames mean #shorts
 
 ## Post links
 - YouTube: https://youtube.com/shorts/gja4J9pLttY (uploaded 8 Dec 2026)
+
+- Facebook: https://www.facebook.com/reel/1745876320431815 (uploaded 16 Dec 2026)

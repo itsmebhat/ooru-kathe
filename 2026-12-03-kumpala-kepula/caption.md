@@ -42,3 +42,5 @@ Description: same caption as above, plus #shorts
 
 # YouTube link
 https://youtube.com/shorts/CvhoM1VHcns
+
+- Facebook: https://www.facebook.com/reel/927985523669260 (uploaded 16 Dec 2026)

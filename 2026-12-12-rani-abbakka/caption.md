@@ -27,3 +27,5 @@ One Abbakka or more? What did your elders tell you?
 
 # YouTube link
 https://youtube.com/shorts/iH43bntHylg
+
+- Facebook: https://www.facebook.com/reel/1511834177583400 (uploaded 16 Dec 2026)
