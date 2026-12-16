@@ -1,3 +1,31 @@
+# One Name, Many Families, Ep 1: HEGDE (v2, 16 Dec 2026)
+
+Rule from Praveen: no jokes aimed at people who carry the surname (the WhatsApp-group line was dropped as risky).
+
+1. (fast, punchy) Hegde. / Bunt. / Jain. / Havyaka. / Saraswat.
+2. (slow) Same surname... / NOT the same family.
+3. (curious) If you're a Hegde, / your great-great-grandfather had a BIG job.
+4. It starts with one Old Kannada word. / PERGADE.
+5. Per means great. / Kade means boundary. / The big man of the village.
+6. (fun) Pergade became Heggade / the same way paalu became HAALU. / Old Kannada just dropped the P.
+7. (story) In the Alupa kings' time, / the village headman got this title.
+8. He collected the tax. / Ran the land. / Settled every fight.
+9. (fun, light) Basically panchayat president, / tax office / and court... / ONE man.
+10. Then the title got passed down. / And slowly, / a JOB became a SURNAME.
+11. That's why Bunts have it. / Jains have it. / Havyakas, Saraswats, Vokkaligas too.
+12. (serious) Some Heggades even became KINGS.
+13. Vitla was ruled by Heggades. / But the throne didn't go to the son...
+14. (fun) It went to the SISTER's son. / Want to be king? / Be the favourite NEPHEW.
+15. (serious) The last one, Ravivarma Heggade, / fought the British / and was hanged in 1800.
+16. (twist, slow) So a title that once meant / "the big man of the village"...
+17. Today it's on film posters, / courtrooms / and your college ID card.
+18. Two Hegdes might share NOTHING... / except one old job.
+19. Which Hegde are YOU? / Tell us your ooru 👇
+20. Follow Ooru Kathe. / Next: SHETTY.
+
+Fact note for line 6: Old Kannada initial p > h (pāl > hālu, per- > heg-), a standard Kannada sound change.
+
+---
 # One Name, Many Families, Ep 1: HEGDE (draft v1, 16 Dec 2026)
 
 Hook: "Hegde. Bunt. Jain. Havyaka. Saraswat. Same surname... NOT the same family."
