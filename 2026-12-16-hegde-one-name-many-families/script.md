@@ -1,8 +1,9 @@
-# One Name, Many Families, Ep 1: HEGDE (v2, 16 Dec 2026)
+# One Name, Many Families, Ep 1: HEGDE (v3, 16 Dec 2026)
 
 Rule from Praveen: no jokes aimed at people who carry the surname (the WhatsApp-group line was dropped as risky).
 
-1. (fast, punchy) Hegde. / Bunt. / Jain. / Havyaka. / Saraswat.
+1. (slow) Hegde.
+   (quick, counting) Bunt Hegde. / Jain Hegde. / Havyaka Hegde. / Saraswat Hegde.
 2. (slow) Same surname... / NOT the same family.
 3. (curious) If you're a Hegde, / your great-great-grandfather had a BIG job.
 4. It starts with one Old Kannada word. / PERGADE.
