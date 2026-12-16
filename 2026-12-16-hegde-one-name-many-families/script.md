@@ -1,4 +1,4 @@
-# One Name, Many Families, Ep 1: HEGDE (v3, 16 Dec 2026)
+# One Name, Many Families, Ep 1: HEGDE (v4, 16 Dec 2026)
 
 Rule from Praveen: no jokes aimed at people who carry the surname (the WhatsApp-group line was dropped as risky).
 
@@ -18,12 +18,13 @@ Rule from Praveen: no jokes aimed at people who carry the surname (the WhatsApp-
 13. Vitla was ruled by Heggades. / But the throne didn't go to the son...
 14. (fun) It went to the SISTER's son. / Want to be king? / Be the favourite NEPHEW.
 15. (serious) The last one, Ravivarma Heggade, / fought the British / and was hanged in 1800.
-16. (twist, slow) So a title that once meant / "the big man of the village"...
-17. Today it's on film posters, / courtrooms / and your college ID card.
+16. (twist, slow) From the big man of the village... / to the Speaker of India's Lok Sabha.
+17. One Hegde from Kowdoor / took the title that far.
 18. Two Hegdes might share NOTHING... / except one old job.
 19. Which Hegde are YOU? / Tell us your ooru 👇
 20. Follow Ooru Kathe. / Next: SHETTY.
 
+Fact note for lines 16-17: K. S. Hegde (1909-1990), born Kowdoor, Speaker of the Lok Sabha 1977-1980 (Wikipedia).
 Fact note for line 6: Old Kannada initial p > h (pāl > hālu, per- > heg-), a standard Kannada sound change.
 
 ---
