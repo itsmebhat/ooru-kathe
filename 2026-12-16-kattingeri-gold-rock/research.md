@@ -9,3 +9,8 @@
   - K.K. Hebbar had his house close to the lake.
 - K.K. Hebbar born 15 June 1911 in Kattingeri near Udupi (Wikipedia).
 - Japan: "bowl-lending" (wankashi) legends; example Ayaori Pond, items stopped after a dishonest person did not return them (note.com, one source). https://note.com/okumansama_2023/n/nb03d2f2b04bc
+
+## Follower leads for Part 2 (17 Dec 2026, from Instagram comments, unverified)
+- @saatvikpkudroli: a rock between Marakada and Adyapadi at Pulgunni with a similar gold-lending story (his father told it).
+- @jayaghosh_: "plenty of places with exactly same story all over Tulunad".
+- @drsameermada: Kattingeri Brahmasthana; Rani Baalu Madedhi of Yeliyala Janana delivered justice sitting on a rock pedestal there; a gathering place of the feudal chiefs (Balisavira magane).
