@@ -19,6 +19,10 @@ Bhat is the short form of Sanskrit bhatta, "scholar". It started as an honorific
 - Brahmins arrived in Tulunadu right from the beginning of Alupa rule and were given land grants to cultivate.
 - An epigraph lists Brahmin clan names of Udupi, including Bhatta, alongside Adiga, Ballala, Holla, Joisa, Karantha, Mayya, Tantri, Upadhyaya and others. So Bhatta sits in a long list of Brahmin titles that became surnames.
 
+## Old British books (checked 18 Dec, OCR search)
+- Sturrock 1894 (South Canara Manual): no "Bhat/Bhatta" hit in the OCR text. No book proof for the Karnataka Bhat from this source.
+- Thurston 1909 vol 1 (Castes and Tribes): has "Bhatrazu", the bards, whose "usual title is Bhat" (Telugu coast, different word from bhatta), and a short "Bhatta" entry that reads "a sub-division of Gaudo" (OCR, unclear). Use only as proof that "Bhat" can also be a bard title, which backs the "two different words" caution.
+
 ## Folk / needs checking
 - A mirror of an older Wikipedia revision said Bhat is common among Havyaka, Kota, Shivalli, Sthanika, Koteshwara, Kandavara and Hoysala Brahmins. The current Wikipedia page no longer has that line. Do not use the list until a second source confirms it (Sturrock 1894, Thurston 1909, or community pages).
 - Mundkur's TuLu Research blog: no dedicated Bhat post found yet.
