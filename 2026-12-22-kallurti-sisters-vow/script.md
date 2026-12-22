@@ -1,35 +1,64 @@
 # Kallurti: the sister's vow (Pardana Stories, Episode 2)
 
-Status: saved 22 Dec 2026, not recorded. About 185 words, about 75 s.
-Hook 3 chosen. Serious tone, no jokes (both are worshipped as daivas).
+Status: v2 for ElevenLabs, 22 Dec 2026. Voice not generated yet. Paste text: voice/eleven_text.txt
+Serious tone, no jokes. Both are worshipped as daivas.
 
-1. They cut off her brother's hand and leg. / Then KALLURTI made a vow. (low, serious)
-2. If you have a brother or a sister, / listen to this till the end.
-3. Her name was Kalamma then. / Her brother was Beera Kalkuda, a sculptor.
-4. The pardana says, he raised the giant Gommata of KARKALA.
-5. He asked the king for his pay. / He wanted to go home.
-6. The king said, / you will not work for any other kingdom. / And took his left HAND and right LEG. (pause)
-7. Beera did not stop. / He went to VENUR, / and carved another Gommata. With ONE hand.
-8. Far away, his sister knew nothing. / She cooked good food for him, / and set out to see him. (soft)
-9. On the way, she heard the news.
-10. She asked him, what happened to you? / He had stolen nothing. He had told no lie. / This was the price of good WORK.
-11. He had stayed silent. / SHE did not.
-12. The pardana says both vanished into maya, / and came back as daivas. / Kalkuda. And KALLURTI.
-13. Now the twist. / Karkala's statue has an inscription, from 1432. / It names the king. It does not name Kalkuda. (slow)
-14. The stone forgot him. / His sister's song did not.
-15. Share this with your brother or sister. / And tell us, which version did your ajji tell you?
+They cut off her brother's hand... and his leg. Then ಕಲ್ಲುರ್ಟಿ made a vow.
 
-## On-screen text
-Kalamma → KALLURTI · Karkala · Left hand, right leg · Venur, with ONE hand · Karkala inscription, 1432 · No sculptor's name
+If you have a brother or a sister, listen to this till the end.
 
-## Pronunciation
-Kallurti (kal-LUR-ti), Kalkuda (KAL-ku-da), Beera (BEE-ra), Venur (VAY-noor).
+This is not from a history book. It is from a ಪಾಡ್ದನ. A song our elders carried for hundreds of years.
+
+Her name was ಕಾಳಮ್ಮ then. And her brother was ಬೀರ ಕಲ್ಕುಡ. A sculptor.
+
+The song says, it was he who raised the giant ಗೊಮ್ಮಟ of ಕಾರ್ಕಳ.
+
+And when it was done, he asked for only one thing. His pay... and to go home.
+
+But the king said, you will not make this for anyone else.
+
+And he took his left hand. And his right leg.
+
+ಬೀರ did not stop. He went to ವೇಣೂರು. And he carved another ಗೊಮ್ಮಟ.
+
+With ONE hand.
+
+Far away, his sister knew nothing. She cooked good food for him, and set out to see her brother.
+
+And on the way... she heard.
+
+She reached him. She asked, what happened to you?
+
+He had stolen nothing. He had told no lie. This was the price of good work.
+
+He had stayed silent, all that time.
+
+SHE did not.
+
+The song says, brother and sister vanished together. And they came back as daivas. ಕಲ್ಕುಡ... and ಕಲ್ಲುರ್ಟಿ.
+
+Now the twist.
+
+Go to ಕಾರ್ಕಳ. There is an inscription, from fourteen thirty-two. It has the king's name.
+
+It does not say ಕಲ್ಕುಡ.
+
+And between the ಕಾರ್ಕಳ statue and the ವೇಣೂರು statue, there are a hundred and seventy-two years. So history cannot tell us who carved them both.
+
+But for our elders, the answer was always in the song.
+
+There are many versions of this story. Which one did your ajji tell you? Tell us in the comments.
+
+And send this to your brother, or your sister.
+
+Follow ಊರು ಕಥೆ.
+
+## Fact check (22 Dec)
+- Pay asked, left hand and right leg, then Venur: Thurston 1909, retelling Burnell (Wikisource). One other version swaps the sides.
+- Kalamma, the food, hearing the news on the way, vanishing together: 2017 IAFOR paper on "Beera Kalkuda" in Tulu Paddana Samputa.
+- The vow, both became daivas: Wikipedia (Buta Kola).
+- Karkala statue 13 Feb 1432, inscription names Vira Pandya: Wikipedia, citing Hultzsch. Venur statue 1604: Wikipedia, Jain Heritage Centres. Gap 172 years.
 
 ## Do not say
-- "This really happened." Keep "the pardana says".
-- Anything against Jains, or any king's name.
-- Any joke or gory picture. Show the statue, tools, food basket.
-
-## Verify before recording
-- Hand/leg sides differ by version: Thurston and Wikipedia say left hand (arm) and right leg, yensures.com says right hand and left leg.
-- Venur's statue is usually dated 1604 (from Claude's knowledge, check), much later than Karkala's 1432. Reply if asked: this is the pardana's version.
+- "This really happened." Any king's name. Anything against Jains. No joke, no gory picture.
+- The father's death (left out on purpose).

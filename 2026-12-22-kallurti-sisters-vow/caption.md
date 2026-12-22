@@ -6,15 +6,15 @@
 👑 The king did not want him working for any other kingdom.
 ✋ He still went to Venur and carved another, with one hand.
 👩 His sister Kalamma set out with food for him, and heard the news on the way.
-📜 Karkala's inscription from 1432 names the king. It does not name Kalkuda. The song does.
+📜 Karkala's inscription from 1432 names the king. It does not name Kalkuda. And the Venur statue came 172 years later, so history cannot tell us who carved both. The song always had its answer.
 
 This is the pardana's version, and there are many. Which one did you hear at home? 👇
 
-Send this to your brother or sister 📲
+Share this with your brother or sister 📲
 
 Follow @oorukathe for more ooru kathegalu ❤️
 
-Sources: Thurston, Castes and Tribes of Southern India (1909), Tulu Paddana Samputa (ed. Amrutha Someshwara), Wikipedia. AI images marked Illustration.
+Voice: AI audio. Sources: Thurston, Castes and Tribes of Southern India (1909), Tulu Paddana Samputa (ed. Amrutha Someshwara), Wikipedia. AI images marked Illustration.
 
 #Kallurti #Tulunadu #Karkala #Venur
 
@@ -27,4 +27,4 @@ Which version of Kallurti and Kalkuda did your elders tell you? 👇
 Kallurti's vow: the sister of Karkala's sculptor #shorts
 
 ## Status
-Not shared. Waiting for voice recording. Add an AI voice note if he does not record it himself.
+Not shared. Waiting for voice recording.
