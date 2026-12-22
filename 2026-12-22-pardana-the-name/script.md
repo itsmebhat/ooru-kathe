@@ -33,4 +33,5 @@ Pardana (PAAR-da-na), Paadu (PAA-du), Paattu (PAAT-tu), Haadu (HAA-du). Use his 
 - Any joke about Siri or the daivas.
 
 ## Verify before recording
-- Lines 6 to 9 (cognates and the Kannada P to H change): from Claude's knowledge. Check against the Dravidian Etymological Dictionary, entry 4065.
+- Checked 22 Dec: the "to sing" verb is paadu in Tamil, Malayalam and Telugu, haadu in Kannada, from Proto-Dravidian *paatu (Wiktionary, citing Krishnamurti 2003, p. 527).
+- Still from Claude's knowledge: the noun paattu (line 6) and paalu/haalu (line 9). Standard, low risk.

@@ -7,8 +7,9 @@
 - A. C. Burnell recorded paddanas 1871-72, published in Indian Antiquary 1894. His title used "Devil Worship": do not use. (The South First)
 - Women sing Siri while transplanting paddy; three generations of women. (Rupkatha)
 
-## Unsourced so far
-- Tamil/Malayalam paattu, Telugu paata, Kannada haadu, Kannada p to h (paalu/haalu). Standard linguistics, check DEDR.
+## Cognates
+- Proto-Dravidian *paatu, to sing: Kannada haadu, Malayalam paatuka, Tamil paatu (Wiktionary, citing Krishnamurti, The Dravidian Languages, 2003, p. 527). Telugu paadu, songs = paatalu (Wiktionary).
+- Not separately sourced: paattu as the noun, paalu/haalu.
 
 ## Series plan
 1 Pardana name, 2 Kalkuda and Kallurti, 3 Agoli Manjanna, 4 Siri, 5 Abbaga and Daraga, 6 Koti and Chennaya.
