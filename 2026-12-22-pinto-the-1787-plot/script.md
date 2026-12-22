@@ -6,7 +6,7 @@ In 1787, a Pinto plot tried to change who ruled GOA.
 
 If your surname is Pinto... this one is for you.
 
-Goa was under the Portuguese. And in a village called ಕಾಂದೋಳಿ, some priests had had enough.
+Goa was under the Portuguese. And in a village called Candolim, some priests had had enough.
 
 Why? One reason was promotion. They were passed over for bishop posts.
 

@@ -24,7 +24,7 @@ Pinto surname history Pinto Revolt 1787 Goa Candolim Mangalore Catholic
 Which Pinto are you, and where is your family from? 👇
 
 ## YouTube title
-Pinto: the 1787 plot that that had only three Pintos #shorts
+The Pinto Revolt had only three Pintos? #shorts
 
 ## Status
 Not shared. Waiting for voice recording and source checks.
