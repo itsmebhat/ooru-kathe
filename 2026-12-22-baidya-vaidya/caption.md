@@ -1,0 +1,3 @@
+# Baidya Part 1 (posted on Instagram 22 Dec 2026, https://www.instagram.com/reel/DhPFkZ7gdXy/)
+Caption is the live Instagram caption. Script and research were not saved in the earlier session.
+- YouTube: uploaded 22 Dec 2026 (see links below when added)
