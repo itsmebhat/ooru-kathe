@@ -36,3 +36,16 @@ Never post or upload anywhere.
 
 ## Output
 `final.mp4` in the reel folder: 1080x1920, 30 fps, H.264, AAC 192k, under 95 MB. Also `cover.jpg`. Commit and push to main.
+
+## Style reference
+`video-tools/animated-style/*.jpg` are three stills from the Gowda reel. Match their drawing style, light, paper grain and captions. Do not copy the people in them. If the Gowda reel's code is already in this repo, reuse its engine and helpers.
+
+## Overnight mode (only when the prompt says "overnight mode")
+Praveen is asleep, so do not wait at the gates. Replace each gate with your own check:
+1. Draw the 3 stills, look at them, fix what is weak, save them as `stills/`.
+2. Animate the first 10 seconds, check a contact sheet, fix.
+3. Build the full reel. Look at one frame every 2 seconds against the scene table and `eleven_text.txt`: spelling, wrong scene on a line, text cut off, empty space, sound in sync.
+4. Save as `draft.mp4` (not `final.mp4`) with `cover.jpg` and `notes.md` (what to check, words that sound wrong with their time, anything skipped).
+- Commit and push after each step, so nothing is lost if usage runs out. If the folder already has partial work, continue from it.
+- One reel only. Never post, upload or message anyone.
+- If push to main is refused, push a branch and write its name in `notes.md`.
