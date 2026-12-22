@@ -1,14 +1,58 @@
-# Devadiga / Moily / Sherigar (surname series) - script v3 (approved 22 Dec 2026, not yet recorded)
+# Devadiga / Moily: the ones who play for God (One Name, Many Families)
 
-1. Devadiga. Moily. Sherigar. / Three names, ONE community. (slow, proud)
-2. Quick test. / Temple festival. Close your eyes. / What do you hear FIRST? (playful)
-3. The CHENDE. / You have heard it all your life. / But did you ever ask WHO plays it?
-4. Traditionally, Devadigas. / The name says so. DEVA is the deity. ADIGA is the one who attends. / A dictionary from 1894 says: "an attendant upon an idol."
-5. And the chende is only the warm-up. / When the deity comes out for the procession, / one Devadiga dances in front, holding a SWORD. / The whole temple watches. (slow, respectful)
-6. At Barkur, their kuladevata is Ekanatheshwari, / known since the time of the Alupa kings.
-7. One source lists their clans, the baris. / Bangera. Saliyan. Kundar. / Names you see on many doors in Tulunadu.
-8. Now the TWIST. / The name means "one who attends the deity." / And one Devadiga from Moodubidire, M. Veerappa Moily, / went on to lead a whole STATE as Chief Minister. / From the temple to the Vidhana Soudha. (pause)
-9. One more trap. / Moily and Moolya sound the same. They are NOT. / A Tulu researcher links Moolya to the holy pot, and to the pot-makers.
-10. So next festival, don't just hear the chende. / Look for the family behind it. / Is Devadiga or Moily in YOUR family? / Follow @oorukathe.
+Status: v4 for ElevenLabs, 22 Dec 2026. Voice not generated yet. Paste text: voice/eleven_text.txt
 
-Notes: ~215 words, ~88 s. No hierarchy wording, no servant framing. Mayura Varma "services" tradition dropped (sounds like ranking).
+Close your eyes. Temple festival. What do you hear FIRST?
+
+The ಚೆಂಡೆ.
+
+You have heard it all your life. But did you ever ask... WHO is playing it?
+
+If your surname is ದೇವಾಡಿಗ, or ಮೊಯ್ಲಿ, you already know.
+
+Traditionally, it was the ದೇವಾಡಿಗ families. The musicians of our temples.
+
+And look at the name. ದೇವ is God. ಆಡಿಗ... one who serves. Their own association gives a more beautiful meaning.
+
+The one who entertains God.
+
+Think about that. Every singer in the world wants a big star in the front row.
+
+Their front row... was GOD.
+
+And it was not only music. In many temples, when the deity comes out for the procession, a ದೇವಾಡಿಗ walks in front, with a sword. And the whole temple goes quiet.
+
+They lit the lamps too. Hundreds of them. One by one.
+
+Now the twist.
+
+The same hands that played in the temple... also played at the WEDDING.
+
+Yes. The wedding band. It was their traditional work too.
+
+So maybe your grandparents' wedding procession, that music that woke up the whole village... was a ದೇವಾಡಿಗ family.
+
+First they called the god. Then they called the ಮದುಮಗ, who was late as usual.
+
+And today, you will find the name everywhere. Offices, colleges, Dubai, Mumbai.
+
+One small thing. Some ಶೇರಿಗಾರ್ families are ದೇವಾಡಿಗ. Some are not. That is a different story, for a different reel.
+
+So next festival, when the ಚೆಂಡೆ starts... don't just record it on your phone. Go and say thank you.
+
+ದೇವಾಡಿಗ or ಮೊಯ್ಲಿ, which one is in YOUR family? Tell us in the comments.
+
+Share this with your ದೇವಾಡಿಗ friends.
+
+Follow ಊರು ಕಥೆ.
+
+## Fact check (22 Dec)
+- Temple musicians, lamps, chende, sword dance before the deity in procession: Wikipedia (Devadiga).
+- "Who work in temples and entertains God": Karnataka Rajya Devadigara Sangha (community's own site). Kittel 1894 has "attendant".
+- Wedding band as traditional work: Daijiworld (2015).
+- Dropped: Ekanatheshwari and Alupa line, baris list (one source each), Veerappa Moily (politics), Moily vs Moolya (length).
+
+## Do not say
+- "Servant". Any ranking. That every Sherigar is Devadiga (see the Sherigar reel).
+- Kadri Gopalnath as a Devadiga: some pages list him, others say Jogi community. Leave him out.
+- Any joke on the deity or the sword dance. The joke is on the late bridegroom.

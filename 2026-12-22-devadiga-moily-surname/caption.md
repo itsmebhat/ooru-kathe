@@ -1,16 +1,29 @@
-# Caption (draft)
-🥁 Close your eyes at a temple festival. The first sound is the chende. Ever wondered who plays it?
-🛕 Devadiga. Moily. Sherigar. Three names, one community. Deva (deity) + adiga (one who attends).
-⚔️ In the procession, one Devadiga dances in front of the deity with a sword.
-🌟 M. Veerappa Moily, a Devadiga from Moodubidire, became Karnataka's Chief Minister.
-Moily and Moolya sound alike but are not the same.
-Is Devadiga or Moily in your family? 👇
-Send this to your Devadiga friends 📲
-Follow @oorukathe for more ooru kathegalu ❤️
-Sources: Kittel's Kannada-English Dictionary (1894), Wikipedia (Devadiga, Veerappa Moily), a Tulu researcher (Ravindra Mundkur). Voice recorded by me. AI images marked Illustration.
-#Devadiga #Tulunadu #Mangaluru #Kudla
-Devadiga Moily Sherigar surname meaning chende temple Tulunadu history
+# Caption (Instagram / Facebook)
 
-Pinned comment: Is Devadiga, Moily or Sherigar in your family? What did your elders do in the temple? 👇
-YouTube title: Devadiga = Who plays the chende? #shorts
-Status: script saved, not recorded. TODO: verify Barkur/Alupa line and baris list before recording.
+🥁 Close your eyes. Temple festival. What do you hear FIRST? The chende. But who is playing it?
+
+🛕 Traditionally, the Devadiga families, the musicians of our temples.
+❤️ Their own association explains the name as the one who entertains God.
+⚔️ In many temples, a Devadiga walks in front of the deity with a sword during the procession.
+🎺 The twist: the wedding band was their traditional work too.
+
+Devadiga or Moily, which one is in your family? 👇
+
+Share this with your Devadiga friends 📲
+
+Follow @oorukathe for more ooru kathegalu ❤️
+
+Voice: AI audio. Sources: Karnataka Rajya Devadigara Sangha, Wikipedia (Devadiga), Daijiworld. Images marked Illustration.
+
+#Devadiga #Tulunadu #Mangaluru #Kudla
+
+Devadiga Moily surname meaning chende temple music Tulunadu history
+
+## Pinned comment
+Which temple has the best chende in your ooru? 👇
+
+## YouTube title
+Devadiga: the family whose front row was GOD #shorts
+
+## Status
+Not shared. Waiting for ElevenLabs audio.
