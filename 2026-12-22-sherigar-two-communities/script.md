@@ -1,33 +1,55 @@
-# Sherigar: two communities, one surname (v2, hook 2 approved, not recorded)
+# Sherigar: the drum and the fort (One Name, Many Families)
 
-Length: about 65 s. Pair with the Devadiga/Moily reel (Devadiga script line 1 already names Sherigar).
-Defaults: fun and a twist in every script; end with "Share this with your <surname> friends".
+Status: v3 for ElevenLabs, 22 Dec 2026. Voice not generated yet. Paste text: voice/eleven_text.txt
+Post after the Devadiga reel, which points to this one.
 
-1. If your surname is Sherigar, / which family are YOU? (curious, direct)
-2. Quick test. / Say your surname. / Now spell it for a bank form. / Now spell it for a school register. (playful, a grin)
-3. Sherigar. Sheregar. Sherugar. / Same person. THREE spellings. / Every Sherigar has a form that got it wrong.
-4. But the spelling is not the real twist. / Two different communities carry this one name. (beat after "twist")
-5. The first family: Devadigas. / Wikipedia lists Sherigar as another name for the community. / Their own association says Devadiga comes from "Deva Adiga", / people who work in the temple. (respectful)
-6. The second family. / A 1909 book, Thurston's Castes and Tribes of Southern India, / describes the Servegara community. / Their titles: Nayak. Aiya. Rao. And SHEREGAR. (slow)
-7. Their own histories say their original home was Vijayadurga, / an old fort north of Goa.
-8. So picture this. / Two Sherigars. Same surname on the nameplate. / Same cricket team. Same bus to college. / Two different grandfather stories, and neither knew. (the twist, light and warm; imagined scene)
-9. What does "Sherigar" itself mean? / Honestly, we could not find a solid source. / If you know, tell us in the comments. (honest)
-10. We are not saying one came from the other. / Same name, different roads.
-11. Devadiga Sherigar, or Servegar Sherigar? / Comment below. / Share this with your Sherigar friends. / Follow @oorukathe. (warm)
+Two people. Same surname. ಶೇರಿಗಾರ್. One family played the drums. The other guarded the FORT.
 
-## On-screen text
-1 WHICH SHERIGAR ARE YOU? | 2 SPELL IT 👇 | 3 SHERIGAR · SHEREGAR · SHERUGAR | 4 TWO COMMUNITIES | 5 DEVADIGA: ALSO "SHERIGAR" | 6 1909: SERVEGARA | 7 HOME: VIJAYADURGA FORT | 8 SAME NAME, TWO STORIES | 9 MEANING? NOT FOUND YET | 10 NO CLAIM OF LINK | 11 WHICH SHERIGAR?
+If your surname is ಶೇರಿಗಾರ್, which family are YOU?
 
-## Pronunciation
-Sherigar "SHE-ri-gar". Servegara "SER-ve-ga-ra". Aiya "AI-ya". Vijayadurga "vi-JA-ya-DUR-ga".
+First, a small test. Write your name on a bank form.
+
+Now see how the bank writes it back. Sherigar. Sheregar. Shervegar.
+
+Three spellings. One poor man, standing in the same queue again.
+
+But here is the thing. Those spellings may be hiding two different stories.
+
+Story one. The temple.
+
+Many ದೇವಾಡಿಗ families also use the name ಶೇರಿಗಾರ್. The musicians. The ಚೆಂಡೆ you hear at every festival.
+
+Story two. The fort.
+
+A book from nineteen-oh-nine talks about a community called ಶೇರ್ವೆಗಾರ್. And it lists their titles. ನಾಯಕ್. ರಾವ್. And... Sheregar.
+
+And the meaning? ಶೇರ್ವೆ, it says, is an old Kannada word for an ARMY.
+
+They were the men of the ಕೋಟೆ. The fort. The kings of ಕೆಳದಿ brought warriors to guard their forts, all along this coast.
+
+So now imagine. Two boys in one class. The teacher calls... ಶೇರಿಗಾರ್!
+
+Both stand up.
+
+One grandfather woke up the god with a drum. The other stayed awake all night, on a fort wall.
+
+And the two boys? Fighting over the last ಗೋಳಿಬಜೆ.
+
+Did both names come from the same word? We could not find proof. So we are not saying it.
+
+And we are not ranking anyone. The drum or the fort, both were duty.
+
+So ask at home tonight. Are you the temple ಶೇರಿಗಾರ್, or the fort ಶೇರಿಗಾರ್? Tell us in the comments.
+
+Share this with your ಶೇರಿಗಾರ್ friends.
+
+Follow ಊರು ಕಥೆ.
+
+## Fact check (22 Dec)
+- Servegara: from Canarese "Serve", an army; titles Nayak, Aiya, Rao, Sheregar; invited to defend forts, hence Kotegara; Keladi rulers brought warriors called Shervegars to man forts. Old texts quoted on kshathriya.20m.com (community site). Thurston 1909 titles line matches an earlier snippet; the original page was not opened.
+- Devadigas also known as Sherigar: Wikipedia (Devadiga).
+- This replaces v2's "no solid meaning found": there is one for Servegara/Sheregar. No proof the Devadiga Sherigar comes from the same word.
+- Classroom scene is imagined.
 
 ## Do not say
-- Devadigas and Servegaras are the same, or one came from the other.
-- Any meaning for "Sherigar" itself.
-- The Vijayadurga origin is proven (their own histories).
-
-## Verify before recording
-- Line 6: full Thurston Servegara entry (only the search snippet seen). Wikisource page: Castes_and_Tribes_of_Southern_India/Servēgāra.
-- Line 7: Vijayadurga from community pages (kshathriya.20m.com). Keep "their own histories say".
-- Line 5: Sherigar as a Devadiga name is from Wikipedia and Etnopedia only. Find a second source. Deva Adiga from karnatakarajyadevadigarasangha.com/history.
-- Line 8 is an imagined scene. Swap for a plain line if you prefer.
+- The two are one community, or one came from the other. Any ranking. Any claim that a spelling is "wrong" for a family.

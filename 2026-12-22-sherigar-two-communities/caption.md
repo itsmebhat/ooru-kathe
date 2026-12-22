@@ -1,20 +1,17 @@
 # Caption (Instagram / Facebook)
 
-If your surname is Sherigar, which family are YOU? 🤔
+🥁🏰 Two people. Same surname, SHERIGAR. One family played the drums. The other guarded the fort.
 
-📍 Sherigar, Sheregar, Sherugar: every Sherigar has a form that got it wrong 😄
-📍 Devadigas: Wikipedia lists Sherigar as another name for the community
-📍 Servegara community: a 1909 book lists Sheregar among their titles
-📍 Meaning of "Sherigar" itself? No solid source found yet. Tell us if you know
+📍 Story one: many Devadiga families, our temple musicians, also use the name Sherigar.
+📍 Story two: the Shervegar community. Old books link the name to "Serve", a Kannada word for an army, and list Sheregar among their titles.
+📍 Did both come from the same word? No proof found. We are not saying it.
 
-No claim that one came from the other. Same name, different roads.
-
-Devadiga Sherigar or Servegar Sherigar? 👇
+Temple Sherigar or fort Sherigar? 👇
 
 Share this with your Sherigar friends 📲
 Follow @oorukathe for more ooru kathegalu ❤️
 
-Sources: Wikipedia (Devadiga), Karnataka Rajya Devadigara Sangha, Thurston, Castes and Tribes of Southern India (1909), Etnopedia
+Voice: AI audio. Sources: Wikipedia (Devadiga), Thurston, Castes and Tribes of Southern India (1909), kshathriya.20m.com. Images marked Illustration.
 
 #Sherigar #Tulunadu #Karnataka #Kudla
 
@@ -24,8 +21,8 @@ Sherigar surname meaning origin Devadiga Servegara Sheregar Karnataka Tulunadu
 Which Sherigar are you: Devadiga or Servegar? And how many ways has a form spelled your name? 👇
 
 # YouTube
-Title: If your surname is Sherigar, which family are you? #shorts
+Title: Sherigar: the drum or the fort? #shorts
 Description: same caption, with #shorts added.
 
 # Status
-Not recorded, not posted. Pair with the Devadiga/Moily reel. Waiting on voice and the Thurston full-entry check.
+Not recorded, not posted. Pair with the Devadiga/Moily reel. Waiting on voice.
