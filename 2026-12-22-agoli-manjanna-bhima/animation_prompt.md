@@ -4,6 +4,14 @@ Mood: big, funny folk tale, then a soft ending. He is a loved folk hero and is n
 
 Main character: Manjanna as we imagine him. Huge shoulders, round belly, thick moustache, checked lungi, towel on the shoulder, gentle sleepy eyes, childlike smile. Everything near him looks small. No club, no crown, no god symbols, no superhero costume.
 
+## Style: comic book (style test E)
+A loud, funny Indian village comic that moves.
+- Thick ink outlines, flat bright colours, halftone dots, paper print grain. Panels slide, slam, split and tilt. Some shots break out of the panel.
+- Original sound words in lettering: "KRAK!", "THUD!", "GLUP!". Speed lines, impact shake, freeze frames.
+- Snappy pose-to-pose animation, big face reactions. For the twist the panels fall away to one quiet full-page picture in soft colour.
+- Original art only. Do not copy any known comic, publisher logo or character.
+- Build in SVG or canvas.
+
 | Line | Scene |
 |---|---|
 | TWENTY kilos, picked up a bridge | OPENER: a mountain of rice on a banana leaf empties in two seconds, his face rises behind it, he burps politely. Then he lifts a stone bridge over his head. Title "20 KG RICE". |

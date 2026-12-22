@@ -15,7 +15,8 @@ Never post or upload anywhere.
 - The voice is ElevenLabs. Do not change its speed. Shorten any silence over 0.6 s. Report words that sound wrong with their time. Do not try to fix the pronunciation.
 - Sound effects from `video-tools/reel-pipeline/sfx`, quiet under the voice. No music (Praveen adds a song in Instagram).
 
-## Look: "moving storybook"
+## Look: "moving storybook" (default)
+If the reel's `animation_prompt.md` has a "## Style" section, that style replaces this look, its palette and the "Style reference" stills. The text, respect, audio and output rules always stay.
 - Layered cut-paper illustration drawn in code (SVG, canvas): 4 to 6 depth layers with slow parallax, soft paper grain, warm rim light.
 - Palette: laterite red #A6452E, palm green #2F5D3A, turmeric #E3A72F, monsoon blue-grey #3C5566, lamp cream #F6E7C8, night ink #1C1A24.
 - Real coastal Karnataka: Mangalore-tile roofs, laterite walls, areca and coconut palms, paddy, red mud roads. Nothing that looks like Kerala, Bengal or Rajasthan.

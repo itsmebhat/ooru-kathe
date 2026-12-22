@@ -4,6 +4,12 @@ Mood: royal story with light family comedy, then a proud twist about a woman.
 
 Characters, all "as we imagine": Veera Ballala, about 40, trimmed beard, simple crown, too serious. Princess Chikkayi Tayi, about 30, sharp calm eyes, she is always one step ahead of him. The Ballalthi of 1673, about 50, strong farmer's hands, silver-streaked hair, proud smile.
 
+## Style: 3D miniature world (style test D)
+A tiny handmade model of the coast, as if filmed on a table: small tiled houses, palms, a temple, a toy bus, little wooden people.
+- Three.js, low-poly, matte painted-wood look, warm soft light, shallow depth of field faked with blur layers. One continuous model where possible, the camera flies between places.
+- Wooden-peg people with painted, changing faces.
+- There is no GPU. First time 10 test frames. If the full reel would take more than 60 minutes to render, cut lights, shadows and polygons, or render at 720x1280 and scale up. If it is still too slow, switch to a 2.5D isometric version of the same model world and say so in `notes.md`.
+
 | Line | Scene |
 |---|---|
 | Name of a KING, a house in Tulunadu | OPENER: a crown rolls down a hill road, bounces through areca palms and lands on the nameplate of a tiled house: "BALLAL". The family at the door stares at it. |

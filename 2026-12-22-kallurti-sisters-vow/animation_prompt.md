@@ -4,6 +4,14 @@ Mood: serious, tender, quiet strength. NO comedy anywhere. These two are worship
 
 Special look, this replaces the "no faceless figures" rule for this reel: tell it like a lamp-lit shadow play. Brother, sister and king are dark silhouettes with warm rim light, seen from the back or side. Emotion comes from posture, hands and light. Never show the face of the brother or sister.
 
+## Style: lamp-lit shadow play (style test C)
+Black cut-out silhouettes behind a glowing cloth screen, lit by one oil lamp.
+- Only deep black, amber, dark red and cream. The cloth texture and lamp flicker are always there.
+- Figures move like jointed leather puppets: arms, head and waist turn at joints, slow and weighty. Original figures, plain coastal clothing.
+- Depth from blur and size as figures come close to the cloth. Camera moves slowly.
+- Daylight scenes (Karkala, 1432) keep the same cloth, lit pale gold.
+- Build in SVG or canvas.
+
 | Line | Scene |
 |---|---|
 | Cut off her brother's hand, vow | OPENER: a chisel falls in slow motion and hits stone, the lamp flame jumps. Behind it a woman's silhouette stands up. Title "A SISTER'S VOW". |

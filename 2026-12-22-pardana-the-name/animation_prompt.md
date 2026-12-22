@@ -4,6 +4,13 @@ Mood: warm family comedy that turns into wonder at the twist. The words are a mo
 
 Main character: the old mother language as we imagine her, a cheerful grandmother with silver hair, a plain cotton saree and a small oil lamp. Her children are three adults and one small girl. The girl is Tulu: red ribbon, holds a small cloth bundle. No flags, no caricature of any state.
 
+## Style: living letters (style test B)
+Big hand-made letters are the actors. Letters have weight, squash, hop, hide and get stolen, with small drawn characters around them.
+- Chunky rounded letters that look like painted clay or carved wood, soft shadows, flat colour backgrounds that change with each language (brick red, leaf green, turmeric, sea blue).
+- Every word in the story is physically built, broken or changed on screen. The P is a character: small, round, golden, with eyes.
+- People are simple but expressive, drawn in the same thick shapes. Fast, bouncy timing until the twist, then slow and wide.
+- Build in SVG or canvas.
+
 | Line | Scene |
 |---|---|
 | Three words... one mother | OPENER: three glowing words fly in from left, right and top, "PAATTU", "HAADU", "PAADDANA", and crash into one lamp in the grandmother's hands. She looks up, surprised. Title "ONE MOTHER". |
