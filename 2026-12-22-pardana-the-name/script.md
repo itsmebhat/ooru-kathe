@@ -1,37 +1,59 @@
 # Pardana: how the name came (Pardana Stories, Episode 1)
 
-Status: v2 saved 22 Dec 2026, not recorded. About 165 words, about 65 s.
-Hook direction from Praveen: how the word came from the Dravidian root.
+Status: v3 for ElevenLabs, 22 Dec 2026. Voice not generated yet. Paste text: voice/eleven_text.txt
+Best in Praveen's own voice if the sounds come out wrong.
 
-1. PARDANA. / This Tulu word has a root older than Tulu itself. (slow, curious)
-2. And if you speak Tulu, Kannada, Tamil or Malayalam, / YOU use the same root. (point at viewer)
-3. Long ago, these languages had one mother. / Scholars call it Proto-Dravidian.
-4. She had a small word. / PAADU. To sing.
-5. Then the children grew up, / and each one kept it differently.
-6. Tamil says PAATTU. Song. / Malayalam also, PAATTU.
-7. Telugu says PAATA.
-8. And Kannada? / Kannada changed the P to H. / Paadu became HAADU. (smile)
-9. Same as paalu, milk, / which became HAALU. / Kannada did this to everyone.
-10. And Tulu? / Tulu kept the P, / and made PARDANA. / The thing that is SUNG.
-11. Now the twist. / Other languages made a song. / Tulu made one that takes 25 HOURS. / The pardana of Siri. (pause)
-12. Pardana, paddana or paaddana? / What do they say in YOUR house?
-13. Share this with your Tulu friends.
+Tamil says பாட்டு. Kannada says ಹಾಡು. And Tulu says ಪಾಡ್ದನ. Three words... from ONE mother.
 
-## Other hooks for line 1
-- One old word gave Tamil its PAATTU, Kannada its HAADU, and Tulu its PARDANA. (Claude's pick)
-- Kannada HAADU and Tulu PARDANA. / They are from the SAME family.
+If you speak any South Indian language, that mother is yours also.
 
-## On-screen text
-PARDANA · One mother: Proto-Dravidian · PAADU = to sing · Tamil PAATTU · Telugu PAATA · Kannada P → H: HAADU · Tulu PARDANA · Siri: 25 HOURS
+Long, long ago, before Tulu, before Kannada, before Tamil... there was one old language. Scholars call it Proto-Dravidian.
 
-## Pronunciation
-Pardana (PAAR-da-na), Paadu (PAA-du), Paattu (PAAT-tu), Haadu (HAA-du). Use his own Tulu.
+And she had a small word. ಪಾಡು.
+
+To sing.
+
+Then her children grew up. They left home. And each one took that word along.
+
+Tamil kept it. பாட்டு. A song.
+
+Malayalam kept it. പാട്ട്.
+
+Telugu kept it. పాట.
+
+But Kannada? Kannada did something naughty. It took the P... and made it H.
+
+ಪಾಡು became ಹಾಡು.
+
+And not only that word. Flower was ಪೂ. Kannada made it ಹೂ. Pig is ಪಂಜಿ in Tulu. In Kannada... ಹಂದಿ.
+
+And Tulu? Tulu kept the P safe. Like ajji keeps every plastic cover.
+
+So from that old word, ಪಾಡು, Tulu made its own. ಪಾಡ್ದನ.
+
+The thing that is SUNG.
+
+Now the twist.
+
+For the others, it became a song. Three minutes, four minutes.
+
+For us, it became our history book. Our heroes, our daivas, our ooru, all inside a song. And one of them, the ಪಾಡ್ದನ of ಸಿರಿ, takes about twenty-five HOURS to sing.
+
+Nobody wrote it down for hundreds of years. Our people carried it... in the voice.
+
+ಪಾಡ್ದನ, or ಪಾರ್ದನ? How do they say it in YOUR house? Tell us in the comments.
+
+Share this with your Tulu friends.
+
+Follow ಊರು ಕಥೆ.
+
+## Fact check (22 Dec)
+- Proto-Dravidian *paattu / *paatu: Malayalam paattu, Tamil paattu, Telugu paata, Kannada haadu: Wiktionary, citing Krishnamurti (2003).
+- Paddana from the same root, "the thing sung": Naavalam (DEDR 4065).
+- Kannada p to h: Cambridge article "The History of p in Kanarese"; Narayan (LSA 2025), nearly complete by the 14th century.
+- Flower pu/hu and Tulu panji (pig): Indian Antiquary, vols 59 and 62. Handi is the everyday Kannada word.
+- Siri: about 25 hours: Wikipedia.
+- "Nobody wrote it down for hundreds of years": Burnell recorded paddanas in 1871-72 (The South First).
 
 ## Do not say
-- Tulu came from Tamil, or Tulu came from Kannada. They are sisters.
-- Tulu is the oldest language. Siri is the world's longest epic.
-- Any joke about Siri or the daivas.
-
-## Verify before recording
-- Checked 22 Dec: the "to sing" verb is paadu in Tamil, Malayalam and Telugu, haadu in Kannada, from Proto-Dravidian *paatu (Wiktionary, citing Krishnamurti 2003, p. 527).
-- Still from Claude's knowledge: the noun paattu (line 6) and paalu/haalu (line 9). Standard, low risk.
+- Tulu came from Tamil or Kannada. They are sisters. Tulu is the oldest. Any joke about Siri or the daivas.
