@@ -29,7 +29,7 @@ Come home, to Mangaluru. To ಫಳ್ನೀರ್.
 
 There is an old family here, known as the Mascarenhas PRABHUS.
 
-Yes. Two surnames. One from Portugal. And one from Goa, much older.
+Yes. Two surnames. One from Portugal. And one from HOME.
 
 One of them, Paul Mascarenhas, came back from captivity in Srirangapatna. He had to start again. And he did. With a timber business, right here.
 
