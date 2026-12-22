@@ -2,17 +2,18 @@
 
 🙏 Acharya. Achari. Achar. Looks like ONE name. Is it?
 
-📜 Acharya is Sanskrit, one who teaches right conduct. Achari is its short form
-🔨 In old South Indian temple inscriptions, the master craftsman or temple architect was called acharya or achari
-🏛️ Acharya can be a Brahmin or a Vishwakarma surname. Achari is mainly Vishwakarma
-🩺 V. S. Acharya: Udupi doctor, later Karnataka's Home Minister
+📜 Acharya is Sanskrit for a teacher. Achari is the short form.
+🔨 In old temple inscriptions, master craftsmen carried the same title.
+😮 At Pattadakal, a signature about 1,300 years old says: made by Baladeva, son of Duggi Achari. The son had already dropped the surname!
+🗿 Closer home: Shyamaraya Acharya of Karkala, one of Karnataka's most respected sculptors.
+📍 Brahmin and Vishwakarma families both use the name. No ranking here.
 
 Acharya, Achari or Achar, how does YOUR family spell it? 👇
 
-Send this to an Acharya you know 📲
+Share this with your Acharya friends 📲
 Follow @oorukathe for more ooru kathegalu ❤️
 
-Sources: Ancestry, FamilySearch, Wikipedia (V. S. Acharya, Vishwakarma community), historian Vijaya Ramaswamy (JESHO), Bharatpedia.
+Voice: AI audio. Sources: Dr. Sheelakant Pattar (early Chalukya sculptors), Vijaya Ramaswamy, Daijiworld, Wikipedia (Vishwakarma community). Images marked Illustration.
 
 #Acharya #Vishwakarma #Udupi #Tulunadu
 
@@ -22,7 +23,7 @@ Acharya Achari Achar surname meaning Vishwakarma Udupi Karnataka Tulunadu
 Acharya, Achari or Achar? Tell us your spelling and what your family does or did 👇
 
 ## YouTube title
-Acharya vs Achari: same name, DIFFERENT families? #shorts
+Achari: a surname dropped 1,300 years ago? #shorts
 
 ## Status
 Not recorded. Not posted. Series: One Name, Many Families (Hegde, Shetty, Bhat, Baidya, Devadiga, Poojary, Acharya)
