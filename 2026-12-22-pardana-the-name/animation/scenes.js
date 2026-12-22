@@ -134,11 +134,12 @@ function pig(x,y,s,t,o={}){ const w=o.walk?Math.sin(t*13)*16:0, c='#6B5A5E', d='
    +T(P('M-64 -84L-88 -150L-22 -112ZM64 -84L88 -150L22 -112Z',d)+P('M-96 -20C-96 -84 -50 -108 0 -108C50 -108 96 -84 96 -20C96 44 50 70 0 70C-50 70 -96 44 -96 -20Z',l)+EL(0,22,46,33,'#D79A9B')+EL(-16,22,8,12,d)+EL(16,22,8,12,d)+eyes(0,-32,20,{gx:o.gx||0,gy:o.gy||0,open:o.open??1,brow:o.brow})+(o.sm!=null?L(`M-22 ${n1(62-o.sm*2)}Q0 ${n1(62+o.sm*12)} 22 ${n1(62-o.sm*2)}`,d,7):'')+(o.brow>0?L('M-88 -6l-22 -14M-92 12h-26M88 -6l22 -14M92 12h26','#fff',7,'opacity=".8"'):''),150,-176,{r:o.hr||0}),x,y,{s,sx:o.flip?-1:1}); }
 const flower=(x,y,k,t)=>T(L('M0 0C-10 -90 14 -180 0 -300','#2F6A3F',22)+T(P('M0 0C40 -60 120 -60 150 -10C100 30 40 30 0 0Z','#3E7A4A'),2,-90)+T(P('M0 0C-40 -60 -120 -60 -150 -10C-100 30 -40 30 0 0Z','#4F8F4E'),-4,-150)+T([0,1,2,3,4].map(i=>T(P('M0 0C-66 -40 -72 -130 0 -156C72 -130 66 -40 0 0Z',i%2?'#E2412F':'#EF5B40')+L('M0 -20V-110','#A6281E',6,'opacity=".5"'),0,0,{r:i*72})).join('')+CI(0,0,34,C.gold)+eyes(0,-4,13,{gy:-.6,open:(t*.45)%1<.05?0:1}),0,-310,{r:Math.sin(t*2)*7,s:1.05}),x,y,{sx:k,sy:k});
 function s8(t){ const pg=t>54.35; const fo=eo(sg(t,54.35,.45)); let s=bg('#F0B63F')+rays(540,700,'#F6C861',t*.06,.7)+once('s8h',()=>cloud(180,340,.9,'#FCE6AE')+cloud(930,430,1,'#FCE6AE')+hill(1130,26,1,'#7DAE55')+hs(890,1190,280,230)+pal(700,1200,1,8)+hill(1230,16,3,'#4F8F4E')+grass(1245,'#3E7A4A',60,3,80)+hill(1420,12,2,'#3E7A4A'));
+  if(t<51.35){ const q=t-49.45, X=-160+q*760; s+=pee(X+250,1190,210,t,{walk:1,arms:1,gx:-.8,sm:-.7,mo:.6,brow:.6,r:6})+letter('H',X-60,1180-Math.abs(Math.sin(t*11))*46,190,C.orange,{r:10,sy:1+Math.sin(t*22)*.05,eyes:{r:62,at:.74,gx:.8}})+word('NOT ONLY THAT',540,600,120,C.cream,both(popIn(t,49.65,.03),bob(t,7,5),i=>({o:1-sg(t,50.95,.25)}))); }
   const f1=(1-fo); if(f1>0){ const X=-1000*fo; let q=flower(540,1270,pop(t,51.0,.55),t);
     // POO -> HOO
     const a=52.05, h=53.85, xs=spots('POO',235,540); 'POO'.split('').forEach((c,i)=>{ const f=drop(t,a,.08)(i); if(f.hide) return; if(i===0){ const off=sg(t,h-.3,.3); if(off<1) q+=pee(xs[0]-off*340,720-Math.sin(off*3)*140,235,t,Object.assign({noLegs:1,sm:off?-.8:1,mo:off?.7:0,r:-off*120,gx:.5},{sx:f.sx,sy:f.sy})); if(t>h-.05){ q+=letter('H',xs[0],720,235,C.orange,{sy:1-sq(t,h,.34),sx:1+sq(t,h,.22),eyes:{r:62,at:.74,gx:.4}}); } }
       else q+=letter(c,xs[i],720+f.dy+Math.sin(t*4+i)*8-(t>h&&t<h+.4?Math.sin((t-h)/.4*3.14)*40:0),235,'#B2452F',Object.assign({},f,{eyes:{r:60,at:.5,gx:-1+0*i,mouth:0,open:t>h-.3&&t<h+.4?1.2:1}})); });
-    q+=tag(t<52.7?'Flower: the old word':'Flower in Kannada',540,372,{s:t<52.7?pop(t,51.2):pop(t,52.7),fs:48}); s+=T(q,X,0); }
+    q+=tag(t<53.85?'Flower: the old word':'Flower in Kannada',540,372,{s:t<53.85?pop(t,51.2):pop(t,53.85),fs:48}); s+=T(q,X,0); }
   if(pg){ const q=eo(sg(t,54.4,.85)), H=57.35, mad=t>H; const X=lp(1500,540,q); const walk=t<55.2;
     // sign held on two poles behind the pig
     const turn=t>56.5&&t<H?Math.cos(sg(t,H-.45,.45)*Math.PI):1, name=t<H-.22?'PANJI':'HANDI', fl=Math.abs(turn);
@@ -146,7 +147,7 @@ function s8(t){ const pg=t>54.35; const fo=eo(sg(t,54.35,.45)); let s=bg('#F0B63
     let sg1=L('M-250 90V480M250 90V480','#7a4a2a',30)+T(R(-400,-150,800,290,'#8A5230',34)+R(-400,-150,800,270,'#C98B52',34)+L('M-360 -80H360M-360 0H360M-360 70H360','#B47840',7)+(name==='PANJI'?word(W,0,75,170,[C.gold,C.cream],i=>({eyes:i===0?{r:84,at:.66,x:25,gy:.7}:null})):word(W,0,75,170,[C.orange,C.cream],i=>({sy:1-sq(t,H,.3),sx:1+sq(t,H,.2),eyes:i===0?{r:60,at:.74,gy:.7}:null}))),0,0,{sy:Math.max(.05,fl),sx:pop(t,55.0)||.001});
     s+=T(sg1,X,640+Math.sin(t*2)*4);
     s+=pig(X-40,1262-(mad?Math.abs(Math.sin((t-H)*9))*40*Math.exp(-(t-H)*2.6):0),1.18,t,{walk,flip:false,gx:mad?0:-.2,gy:mad?-.2:-.9,brow:mad?-1.1:null,sm:mad?-1.6:1.2,open:mad?.85:1.05,hr:mad?Math.sin(t*18)*3*Math.exp(-(t-H)*1.4):0});
-    s+=tag(t<56.1?'Pig in Tulu':'Pig in Kannada',X,372,{s:t<56.1?pop(t,55.2):pop(t,56.1),fs:48}); }
+    s+=tag(t<57.13?'Pig in Tulu':'Pig in Kannada',X,372,{s:t<57.13?pop(t,55.2):pop(t,57.13),fs:48}); }
   return s; }
 
 // 9. The kitchen cupboard full of plastic covers
@@ -175,7 +176,7 @@ function s10(t){ const b=67.75; let s=bg('#3F8757')+rays(540,620,'#4C9A66',t*.08
   else { const sz=fit('PAADDANA',210,890); s+=word('PAADDANA',540,650,sz,[C.gold,C.cream],both(drop(t,b,.05),i=>({dy:t>b+.6?-Math.abs(Math.sin((t-b)*4.6-i*.5))*22:0,col:i===0?C.gold:C.cream,eyes:i===0?{r:98,at:.66,x:25,gy:.7,mouth:0,open:(t*.6)%1<.05?0:1}:null})));
     s+=tag('Tulu',540,372,{s:pop(t,b),fs:54,bg:'#B2452F'}); if(t>69.5) s+=T(word('= THE THING THAT IS SUNG',0,30,56,'#FFE09A',i=>({dy:Math.sin(t*6+i*.4)*5}),{dep:5}),540,760,{s:pop(t,68.75+.8)}); }
   s+=person(tulu({e:{sm:1,mo:t>b?.6*Math.abs(Math.sin(t*5)):.1,gx:.3,gy:-.9,bi:10,bo:10},aL:[-112,-150],aR:[140,-300]}),330,1610,1.22,t);
-  s+=bird(lp(560,690,big),lp(1190,1050,big),lp(.7,1.45,big),t,{sing:t>b})+(t>b?notes(t,790,980,b,7,{h:360,dx:60}):'');
+  s+=bird(lp(560,690,big),lp(1190,1050,big),lp(.7,1.45,big),t,{sing:t>b})+(t>b?notes(t,850,1000,b,5,{h:190,dx:40}):'');
   return s; }
 
 // 11. The twist: a radio and a clock
@@ -188,7 +189,7 @@ function s11(t){ const tw=70.95, sp=t<72?eo(sg(t,tw,.9)):1; let s='';
   if(t>73.2) s+=word('SONG',440,650,210,[C.cream,C.gold],both(popIn(t,73.45),bob(t,t<75.6?16:3,9)),{max:640});
   if(t<75.6) s+=notes(t,330,900,72.3,6,{h:300});
   // clock
-  const q=pop(t,73.95,.4), n=t<74.85?3:4, a=t<74.85?eo(sg(t,74.05,.45))*3/12*360:lp(90,120,eo(sg(t,74.9,.3))); if(q>0) s+=T(CI(0,8,142,'#120d14','opacity=".3"')+L('M-86 -118L-120 -160M86 -118L120 -160','#7d5a1a',26)+CI(-104,-138,44,C.gold)+CI(104,-138,44,C.gold)+CI(0,0,142,'#8a5a12')+CI(0,0,124,C.cream)+[...Array(12)].map((_,i)=>T(R(-4,-114,8,i%3?14:24,C.ink),0,0,{r:i*30})).join('')+P(`M0 0L0 -96A96 96 0 0 1 ${n1(96*Math.sin(a*Math.PI/180))} ${n1(-96*Math.cos(a*Math.PI/180))}Z`,'#E8743B','opacity=".55"')+T(L('M0 14V-92',C.red,11),0,0,{r:a})+CI(0,0,13,C.ink),850,1070,{s:q*(1+.05*Math.sin(t*20)*(t<75.3?1:0)),r:t<75.3?Math.sin(t*26)*2.4:0})+T(word(n+' MIN',0,0,120,C.cream,i=>({sy:1-sq(t,n===3?74.1:74.88,.25)}),{dep:7}),800,870,{s:q});
+  const q=pop(t,73.95,.4), n=t<74.85?3:4, a=t<74.85?eo(sg(t,74.05,.45))*3/12*360:lp(90,120,eo(sg(t,74.9,.3))); if(q>0) s+=T(CI(0,8,142,'#120d14','opacity=".3"')+L('M-86 -118L-120 -160M86 -118L120 -160','#7d5a1a',26)+CI(-104,-138,44,C.gold)+CI(104,-138,44,C.gold)+CI(0,0,142,'#8a5a12')+CI(0,0,124,C.cream)+[...Array(12)].map((_,i)=>T(R(-4,-114,8,i%3?14:24,C.ink),0,0,{r:i*30})).join('')+P(`M0 0L0 -96A96 96 0 0 1 ${n1(96*Math.sin(a*Math.PI/180))} ${n1(-96*Math.cos(a*Math.PI/180))}Z`,'#E8743B','opacity=".55"')+T(L('M0 14V-92',C.red,11),0,0,{r:a})+CI(0,0,13,C.ink),850,1070,{s:q*(1+.05*Math.sin(t*20)*(t<75.3?1:0)),r:t<75.3?Math.sin(t*26)*2.4:0})+T(word(n+' MIN',0,0,120,C.cream,i=>({sy:1-sq(t,n===3?74.1:74.88,.25)}),{dep:7,max:360}),800,870,{s:q});
   if(t>75.35) s+=R(-10,-10,1100,1940,'#0f1a2e',0,`opacity="${n1(sg(t,75.35,.5)*.75)}"`);
   return s; }
 
@@ -235,7 +236,7 @@ function s13(t){ let s=bg('#F0C98C')+R(-10,300,1100,500,'#F3B26B',0,'opacity=".5
   } else { const x=[215,565,875], y=[1590,1590,1600]; const who=[ajji({seed:0,top:'#8E3B52'}),{kind:'saree',hs:'bun',skin:G.LV.SK[1],top:'#2F7E94',bord:C.gold,ear:1,seed:3},tulu({seed:5})], sc=[1.2,1.22,1.02], st=[92.3,93.1,94.1];
     s+=grass(1290,'#3E7A4A',60,71,60); const my=[1125,1115,1185];
     who.forEach((p,i)=>{ const on=t>st[i]; p.e={sm:1,mo:on?.35+.25*Math.sin(t*9+i):0,gx:i===2?-.6:.6*(on?1:-1),gy:on?-.3:0,bi:on?9:3,bo:on?8:3}; p.aL=[-100,-150];p.aR=i<2?[118,-215+Math.sin(t*3)*10]:[80,-220]; s+=person(p,x[i],y[i],sc[i],t+i); });
-    const k=io(sg(t,92.35,2.0)); s+=ribbon([[236,1172],[390,1112],[545,1168],[592,1164],[730,1120],[872,1240]],C.gold,20,t,{k,wv:10});
+    const k=io(sg(t,92.35,2.0)); s+=ribbon([[236,1172],[390,1112],[545,1168],[592,1164],[735,1205],[872,1242]],C.gold,20,t,{k,wv:10});
     if(t>94.1) s+=ribbon([[878,1240],[985,1150],[940,960],[700,800],[380,820],[240,680],[540,600]],C.gold,20,t,{k:sg(t,94.2,.8),wv:16});
     if(t>92.9) s+=word('CARRIED',540,470,170,'#24667A',both(popIn(t,92.95),bob(t,7,3)));
     if(t>94.0) s+=word('IN THE VOICE',540,640,110,'#B2452F',both(popIn(t,94.1,.04),bob(t,6,3)),{dep:7}); }
@@ -265,12 +266,12 @@ const TR=[0,'iris','iris','fade','iris','push','push','push','iris','push','push
 function captions(t){ const c=G.CAPS.find(c=>t>=c[0]&&t<c[1]); if(!c) return ''; const A=G.ADV, wd=(s,f)=>[...s].reduce((a,ch)=>a+(A[ch]||550),0)*f/1000; let fs=92; const tot=f=>c[2].reduce((a,w)=>a+wd(w[0],f),0)+(c[2].length-1)*f*.27; if(tot(fs)>860) fs=fs*860/tot(fs);
   let x=540-tot(fs)/2, s=''; for(const [w,p,at] of c[2]){ const W=wd(w,fs), k=sg(t,at-.05,.12); if(k>0) s+=T(txt(w,0,0,n1(fs),p?C.gold:C.cream,{st:C.ink,sw:18}),x+W/2,1428,{s:lp(.7,1,bk(k,2.4)),o:cl(k*2)}); x+=W+fs*.27; } return s; }
 G.FRAME=t=>{ let i=S.findIndex(s=>t<s[1]); if(i<0) i=S.length-1; const [a,,fn]=S[i]; const fin=(f,i,t)=>f(t)+(LVS[i]?T(leaves(LVS[i],3+i),540,1920,{r:Math.sin(t*1.3)*.8}).replace(/^<g transform="translate\(540 1920\)/,'<g transform="translate(540 1920)').replace(/>/,'><g transform="translate(-540 -1920)">')+'</g>':''); let s=fin(fn,i,t); const D={iris:.42,push:.34,fade:.5}[TR[i]], k=TR[i]?sg(t,a,D):1;
-  if(k<1){ const p=fin(S[i-1][2],i-1,t); if(TR[i]==='iris'){ const r=io(k)*1250; s=p+`<clipPath id="iris"><circle cx="540" cy="860" r="${n1(r)}"/></clipPath><g clip-path="url(#iris)">${s}</g><circle cx="540" cy="860" r="${n1(r)}" fill="none" stroke="${C.cream}" stroke-width="22"/>`; } else if(TR[i]==='push'){ const x=1080*(1-eo(k)); s=T(p,x-1080,0)+T(s,x,0); } else s=p+T(s,0,0,{o:k}); }
+  if(k<1){ const p=fin(S[i-1][2],i-1,t); if(TR[i]==='iris'){ const r=io(k)*1250; s=p+`<clipPath id="iris"><circle cx="540" cy="860" r="${n1(r)}"/></clipPath><g clip-path="url(#iris)">${s}</g><circle cx="540" cy="860" r="${n1(r)}" fill="none" stroke="${C.cream}" stroke-width="22"/>`; } else if(TR[i]==='push'){ const x=1080*(1-eo(k)); const C1='<clipPath id="pu"><rect width="1080" height="1920"/></clipPath>', cp=q=>`<g clip-path="url(#pu)">${q}</g>`; s=C1+T(cp(p),x-1080,0)+T(cp(s),x,0); } else s=p+T(s,0,0,{o:k}); }
   return s+R(0,0,1080,1920,'url(#vig)')+T(R(0,0,168,44,C.ink,6,'opacity=".72"')+txt('Illustration',84,31,27,C.cream),90,222)+captions(t); };
 G.SCENES=S;
 G.COVER=()=>{ const t=8.9; let s=bg(C.brick)+rays(540,1080,'#C9573A',.3,.9)+dots('#fff',.05)+hill(1330,20,1,'#7F2B22');
   s+=word('3 WORDS',540,480,190,C.gold,i=>({r:(i%2?3:-3)}))+word('1 MOTHER',540,700,190,C.cream,i=>({r:(i%2?-3:3)}));
   s+=person(gran({e:{sm:1,mo:.5,bi:14,bo:14,gy:.1},aL:[-72,-160],aR:[72,-160],bL:-60,bR:60}),540,1760,1.55,3)+lamp(540,1500,1.15,t,{f:1.15,g:1.2});
-  s+=word('PAATTU',215,960,84,C.gold,i=>({eyes:i?null:{r:86,at:.66,x:25,gx:.6,gy:.6}}),{dep:6,max:330})+word('HAADU',865,960,84,'#8CC37A',i=>({eyes:i?null:{r:80,at:.66,gx:-.6,gy:.6}}),{dep:6,max:330})+word('PAADDANA',540,1690,120,C.cream,i=>({eyes:i?null:{r:86,at:.66,x:25,gy:-.6}}),{dep:6});
+  s+=word('PAATTU',245,960,84,C.gold,i=>({eyes:i?null:{r:86,at:.66,x:25,gx:.6,gy:.6}}),{dep:6,max:290})+word('HAADU',835,960,84,'#8CC37A',i=>({eyes:i?null:{r:80,at:.66,gx:-.6,gy:.6}}),{dep:6,max:290})+word('PAADDANA',540,1690,120,C.cream,i=>({eyes:i?null:{r:86,at:.66,x:25,gy:-.6}}),{dep:6});
   return s+T(leaves('#4A1512',3),0,0)+R(0,0,1080,1920,'url(#vig)')+T(R(0,0,168,44,C.ink,6,'opacity=".72"')+txt('Illustration',84,31,27,C.cream),90,222); };
 })(typeof window!=='undefined'?window:globalThis);
