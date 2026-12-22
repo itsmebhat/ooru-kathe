@@ -26,7 +26,7 @@ Not so fast.
 
 Now come home, to Tulunadu.
 
-Oxford's book of surnames has a separate entry for OUR ರೈ. A name found among the Bunts of coastal Karnataka.
+Oxford's book of surnames has a separate entry for OUR ರೈ. A name found among the ಬಂಟ್ಸ್ of coastal Karnataka.
 
 And the meaning?
 
