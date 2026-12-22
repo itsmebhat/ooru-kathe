@@ -1,0 +1,38 @@
+# Rules for every fully animated Ooru Kathe reel (Claude Code)
+
+Each reel folder has `animation_prompt.md` (scenes) and `voice/eleven_text.txt` (script). Follow this file for everything else.
+
+## Workflow. Stop at each gate and wait for Praveen's OK
+1. Read `video-tools/hyperframes/hyperframes/SKILL.md` and `hyperframes-cli/SKILL.md`, then the reel's two files.
+2. GATE 1, look: draw 3 still frames (opener, one character scene, the twist) at 1080x1920. Show them. Wait.
+3. GATE 2, motion: animate only the first 10 seconds. Show it. Wait.
+4. Build the full reel, check a contact sheet of frames, fix, then show the final.
+Never post or upload anywhere.
+
+## Audio
+- Voice file: `voice/voice_raw.mp3` (or .m4a). If it is missing, do gates 1 and 2 with placeholder timing, then ask for it.
+- Word timings: `python3 video-tools/reel-pipeline/voice.py words <audio> words.json medium "<names>"`. Every scene change follows a spoken word, never a guess.
+- The voice is ElevenLabs. Do not change its speed. Shorten any silence over 0.6 s. Report words that sound wrong with their time. Do not try to fix the pronunciation.
+- Sound effects from `video-tools/reel-pipeline/sfx`, quiet under the voice. No music (Praveen adds a song in Instagram).
+
+## Look: "moving storybook"
+- Layered cut-paper illustration drawn in code (SVG, canvas): 4 to 6 depth layers with slow parallax, soft paper grain, warm rim light.
+- Palette: laterite red #A6452E, palm green #2F5D3A, turmeric #E3A72F, monsoon blue-grey #3C5566, lamp cream #F6E7C8, night ink #1C1A24.
+- Real coastal Karnataka: Mangalore-tile roofs, laterite walls, areca and coconut palms, paddy, red mud roads. Nothing that looks like Kerala, Bengal or Rajasthan.
+- Characters need real expressive faces: eyes, brows and mouth that change with the line. No faceless figures, no stick figures, no emoji faces.
+- Characters are invented. Do not copy any known cartoon, film or game character or studio style.
+- Something new on screen every 2 to 3 seconds. No plain word card as the opener. No black bars, no empty space.
+- Motion: ease in and out, small overshoot, only transform and opacity, stagger 40 to 80 ms.
+
+## Text
+- Captions: 2 to 4 words at a time, synced to the voice, bottom third (y 1300 to 1500), cream with dark outline, punch words in turmeric. Spelling comes from `eleven_text.txt`, with Kannada words shown in English letters.
+- Big title words above y 1100. Keep everything inside x 90 to 990 and y 220 to 1560.
+- Kannada text only with a real font (Noto Sans Kannada). Check it renders.
+- Small "Illustration" label, top left, all through. Last scene: "Follow @oorukathe".
+
+## Respect
+- No joke or cartoon look for gods, daivas or worship. Show them as a lamp, a silhouette or a garland, never a face.
+- No blood, no bodies. No community shown as a villain. No real living person.
+
+## Output
+`final.mp4` in the reel folder: 1080x1920, 30 fps, H.264, AAC 192k, under 95 MB. Also `cover.jpg`. Commit and push to main.
