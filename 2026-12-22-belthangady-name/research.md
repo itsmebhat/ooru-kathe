@@ -8,3 +8,9 @@
 - Facebook group post repeats Bolter + jaggery market (not readable, not a source).
 - Not found: Mundkur/TuLu Research blog post on Belthangady (searched, nothing).
 Verdict: say "no solid meaning found yet". Never claim one.
+
+## Added 22 Dec 12:10: TuLu Research blog post 164 (22 Dec 2008)
+- Angadi originally = market town / urbanised area, not a single shop. Literal "Old shop, New shop, White shop, Salt shop" is called "not true in the historical sense".
+- Belthangadi "originally was Belle-ta-angadi, the market/town of Belle"; other Belle villages in Udupi taluk. (Post also links Bellar/Vellar fair-skinned tribals to such names: left out of the reel, community-sensitive and speculative.)
+- Post does NOT explain Bolter.
+- "boldu/bolpu = white" is real Tulu vocabulary (Bhatt grammar), but linking it to Bolter is only a sound-alike guess. Not used.
