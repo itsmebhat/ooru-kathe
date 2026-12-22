@@ -31,3 +31,5 @@ Description: same caption as above + #shorts
 - Facebook: TODO
 - YouTube: TODO
 - YouTube: https://www.youtube.com/shorts/O7Pgqlk-py8 (uploaded 22 Dec 2026)
+
+- Facebook: https://www.facebook.com/reel/2614072789072732 (posted 22 Dec 2026)
