@@ -2,28 +2,27 @@
 
 🔑 Bhandary means keeper of the treasury. So who held the KEYS?
 
-📍 Bhandar is an old Sanskrit word for a storehouse. The Bhandari kept it.
-📍 A Tulu researcher lists Bhandari with Alva, Ballala and Rai as old titles that became surnames.
-📍 A gazetteer of 1855 lists Bantwal's households: Billava, Bunt, Bhandary, Ganiga, Kulal. Bhandary had its own line.
-📍 We are not saying these are one community.
+📍 Bhandar is an old Sanskrit word for a treasury or storehouse. The Bhandari kept it.
+🚢 The twist: on old ships, the Indian sailors' Bhandary was the COOK.
+📍 The name is found on our coast, in Goa, Maharashtra, Punjab and Nepal. We are not saying they are all related.
 
-Bank form says Bhandary, school says Bhandari. Which spelling is yours? 👇
+Bhandary or Bhandari? How does your family spell it? 👇
 
 Share this with your Bhandary friends 📲
 
 Follow @oorukathe for more ooru kathegalu ❤️
 
-Voice: AI audio. Sources: Wikipedia (Bhandari), a Tulu researcher (Dr. Ravindra Mundkur), tulunadu.org. Images marked Illustration.
+Voice: AI audio. Sources: Oxford Dictionary of American Family Names, Wikipedia (Bhandari). Images marked Illustration.
 
-#Bhandary #Bantwal #Tulunadu #Mangaluru
+#Bhandary #Kudla #Tulunadu #Mangaluru
 
-Bhandary surname meaning Bhandari treasurer Tulunadu Bantwal Mangalore history
+Bhandary surname meaning Bhandari treasurer Tulunadu Mangalore history
 
 ## Pinned comment
 Bhandary or Bhandari? Which spelling does your family use? 👇
 
 ## YouTube title
-Bhandary: keeper of the treasury? #shorts
+Bhandary: treasurer on land, COOK at sea #shorts
 
 ## Status
 Not shared. Waiting for voice recording and source checks.

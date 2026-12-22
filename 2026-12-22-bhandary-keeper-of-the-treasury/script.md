@@ -1,36 +1,57 @@
 # Bhandary: keeper of the treasury (One Name, Many Families)
 
-Status: approved 22 Dec 2026, not recorded. About 140 words, about 55 s.
-Hook 1 chosen. Defaults applied: fun and a twist, neutral, share line.
+Status: v2 for ElevenLabs, 22 Dec 2026. Voice not generated yet. Paste text: voice/eleven_text.txt
 
-1. Bhandary means keeper of the treasury. / So who held the KEYS? (low, playful)
-2. If your surname is Bhandary, / this is about YOUR family.
-3. Bhandar is an old Sanskrit word. / A storehouse. A treasury.
-4. The Bhandari was the person who KEPT it.
-5. Old job titles turned into surnames. / A Tulu researcher lists Bhandari with Alva, Ballala and Rai.
-6. A gazetteer of 1855 lists the households of Bantwal. / Billava, Bunt, BHANDARY, Ganiga, Kulal. / Bhandary got its own line.
-7. And in Tulu, Bhandari is also used for another community, a service community. / One source links the name to the box of tools they carried for work.
-8. Same word. Different families. Different keys.
-9. We are not saying these are one community.
-10. Now the real twist. / Bank form says Bhandary. School says Bhandari. / The family treasurer could not even keep his own spelling safe.
-11. Bhandary in Mangaluru, Bhandari in Goa, Bhandari in Mumbai. / Which Bhandary are YOU? / Share this with your Bhandary friends.
+ಭಂಡಾರಿ means keeper of the treasury. So... who held the KEYS?
 
-## On-screen text
-Bhandar = storehouse · Bhandari = keeper · Alva, Ballala, Bhandari, Rai = old titles · 1855 Bantwal list · Bhandary / Bhandari · Which Bhandary are YOU?
+If your surname is ಭಂಡಾರಿ, this one is about YOU.
 
-## Pronunciation
-Bhandary (BHUN-da-ree), Bhandar (BHUN-dar), Billava (BIL-la-va), Ganiga (GA-ni-ga).
+Start with an old Sanskrit word. ಭಂಡಾರ. A treasury. A storehouse.
+
+And the person in charge of it? ಭಂಡಾರಿ.
+
+So this name began as a job. And think about that job.
+
+Gold. Grain. Everything the king owned... behind one door.
+
+And one person with the key.
+
+You don't give that key to the strongest man. You give it to the one you TRUST.
+
+Every house still has one, no?
+
+The person who knows exactly where the ಚಕ್ಕುಲಿ is hidden. And how many are left.
+
+That is your family ಭಂಡಾರಿ.
+
+Now the twist.
+
+Go to sea. On the old ships, Indian sailors had a ಭಂಡಾರಿ too.
+
+But he was not guarding any gold.
+
+He was... the COOK.
+
+And honestly, on a ship, in the middle of the ocean... FOOD is the treasure.
+
+So who are the ಭಂಡಾರಿ families?
+
+Not one community. You find the name on our coast, in Goa, in Maharashtra, in Punjab, even in Nepal.
+
+Same word. Different families. We are not saying they are all related.
+
+ಭಂಡಾರಿ with a Y, or with an I? How does YOUR family spell it? Tell us in the comments.
+
+And share this with your ಭಂಡಾರಿ friends.
+
+Follow ಊರು ಕಥೆ.
+
+## Why v2
+- Meaning now backed by the Oxford Dictionary of American Family Names: treasurer, keeper of a storehouse, found in many different communities.
+- New twist: "bhandary" was the cook in a lascar (Indian sailor) ship's crew (Wikipedia, Bhandari disambiguation).
+- Dropped on purpose: the line about a service community and its box of tools. Thurston does list Bhandari under Kelasi, but it can hurt people and the reel does not need it. If someone raises it in comments, stay neutral.
+- Dropped: 1855 Bantwal household list (original gazetteer not seen) and the titles list (already in the Rai reel).
+- Goa and Maharashtra: Bhandari community. Punjab and Nepal: Wikipedia, Bhandari.
 
 ## Do not say
-- Any one community owns the name.
-- Bhandary means barber.
-- Bunt Bhandary and Konkan Bhandari are the same.
-- Any ranking of groups.
-
-## Verify before recording
-- Sanskrit meaning (keeper of a storehouse) is from Wikipedia (Bhandari). Add a dictionary source.
-- Designation list is one Tulu researcher. Need a second source.
-- 1855 Bantwal list is from tulunadu.org citing a gazetteer. Check the original.
-- Line 7 is delicate: one Tulu research page quoting Thurston. Check Thurston's wording or cut it.
-- Bunt Bhandary vs Konkan Bhandari relation is unsettled. Left out.
-- Spelling joke is Claude's.
+- Any one community owns the name. Any ranking. That all Bhandarys are related.
