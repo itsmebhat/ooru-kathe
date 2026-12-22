@@ -13,7 +13,7 @@ And he took | his *left hand | and his | *right leg |
 Far away | his sister | knew *nothing | She cooked | *good food | for him | and set out | to see | her *brother |
 And on | the way | *she *heard |
 She reached him | She asked | *what happened | *to you? |
-He had *stolen | *nothing | He had told | no *lie | This was | the *price of | *good work |
+He had | *stolen *nothing | He had | told *no *lie | This was | the *price of | *good work |
 He had stayed | *silent | all that time | *SHE did | *not |
 The song says | brother and sister | *vanished together | and they | came back | as *daivas | *Kalkuda | and *Kallurti |
 Now the *twist | Go to *Karkala | There is an | *inscription | from *1432 | It has the | king's *name | It does *not say | *Kalkuda |
