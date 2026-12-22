@@ -1,34 +1,57 @@
-# Hebbar: elder Brahmins, three families (draft, not recorded)
+# Hebbar: elder Brahmins, three families (One Name, Many Families)
 
-Length: about 60 s, 150 words. Status: script approved (hook 2, "elder Brahmins"), voice not recorded.
-Default rule: end every script and caption with "Share this with your <surname> friends".
+Status: v2 for ElevenLabs, 22 Dec 2026. Voice not generated yet. Paste text: voice/eleven_text.txt
 
-## Script
-1. Hebbar means ELDER Brahmins. / But which Hebbar are YOU? (slow, curious)
-2. If your surname is Hebbar, / your family may speak Tulu, / Kannada, / or TAMIL at home. (lean in on Tamil)
-3. First, the word. / "Hebbu" means big, or elder, in Kannada. / "Haruva" means Brahmin. / So Hebbar reads as elder Brahmins.
-4. Tulu Hebbars are a Tulu-speaking community. / Wikipedia says they are originally from the PUTTUR area.
-5. Havyaka families use Hebbar too. / It sits on their surname list, / next to Bhagvat, Joisa and Sharma.
-6. Then there are the Hebbar IYENGARS. / They live in southern Karnataka, / and speak a Tamil dialect. (new tone, small surprise)
-7. Their own story says Ramanuja called the elderly Kannada Brahmins "Hebbar." / And a community grew from that name. (say "their own story", not proven)
-8. One Kannada word. / A Tulu home. / A Havyaka home. / A Tamil-speaking home. (slow, one beat each)
-9. We are not ranking anyone. / Same word, different roads.
-10. Tulu, Havyaka, or Iyengar Hebbar? / Comment below. / Share this with your Hebbar friends. / Follow @oorukathe. (warm)
+ಹೆಬ್ಬಾರ್ means ELDER Brahmins. But which ಹೆಬ್ಬಾರ್ are YOU?
 
-## On-screen text
-1 HEBBAR = ELDER BRAHMINS? | 2 TULU · KANNADA · TAMIL | 3 HEBBU (big/elder) + HARUVA (Brahmin) | 4 TULU HEBBARS: PUTTUR | 5 HAVYAKA HEBBARS | 6 HEBBAR IYENGARS | 7 THEIR OWN STORY: RAMANUJA | 8 ONE WORD, THREE HOMES | 9 NO RANKING | 10 WHICH HEBBAR ARE YOU?
+If your surname is ಹೆಬ್ಬಾರ್, your family may speak Tulu at home. Or Kannada. Or... TAMIL.
 
-## Pronunciation
-Hebbar "HEB-bar". Haruva "HA-ru-va". Say Ramanuja slowly.
+Yes, Tamil. Wait for it.
+
+First, the word.
+
+ಹಿರಿಯ. Elder. ಹಾರುವ. An old Kannada word for a Brahmin.
+
+Join them, say it fast for a few hundred years... and you get ಹೆಬ್ಬಾರ್.
+
+So in a ಹೆಬ್ಬಾರ್ house, even the one-year-old baby... is an elder.
+
+Now, who are the ಹೆಬ್ಬಾರ್ families?
+
+One. The Tulu ಹೆಬ್ಬಾರ್. Tulu at home, and you find many of them around Puttur.
+
+Two. The ಹವ್ಯಕ families. ಹೆಬ್ಬಾರ್ is on their surname list too.
+
+And three. Here is the twist.
+
+Go to Hassan. Go to Mysuru. You will meet the ಹೆಬ್ಬಾರ್ ಅಯ್ಯಂಗಾರ್.
+
+They have their own language at home. It is called... Hebbar Tamil. Tamil, mixed with Kannada.
+
+And they have their own story about the name.
+
+They say, long ago, a group of elderly Kannada Brahmins went to meet Ramanuja, near Melukote. And he lovingly called them... ಹಿರಿಯ ಹಾರುವ.
+
+That is their story. We can't prove it. But what a way to get a surname.
+
+So imagine three ಹೆಬ್ಬಾರ್ in one train. Same name on the ticket. And three different languages, when amma calls.
+
+We are not ranking anyone. Same word, different roads.
+
+Tulu, ಹವ್ಯಕ, or ಅಯ್ಯಂಗಾರ್? Tell us in the comments.
+
+Share this with your ಹೆಬ್ಬಾರ್ friends.
+
+Follow ಊರು ಕಥೆ.
+
+## Why v2
+- "Elder" is now directly backed: hebbarsabha.org gives "Hiriya Haruva" (elderly Brahmin). Wikipedia gives hebbu/hiridhu (big) + haruva.
+- Puttur is now where many live, not the origin. Sources disagree on origin (Puttur, or Kollur then Kabbinale then Puttur).
+- Hebbar Tamil: Iyengar Tamil mixed with Kannada and Sanskrit, Hassan and Mysuru area (Wikipedia, Karnataka Tamils).
+- The three-in-a-train scene is imagined.
 
 ## Do not say
-- Hebbars are one community.
-- The Ramanuja story is proven (their tradition, say so).
-- Any group is the "original" Hebbar.
-- "Big Brahmin" (use "elder").
+- "Big Brahmin". Hebbars are one community (Wikipedia lists the surname in several). The Ramanuja story as proven. Any group as the "original". Any ranking.
 
-## Verify before recording
-- Line 4: Puttur origin is from a 2020 Wikipedia mirror (Tuluva Hebbars). Needs a second source.
-- Line 6: Wikipedia says "Tamil origin" in one place and "Tamil and Kannada origin" in another. Script keeps to the dialect only.
-- Line 5: Havyaka surname list from havyaka.in/heritage.
-- Line 7: hebbarsabha.org (community's own site).
+## Sources
+Wikipedia (Hebbar, Hebbar Iyengar, Karnataka Tamils), hebbarsabha.org/about-us, havyaka.in/heritage.

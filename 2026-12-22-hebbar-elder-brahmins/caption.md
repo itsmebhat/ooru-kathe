@@ -2,10 +2,10 @@
 
 Hebbar means ELDER Brahmins. But which Hebbar are YOU? 🤔
 
-📍 "Hebbu" (big, elder) + "Haruva" (Brahmin), both Kannada words
-📍 Tulu Hebbars, said to be from the Puttur area
+📍 "Hiriya" (elder) + "Haruva" (an old Kannada word for Brahmin)
+📍 Tulu Hebbars, many of them around Puttur
 📍 Havyaka families use the name too
-📍 Hebbar Iyengars in southern Karnataka speak a Tamil dialect, and their own story links the name to Ramanuja
+📍 Hebbar Iyengars in southern Karnataka speak Hebbar Tamil, Tamil mixed with Kannada, and their own story links the name to Ramanuja
 
 One word, three homes. No ranking here, same word, different roads.
 
@@ -14,7 +14,7 @@ Tulu, Havyaka or Iyengar Hebbar? 👇
 Share this with your Hebbar friends 📲
 Follow @oorukathe for more ooru kathegalu ❤️
 
-Sources: Wikipedia (Hebbar, Iyengar, Tuluva Hebbars), hebbarsabha.org, havyaka.in
+Sources: Wikipedia (Hebbar, Hebbar Iyengar, Karnataka Tamils), hebbarsabha.org, havyaka.in
 
 #Hebbar #Tulunadu #Karnataka #Kudla
 
@@ -28,4 +28,4 @@ Title: Hebbar means elder Brahmins. But which Hebbar are you? #shorts
 Description: same caption, with #shorts added.
 
 # Status
-Not recorded, not posted. Waiting on voice and the Puttur second source.
+Not recorded, not posted. Waiting on voice.
