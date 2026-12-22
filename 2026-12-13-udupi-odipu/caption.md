@@ -20,3 +20,4 @@ Udupi or Odipu? Two origin stories #shorts
 TODO: confirm which photo is the Chandramouleshwara temple. Not posted.
 
 - Facebook: https://www.facebook.com/reel/1728169279025404 (uploaded 16 Dec 2026)
+- YouTube: https://www.youtube.com/shorts/M6PsVnaHfPk (uploaded 22 Dec 2026)

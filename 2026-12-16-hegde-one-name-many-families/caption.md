@@ -30,3 +30,4 @@ Description: same caption as above + #shorts
 - Instagram: TODO
 - Facebook: TODO
 - YouTube: TODO
+- YouTube: https://www.youtube.com/shorts/O7Pgqlk-py8 (uploaded 22 Dec 2026)

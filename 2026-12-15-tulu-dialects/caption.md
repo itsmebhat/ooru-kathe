@@ -34,3 +34,4 @@ Which word does your family say differently from your friends? Comment it with y
 - YouTube: TODO
 
 - Facebook: https://www.facebook.com/reel/1678439917413170 (uploaded 16 Dec 2026)
+- YouTube: https://www.youtube.com/shorts/U_lbJn7ZAlo (uploaded 22 Dec 2026)
