@@ -11,7 +11,7 @@ Inspired by @voice_of_belthangady. Not recorded yet. About 215 words, about 85 s
 8. Story four is the one locals tell. / Bettada budu. The foot of the hill. / I found no written source for this one. *(honest)*
 9. One page lists another meaning too: / a place where workers gathered.
 10. Belthangady taluk holds Dharmasthala and Venur, / and both have a Bahubali statue. / The town is about 60 km from Kudla, on the Chikkamagaluru road.
-11. Nobody has settled it. / Jaggery, Belle, Bolter or the hill? / Which one did YOUR family tell you? Comment below. / Follow @oorukathe.
+11. Nobody has settled it. / Jaggery, Belle, Bolter or the hill? / Which one did YOUR family tell you? Comment below. / And share this with your Belthangady friends. / Follow @oorukathe.
 
 Pronunciation: Bolter = BOL-ter. Budu = BOO-du. Belle = BEL-le.
 On-screen: BOLTER · BELTHANGADY · BELTANGADI / BELLA + ANGADI / ANGADI = MARKET TOWN / BELLE-TA-ANGADI / TULU: BOLTER / BETTADA BUDU (local version) / WORKERS' GATHERING PLACE / DHARMASTHALA · VENUR / YOUR FAMILY'S VERSION? 👇
