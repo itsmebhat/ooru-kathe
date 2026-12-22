@@ -1,36 +1,57 @@
-# Rai: a king's title (One Name, Many Families)
+# Rai: a king's title, or our own word? (One Name, Many Families)
 
-Status: approved 22 Dec 2026, not recorded. About 150 words, about 60 s.
-Hook 3 chosen. Defaults applied: fun and a twist, neutral, share line.
+Status: v2 for ElevenLabs, 22 Dec 2026. Voice not generated yet. Paste text: voice/eleven_text.txt
 
-1. The same title Bihar's landlords used / is a Tulunadu surname. RAI. (slow, surprised)
-2. If your surname is Rai, / this is YOUR story.
-3. Rai comes from Raja. KING.
-4. It was a title for rulers and chieftains all over the subcontinent.
-5. The Mughals added Rai or Raja to a chief's name when they honoured him.
-6. In Bihar and eastern Uttar Pradesh, landowners used Rai as a title.
-7. Then the British turned it into a medal. / Rai Sahib. Rai Bahadur.
-8. And on our coast, Rai became a surname. / A Tulu researcher lists it with Alva and Bhandari, names that began as titles.
-9. Roy. Ray. Rao. / SAME word. A new spelling at every railway station.
-10. We are not saying every Rai comes from kings. / Titles turned into family names.
-11. Rai in Mangaluru, Roy in Kolkata, Rao in Bengaluru. / Which spelling is YOURS? / Share this with your Rai friends.
+The same title that landlords in Bihar used... is a surname in Tulunadu.
 
-## On-screen text
-Rai = Raja = king · Mughal titles · Bihar zamindars · Rai Sahib, Rai Bahadur · Alva, Bhandari, Rai · Roy, Ray, Rao · Which spelling is YOURS?
+ರೈ.
 
-## Pronunciation
-Rai (RYE), Raja (RAH-ja), Zamindar (ZA-min-dar), Bahadur (ba-HAH-door).
+If your surname is ರೈ, wait for the twist. Because even the Oxford dictionary got stuck on YOUR name.
+
+First, go north.
+
+There, ರೈ comes from Raja. KING.
+
+Rulers used it. Chieftains used it. Landlords in Bihar and Uttar Pradesh used it.
+
+The Mughals gave it as a title. Then the British made it an award. Rai Sahib. Rai Bahadur.
+
+And the spelling kept changing. Roy. Ray. Rao.
+
+One king... and nobody could agree on the spelling.
+
+Simple, no? ರೈ means king. Finished.
+
+Not so fast.
+
+Now come home, to Tulunadu.
+
+Oxford's book of surnames has a separate entry for OUR ರೈ. A name found among the Bunts of coastal Karnataka.
+
+And the meaning?
+
+It says... unexplained.
+
+Yes. The experts in Oxford do not know.
+
+A Tulu researcher has one idea. He puts ರೈ in a list with Alva, Ballal and Bhandary. Names that may have started as titles.
+
+So it could be the same king. Or it could be a word of our own, that we forgot.
+
+We are not saying which one is right.
+
+But maybe your ajja knows. Ask him tonight... and tell us in the comments.
+
+Share this with your ರೈ friends.
+
+Follow ಊರು ಕಥೆ.
+
+## Why v2
+- v1 said the coastal surname comes from Raja. Oxford's Dictionary of American Family Names (2nd ed., 2022) gives king only for the northern Rai, and says the coastal Karnataka (Bunt) Rai is "of unexplained etymology". That is now the twist.
+- The titles list (Alva, Ballala, Bhandari, Rai) is one Tulu researcher's view, so "one idea" and "may have".
 
 ## Do not say
-- Rais descend from kings.
-- Rai is a Bunt-only name.
-- Any ranking.
+- Coastal Rai means king, as a fact. Rais descend from kings. Any ranking.
 
-## Verify before recording
-- Wikipedia Rai (title) is flagged "needs more citations". Mughal and Bihar zamindar lines need book sources (Khan 1977, Phul, K.S. Singh).
-- Oxford surname entry: Rai in Karnataka found in the Bunt community. Only a snippet seen. Get full text.
-- Designation list is the same single Tulu researcher source as Alva and Bhandary.
-- Roy and Ray as variants are in Wikipedia. Add a source for Bengal.
-- Railway station joke is Claude's.
-- No famous Rai line on purpose.
-- Alva, Bhandary and Rai share the designation-list line. Vary wording if posted close together.
+## Sources
+Oxford Reference (Rai), Wikipedia (Rai title), Tulu research blog (Dr. Ravindra Mundkur).

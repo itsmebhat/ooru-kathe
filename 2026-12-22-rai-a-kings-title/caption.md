@@ -2,13 +2,12 @@
 
 👑 The same title Bihar's landlords used is a Tulunadu surname. RAI.
 
-📍 Rai comes from Raja, king. A title for rulers and chieftains across the subcontinent.
-📍 The Mughals added it to a chief's name. The British turned it into Rai Sahib and Rai Bahadur.
-📍 A Tulu researcher lists Rai with Alva and Bhandari as names that began as titles.
-📍 Roy, Ray, Rao: the same word, new spelling at every station.
-📍 We are not saying every Rai comes from kings.
+📍 Up north, Rai comes from Raja, king. Rulers, chieftains and landlords used it.
+📍 The British turned it into Rai Sahib and Rai Bahadur.
+😮 The twist: Oxford's surname dictionary lists our coastal Rai separately, and says its origin is unexplained.
+📍 A Tulu researcher lists Rai with Alva, Ballal and Bhandary, names that may have started as titles.
 
-Rai, Roy, Ray or Rao? Which spelling is yours? 👇
+Same king, or a Tulu word we forgot? 👇
 
 Share this with your Rai friends 📲
 
@@ -21,10 +20,10 @@ Voice: AI audio. Sources: Wikipedia (Rai title, Bunt), Oxford Reference, a Tulu 
 Rai surname meaning Raja title Tulunadu Bunt Roy Ray Rao history
 
 ## Pinned comment
-Rai, Roy, Ray or Rao? Which spelling does your family use? 👇
+What did your elders say Rai means? 👇
 
 ## YouTube title
-Rai: a king's title that became a surname #shorts
+Rai: the Tulunadu surname Oxford could not explain #shorts
 
 ## Status
 Not shared. Waiting for voice recording and source checks.

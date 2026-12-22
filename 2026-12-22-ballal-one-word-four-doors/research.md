@@ -17,3 +17,6 @@
 - https://en.wikipedia.org/wiki/Alupa_dynasty
 - https://tulunadu.org/places/bantwal-and-belthangady/
 - Tulu research blog (Dr. Ravindra Mundkur)
+
+## Found later (22 Dec, fix the script before recording)
+- Wikipedia has a Ballal page: found among Shivalli Madhva Brahmins, Bunt and Jain communities; says the title reflects a CLAIM of descent from the Hoysala Ballal kings. Script line 6 ("no solid meaning found yet") and line 8 ("two communities") need updating.
