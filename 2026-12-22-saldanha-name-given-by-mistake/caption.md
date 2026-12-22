@@ -3,15 +3,15 @@
 A Dutch sailor named a bay Saldanha by MISTAKE 🤔
 
 📍 1503: Portuguese captain António de Saldanha anchors in Table Bay, South Africa
-📍 1601: a Dutch navigator reportedly mixes up the bays and gives the name to another one
-📍 The surname: name dictionaries trace it to Saldaña, a town name in Spain
+📍 1601: a Dutch navigator mixes up the bays and gives the name to another one
+📍 The surname: it may come from Saldaña, a town in Spain
 📍 In Mangaluru, families add a place to it: Umzoor Saldanha, Gadialgar Saldanha
 
 No link between Mangaluru's Saldanhas and the captain is claimed here. Many families share one surname.
 
 Umzoor, Gadialgar or another Saldanha? 👇
 
-Send this to a Saldanha you know 📲
+Share this with your Saldanha friends 📲
 Thanks @yshalisaldanha for asking 🙏
 Follow @oorukathe for more ooru kathegalu ❤️
 

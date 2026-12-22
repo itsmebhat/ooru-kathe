@@ -1,35 +1,53 @@
-# Saldanha: a name given by mistake (draft, not recorded)
+# Saldanha: a name given by mistake (One Name, Many Families)
 
-Requested by: @yshalisaldanha (DM, 22 Dec 2026)
-Angle: a Dutch sailor named a bay Saldanha by mistake. Surname link kept careful.
-Length: about 70 s. Status: draft, voice not recorded.
+Status: v2 for ElevenLabs, 22 Dec 2026. Voice not generated yet. Paste text: voice/eleven_text.txt
+Requested by: @yshalisaldanha (thank her in the caption)
 
-## Hook
-A Dutch sailor named a bay Saldanha by MISTAKE. / And the name stayed.
+A Dutch sailor named a bay Saldanha... by MISTAKE. And the name stayed.
 
-## Script
-1. A Dutch sailor named a bay Saldanha by MISTAKE. / And the name stayed.
-2. If your surname is Saldanha, this one is for you.
-3. In 1503, a Portuguese captain, António de Saldanha, anchored in Table Bay, South Africa. He made the first recorded climb of Table Mountain.
-4. Portuguese mapmakers called the spot "Saldanha's watering stop."
-5. Then, in 1601, a Dutch navigator reached another bay up the coast. He reportedly thought it was the same place. So he gave it the name Saldanha.
-6. Table Bay got a Dutch name. And Saldanha stayed on the WRONG bay.
-7. Now the surname. Name dictionaries trace Saldanha to Saldaña, a town name in Spain. One chronicler calls the captain a Castilian nobleman who came to Portugal.
-8. In Mangaluru, Konkani families who came from Goa kept the Portuguese surnames their ancestors were given. Saldanha is one of them.
-9. Local families add a place to the name. Umzoor Saldanha. Gadialgar Saldanha.
-10. We are not saying these families come from the captain. Many families share one surname.
-11. Which Saldanha are you? Umzoor, Gadialgar, or another? Comment below. Thanks @yshalisaldanha. Follow @oorukathe.
+If your surname is Saldanha, this one is for you.
+
+The year is fifteen-oh-three. A Portuguese captain, António de Saldanha, is lost in South Africa.
+
+He doesn't know where he is. So he does what we all do when the network is gone.
+
+He climbs up... to check.
+
+That was Table Mountain. The first recorded climb.
+
+And the bay below got his name. Saldanha's watering place.
+
+Then, in sixteen-oh-one, a Dutch sailor comes. He reaches a DIFFERENT bay, further north.
+
+He thinks, this must be Saldanha's bay.
+
+It was not.
+
+But the name stayed there. Even today, that place is called Saldanha Bay. And the real one became Table Bay.
+
+Now, the surname. It may come from Saldanya, a town in Spain. So a town became a man's name. And the man's name became a town again.
+
+And in Mangaluru?
+
+Konkani families who came from Goa carry this name too. And some add a place to it.
+
+Umzoor Saldanha. ಗಡಿಯಲ್ಗಾರ್ Saldanha.
+
+Because here, one Saldanha is never enough. You have to ask... WHICH Saldanha?
+
+We are not saying these families come from that captain. Many families share one name.
+
+So, which Saldanha are you? Tell us in the comments.
+
+Share this with your Saldanha friends.
+
+Follow ಊರು ಕಥೆ.
+
+## Fact check (22 Dec)
+- 1601 mix-up of the bays: now backed by several pages (Wikipedia, capeinfo.com, a South African family history blog, World Heritage of Portuguese Origin).
+- He climbed the mountain to find out whether he had passed the Cape: Wikipedia, walkinafrica.com.
+- Surname from Saldaña, Spain: "may come from" (Wikipedia says possibly).
+- Umzoor / Gadialgar: Catholic Association of South Kanara. Wikipedia spells Omzoor. Confirm local spelling and sound.
 
 ## Do not say
-- Mangaluru Saldanhas descend from the captain or the Duke of Saldanha.
-- Saldaña origin as proven (dictionary theory only).
-- Any "convert/conversion" wording. No ranking of communities.
-
-## Verify before recording
-- Line 5: Spilbergen 1601 and the mistaken-landing detail rest on thin sources (Kupi history page, Wikipedia, SA History). Keep "reportedly".
-- Line 7: "name dictionaries" = Geneanet. A Hanks-style dictionary would be firmer.
-- Line 9: Umzoor / Gadialgar tags from Catholic Association of South Kanara page and Wikipedia (V.J.P. Saldanha, "Saldanha-Prabhu clan of Omzoor"). Wikipedia spells Omzoor, CASK spells Umzoor. Confirm local spelling with Praveen.
-- Captain's arrival "about 1497 in Queen Maria of Aragon's household": Wikipedia only.
-
-## Left out on purpose
-Content-farm name sites (Anglo-Saxon "Salvius", salt flats, a Portuguese town of Saldanha). They contradict each other and better sources.
+- Mangaluru Saldanhas descend from the captain. No conversion wording. No ranking.
