@@ -18,19 +18,19 @@ So in a ಹೆಬ್ಬಾರ್ house, even the one-year-old baby... is an elde
 
 Now, who are the ಹೆಬ್ಬಾರ್ families?
 
-One. The Tulu ಹೆಬ್ಬಾರ್. Tulu at home, and you find many of them around Puttur.
+One. The Tulu ಹೆಬ್ಬಾರ್. Tulu at home, and you find many of them around ಪುತ್ತೂರು.
 
 Two. The ಹವ್ಯಕ families. ಹೆಬ್ಬಾರ್ is on their surname list too.
 
 And three. Here is the twist.
 
-Go to Hassan. Go to Mysuru. You will meet the ಹೆಬ್ಬಾರ್ ಅಯ್ಯಂಗಾರ್.
+Go to ಹಾಸನ. Go to ಮೈಸೂರು. You will meet the ಹೆಬ್ಬಾರ್ ಅಯ್ಯಂಗಾರ್.
 
 They have their own language at home. It is called... Hebbar Tamil. Tamil, mixed with Kannada.
 
 And they have their own story about the name.
 
-They say, long ago, a group of elderly Kannada Brahmins went to meet Ramanuja, near Melukote. And he lovingly called them... ಹಿರಿಯ ಹಾರುವ.
+They say, long ago, a group of elderly Kannada Brahmins went to meet Ramanuja, near ಮೇಲುಕೋಟೆ. And he lovingly called them... ಹಿರಿಯ ಹಾರುವ.
 
 That is their story. We can't prove it. But what a way to get a surname.
 
