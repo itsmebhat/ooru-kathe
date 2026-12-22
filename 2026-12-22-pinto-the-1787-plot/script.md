@@ -1,34 +1,53 @@
 # Pinto: the 1787 plot (One Name, Many Families)
 
-Status: approved 22 Dec 2026, not recorded. About 155 words, about 60 s.
-Hook 1 chosen. Defaults applied: fun and a twist, neutral, share line, no conversion framing.
+Status: v3 for ElevenLabs, 22 Dec 2026. Voice not generated yet. Paste text: voice/eleven_text.txt
 
-1. A Pinto plot in 1787 nearly changed who ruled GOA. (slow, dramatic)
-2. If your surname is Pinto, / this is YOUR family's story.
-3. Three priests from Candolim planned it. / The top leaders came from the Pinto clan. / So history calls it the PINTO Revolt.
-4. Why? Some of them were passed over for bishop posts in south India.
-5. Their plan: end Portuguese rule. / They even wrote to Tipu Sultan. / Mangalore's Catholics had been taken to Seringapatam only three years before.
-6. And then, a BAKER stopped it. / They wanted him to poison the army's bread. / He went to the authorities.
-7. 47 people were punished. / Seventeen of them were priests.
-8. One of the plotters, Abbé Faria, walked into a famous novel. / The Count of MONTE CRISTO. (smile)
-9. And the name? A Franciscan priest, Fr. Manoel Pinto, was godfather to the family's founder. / The boy took the name Salvador Pinto. / A priest's name before it was a family's.
-10. We are not saying every Pinto comes from Candolim. / Many families carry the name.
-11. Pinto in Mangaluru, Pinto in Goa, Pinto in Mumbai. / Which Pinto are YOU? / Share this with your Pinto friends.
+In 1787, a Pinto plot tried to change who ruled GOA.
 
-## On-screen text
-1787 · Candolim · The Pinto Revolt · A baker · 47 punished · Abbé Faria → Monte Cristo · Fr. Manoel Pinto · Which Pinto are YOU?
+If your surname is Pinto... this one is for you.
 
-## Pronunciation
-Pinto (PIN-toh), Candolim (kan-DOH-lim), Abbé Faria (ab-BAY fa-REE-a), Seringapatam (se-RIN-ga-pa-TAM).
+Goa was under the Portuguese. And in a village called ಕಾಂದೋಳಿ, some priests had had enough.
 
-## Do not say
-- All Pintos are nobles or conspirators.
-- "Converted" (say "took the name").
-- Anything about Tipu beyond the sourced fact.
+Why? One reason was promotion. They were passed over for bishop posts.
 
-## Verify before recording
-- Wikipedia Pinto Revolt page lacks inline citations. Check baker, 47 and 17 figures, Seringapatam line against Cunha Rivara or Celsa Pinto.
-- Abbé Faria in The Count of Monte Cristo: page says "portrayed". Say "walked into" only with a second source.
-- Seringapatam line is delicate (captivity began 1784). Cut the second half of line 5 if wanted.
-- Founder's godfather detail is from the same page.
-- Bishop-post cause is one view. Another historian says personal grievances.
+So they made a plan. End Portuguese rule in Goa.
+
+They even contacted Tipu Sultan for help.
+
+And how did the secret come out?
+
+One account says... a BAKER.
+
+They wanted him to poison the army's bread. He went straight to the authorities.
+
+Never trust your secret to the man who makes your breakfast.
+
+Forty-seven people were caught. Seventeen of them were priests.
+
+And history named it... the Pinto Revolt.
+
+Now the twist.
+
+Out of those forty-seven, how many were actually Pintos?
+
+One account says... only THREE. And one of them was let off.
+
+Three Pintos. And the whole revolt got their name.
+
+We are not saying every Pinto comes from that family. Many families carry this name.
+
+Pinto from Mangaluru, Goa, or Mumbai? Tell us in the comments.
+
+Share this with your Pinto friends.
+
+Follow ಊರು ಕಥೆ.
+
+## What changed from v2 (after a fact check)
+- "Nearly changed" became "tried to change". The plot was caught before it started.
+- "Top leaders came from the Pinto clan" dropped. abbefaria.com says only three of the 47 were Pintos and one was freed. That is now the twist.
+- 47 "caught", not "punished", since at least one was freed.
+- Baker is "one account says": Geni names an informer, Antonio Eugenio Toscano, instead.
+- Dropped: Seringapatam line (delicate), Monte Cristo and the Salvador Pinto name story (length).
+
+## Sources
+Wikipedia (Pinto Revolt), abbefaria.com (Conspiracy of 1787), itsgoa.com, Geni project page.
