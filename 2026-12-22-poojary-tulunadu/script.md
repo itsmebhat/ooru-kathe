@@ -14,7 +14,7 @@ Length: about 215 words, about 85 s at 1x. Cut line 12 if over 100 s.
 9. Among the community leaders who went to meet the Guru in Kerala, / was Shedde Aithappa POOJARY.
 10. And in 1991, B. Janardhana Poojary led the rebuild of that same temple. / Rajiv Gandhi inaugurated it.
 11. Janardhana Poojary: born in Mangaluru, 1937. / A barrister, / four times MP from Mangalore. / In the 1980s, as Union Minister of State for Finance, / he ran the loan melas: camps to give bank loans to poor families. / His autobiography is named after them. *(proud, a little smile)*
-12. Now cross the Western Ghats to Maharashtra. / A Pujare family priests at Rameshwar temple in Sindhudurg... / and their families also grow ALPHONSO mangoes. *(fun)*
+12. Now go to Maharashtra. / Pujare families are the priests of Rameshwar temple in Sindhudurg. / And they also grow ALPHONSO mangoes. *(fun)*
 13. Same word. Different story.
 14. Poojary or Pujari, / how does YOUR family spell it? Comment below. / Follow @oorukathe.
 
