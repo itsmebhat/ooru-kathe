@@ -1,36 +1,57 @@
 # Gowda: the 13-day flag (One Name, Many Families)
 
-Status: approved 22 Dec 2026, not recorded. About 150 words, about 60 s.
-Hook 1 chosen. Defaults applied: fun and a twist, neutral, share line.
+Status: v2 for ElevenLabs, 22 Dec 2026. Voice not generated yet. Paste text: voice/eleven_text.txt
 
-1. A man named GOWDA ruled Mangaluru for 13 days. / In 1837. (slow, surprised)
-2. If your surname is Gowda, / this is YOUR story.
-3. The British wanted tax in CASH. / Farmers of Sullia and Puttur had always paid in grain and goods.
-4. So the farmers rose. / Twenty years BEFORE 1857.
-5. Kedambadi Ramaiah Gowda of Sullia is remembered for the flag. / A monk's flag, Kalyanaswamy's.
-6. They raised it on a hill in Mangaluru. / It flew 13 DAYS. (pause) Longer than most Mangaluru road works.
-7. That hill is still called Bavuta Gudde. / Bavuta means flag. Gudde means hill. / The name was never a mystery.
-8. And Gowda itself? / It began as a title for the head of a village. / In Tulu villages he was the "Ura Gowda".
-9. Today a 22-foot statue stands on that hill.
-10. We are not saying one story belongs to every Gowda. / The name is used by more than one community.
-11. Gowda in Sullia, Gowda in Puttur, Gowda in Bengaluru. / Which Gowda are YOU? / Share this with your Gowda friends.
+For THIRTEEN days, Mangaluru was not under the British. And one of the men behind it... was a ಗೌಡ.
 
-## On-screen text
-1837 · Tax in CASH · 20 years before 1857 · Bavuta = flag, Gudde = hill · 13 DAYS · Ura Gowda = village head · Which Gowda are YOU?
+If your surname is ಗೌಡ, this is a story you should tell your children.
 
-## Pronunciation
-Gowda (GOW-da), Kedambadi (keh-DUM-ba-dee), Kalyanaswamy (kal-YAH-na-swah-mee), Bavuta Gudde (BAH-voo-ta GOO-day).
+The year is eighteen thirty-seven. Twenty years BEFORE the famous revolt of 1857.
 
-## Do not say
-- Gowdas defeated the British.
-- All Gowdas are one community.
-- First freedom fight.
-- Ramaiah was the king. Say "remembered for the flag".
+The British had taken over ಕೊಡಗು. And in ಸುಳ್ಯ, farmers who always paid tax with their crop were told... pay in CASH.
 
-## Verify before recording
-- Wikipedia says 1837 in one place and 1834 in another. Get a date from Deccan Herald or Deccan Chronicle.
-- 13 days: Wikipedia plus a Kannada headline. Check Deccan Herald.
-- Ramaiah's exact role (leader or one of the leaders). Soften line 5 if sources differ.
-- Tax in cash cause is citation-needed on Wikipedia.
-- Ura Gowda system: Tulu Gowda page, traces to Thurston 1909. Need page numbers.
-- Road-works joke is Claude's. Cut if unwanted.
+Imagine that. No bank. No U P I. Only paddy.
+
+So they rose up.
+
+In ಸುಳ್ಯ, one man brought them together. ಕೆದಂಬಾಡಿ ರಾಮಯ್ಯ ಗೌಡ.
+
+They took the British treasury at ಬೆಳ್ಳಾರೆ. Then they marched to Mangaluru.
+
+And on the fifth of April, they raised their own flag... on a hill.
+
+You know that hill. ಬಾವುಟಗುಡ್ಡೆ.
+
+ಬಾವುಟ, a flag. ಗುಡ್ಡೆ, a hill. You have passed it a hundred times. Now you know.
+
+Thirteen days later, the British army came back, and took the city.
+
+Now the twist.
+
+The rebels were fighting for a leader called ಕಲ್ಯಾಣಸ್ವಾಮಿ. But he was already in a British jail.
+
+So who was leading the march? Another man... using his name. One account says, that was ರಾಮಯ್ಯ ಗೌಡ's idea.
+
+And the word ಗೌಡ? It began as a title. The head of a village. The one people followed.
+
+Many communities use this name. We are not saying this is every ಗೌಡ's family story.
+
+But today, his statue stands on that same hill. Next time you pass... look up.
+
+Which ooru is YOUR ಗೌಡ family from? Tell us in the comments.
+
+Share this with your ಗೌಡ friends.
+
+Follow ಊರು ಕಥೆ.
+
+## Fact check (22 Dec)
+- 5 April 1837, flag at Bavutagudda, Bellare treasury attacked, Kedambadi Ramegowda main organiser in South Canara: Deccan Herald (2020).
+- 13 days: Deccan Chronicle, Social Research Foundation paper, kodagufirst.in. Gowda Samaja gives 4 to 16 April.
+- Stand-in leader: Deccan Herald (Kalyanaswamy captured, his arrest hidden; battalion headed by Putta Basappa as Kalyanappa). The paper says it was Kedambadi Rama Gowda's suggestion ("one account").
+- 1834 on the Tulu Gowda page is the year Kodagu was annexed, not the revolt.
+- "A man named Gowda ruled Mangaluru" (v1 hook) was too strong. Several leaders. Changed to "one of the men behind it".
+- Tax in cash: iasscore.in, Wikipedia.
+
+## Leave out
+- Ramaiah Gowda's end: sources disagree (hanged at Bikarnakatte, or banished). Who hoisted the flag: sources disagree.
+- "First freedom fight". Kalyanaswamy as a true Haleri prince. Naming the Dewan's or any community's role against the rebels.

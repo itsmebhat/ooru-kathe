@@ -1,20 +1,20 @@
 # Caption (Instagram / Facebook)
 
-🚩 A man named GOWDA ruled Mangaluru for 13 days in 1837.
+🚩 For THIRTEEN days in 1837, Mangaluru was not under the British. One of the men behind it was a GOWDA.
 
-📍 The British wanted tax in cash. Farmers of Sullia and Puttur had always paid in goods.
-📍 They rose, 20 years before 1857.
-📍 Kedambadi Ramaiah Gowda is remembered for the flag on Bavuta Gudde. Bavuta = flag, Gudde = hill.
-📍 Gowda itself began as a title for a village head.
-📍 We are not saying one story belongs to every Gowda.
+🌾 Farmers of Sullia were told to pay tax in cash, not crop. They rose, 20 years before 1857.
+👤 Kedambadi Ramaiah Gowda brought them together. They took the Bellare treasury and marched to Mangaluru.
+⛰️ On 5 April 1837 they raised their flag on Bavutagudde. Bavuta = flag, Gudde = hill.
+😮 The twist: their leader Kalyanaswamy was already in jail. Another man was leading in his name.
+📍 Gowda began as a title for a village head. Many communities use it.
 
-Gowda in Sullia, Puttur or Bengaluru? 👇
+Which ooru is your Gowda family from? 👇
 
 Share this with your Gowda friends 📲
 
 Follow @oorukathe for more ooru kathegalu ❤️
 
-Voice: AI audio. Sources: Wikipedia (Amara Sullia Rebellion, Tulu Gowda, Gowda surname), Deccan Herald, Deccan Chronicle. Images marked Illustration.
+Voice: AI audio. Sources: Deccan Herald, Deccan Chronicle, Social Research Foundation paper, Wikipedia (Gowda surname). Images marked Illustration.
 
 #Gowda #Sullia #Mangaluru #Tulunadu
 
@@ -24,7 +24,7 @@ Gowda surname meaning Amara Sullia 1837 Bavuta Gudde Kedambadi Ramaiah Gowda Man
 Which Gowda are you, and where is your family from? 👇
 
 ## YouTube title
-Gowda: the man who ruled Mangaluru for 13 days #shorts
+Bavutagudde: the 13 days Mangaluru threw out the British #shorts
 
 ## Status
-Not shared. Waiting for voice recording and date check (1837).
+Not shared. Waiting for voice recording.
