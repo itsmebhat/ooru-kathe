@@ -1,35 +1,64 @@
-# Ballal: one word, four doors (One Name, Many Families)
+# Ballal: a king's name, and the Ballalthi (One Name, Many Families)
 
-Status: approved 22 Dec 2026, not recorded. About 140 words, about 55 s.
-Hook 1 chosen. Defaults applied: fun and a twist, neutral, share line.
+Status: v2 for ElevenLabs, 22 Dec 2026. Voice not generated yet. Paste text: voice/eleven_text.txt
+Replaces v1, which wrongly said no origin was found.
 
-1. Ballal was the name of a Hoysala KING. / So why do families in Tulunadu carry it? (curious)
-2. If your surname is Ballal, / this is about YOUR name.
-3. Veera Ballala the Third ruled the Hoysala empire.
-4. He married an Alupa princess of this coast, Krishnayitayi. / Their son is recorded on the Alupa throne.
-5. So the name Ballala was known here a very long time ago.
-6. But is that where the surname comes from? / No solid meaning found yet. (pause) We will not guess.
-7. What we do know: / Wikipedia says the Hoysala Ballala kings appointed Bunts as military officers. / An old Udupi inscription lists Ballala among Brahmin clan names.
-8. Two communities carry the name. / We are not saying they are connected.
-9. And tradition at Dharmasthala names Ammu BALLALTHI, wife of Birmanna Pergade.
-10. A king. A clan. A surname. A temple story. / One word, FOUR doors.
-11. Which Ballal are YOU? / Share this with your Ballal friends.
+ಬಲ್ಲಾಳ್ was the name of a KING. So how did it reach a house in Tulunadu?
 
-## On-screen text
-Veera Ballala III · Alupa princess · No meaning found yet · Bunt officers · Udupi Brahmin clan list · Ammu Ballalthi · Which Ballal are YOU?
+If your surname is ಬಲ್ಲಾಳ್, this one is for you.
 
-## Pronunciation
-Ballal (BUL-lal), Ballala (BUL-la-la), Hoysala (HOY-sa-la), Krishnayitayi (krish-NAY-ee-ta-yee), Birmanna Pergade (BIR-man-na per-GAH-day).
+The ಹೊಯ್ಸಳ kings. The ones from ಬೇಲೂರು and ಹಳೇಬೀಡು. Many of them carried one name. ಬಲ್ಲಾಳ.
+
+Around thirteen thirty-three, one of them, ವೀರ ಬಲ್ಲಾಳ, came down to our coast. To fight.
+
+And how did the war end?
+
+With a WEDDING.
+
+He married the ಅಳುಪ princess, ಚಿಕ್ಕಾಯಿ ತಾಯಿ.
+
+So he came with an army... and went back as a son-in-law. In Tulunadu, that is a bigger responsibility.
+
+After that, ಬಲ್ಲಾಳ್ became a title for local chiefs. And there were so many.
+
+ಕಾಪು. ಕಟಪಾಡಿ. ಕೂಳೂರು. ಪಣಂಬೂರು. ಜೆಪ್ಪು. ಮೂಡುಬಿದಿರೆ.
+
+It sounds like a bus route, no? Every stop had its own ಬಲ್ಲಾಳ್.
+
+Were they all family of that king? The title was a claim. Nobody can prove it for every house.
+
+Now the twist.
+
+This name was not only for men.
+
+The queen, ಚಿಕ್ಕಾಯಿ ತಾಯಿ, ruled this land herself... from ಬಾರ್ಕೂರು.
+
+And women chiefs had their own title. ಬಲ್ಲಾಳ್ತಿ.
+
+There is an inscription from sixteen seventy-three. It names a ಬಲ್ಲಾಳ್ತಿ in ಸುಳ್ಯ. And what did she own?
+
+A ಕಂಬಳ field.
+
+Three hundred and fifty years ago. A woman. With her own ಕಂಬಳ ಗದ್ದೆ.
+
+Today, families from many communities carry this name. We are not ranking anyone.
+
+So, which ooru is YOUR ಬಲ್ಲಾಳ್ family from? Tell us in the comments.
+
+Share this with your ಬಲ್ಲಾಳ್ friends.
+
+Follow ಊರು ಕಥೆ.
+
+## Fact check (22 Dec)
+- Title reflects a claim of descent from the Hoysala Ballal kings; found among Shivalli Madhva Brahmins, Bunts, Jains: Wikipedia (Ballal), citing Thurston.
+- 1333 attack by Ballala III ended in marriage to Alupa Chikkayi Tayi, who ruled from Barakuru: barkuronline.com, anveshane substack. 1336 Mudukeri inscription calls her senior queen ruling Barakuru: Tulu research blog.
+- Ballal places (Kapu, Katpadi, Kulur, Panambur, Jeppu, Mudibidri and more): Wikipedia, citing B. S. Shastry, Goa-Kanara Portuguese Relations.
+- "After that" (title spread after the marriage): boloji.com says Ballalas gained importance after it. One source.
+- 1673 inscription, Sankara Devi Ballalthi, kambala gadde in Sullia: Wikipedia, citing Quarterly Journal of the Mythic Society vol. 74.
 
 ## Do not say
-- Ballals descend from the Hoysala kings.
-- Ballal is a Bunt-only or Brahmin-only name.
-- Any meaning for Ballal.
+- Every Ballal descends from the Hoysalas. One community owns the name. Any ranking.
+- Meaning "strong/warrior": only name sites.
 
-## Verify before recording
-- No source gave the origin of the surname, so line 6 stays.
-- Veera Ballala III marriage to Krishnayitayi: Alupa dynasty page only. Get a second source on the son.
-- Bunt officers line: Wikipedia Bunt page, "known to have appointed".
-- Udupi Brahmin clan list: quoted on a Tulu research blog from an epigraph. Find the original.
-- "Ballalthi" as the woman's form is Claude's reading. Legend is tradition.
-- Alva script also uses the designation list. Keep wording different if both are recorded.
+## Part 2 idea
+Ballals in the Koti-Chennaya pardana (Padumale, Panja, Yenmoor). Ammu Ballalthi and Dharmasthala.
