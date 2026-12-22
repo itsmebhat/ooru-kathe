@@ -172,7 +172,7 @@ const cx=t=>world.crown.position; const SH=[
  [83.8,'doors',[0,5.4,18.4],[0,3.5,-1],[0,5.4,19.4],[0,3.6,-1],.9],[87.0,'doors',[1.6,5.8,20.8],[0,4.3,-1],[-.8,5.8,21.4],[0,4.3,-1],.7],
  [89.25,'end',[1.2,4.0,16.2],[0,1.7,1],[0,3.6,15.2],[0,1.7,1],.9],[92.3,'end',[0,3.6,15.0],[0,1.7,1],[0,3.5,14.4],[0,1.7,1],.5],[95.6,'end',[0,3.4,14.2],[0,2.0,1],[0,3.4,13.6],[0,2.0,1],.4]];
 export function shot(i,t){ const s=SH[i],n=SH[i+1]?SH[i+1][0]:98; if(typeof s[2]==='function') return s[2](t); const u=cl((t-s[0])/(n-s[0])); return [s[2].map((v,j)=>lp(v,s[4][j],u)),s[3].map((v,j)=>lp(v,s[5][j],u))]; }
-export function camera(t){ let i=0; while(i<SH.length-1&&t>=SH[i+1][0]) i++; let fl=0,j=-1; const f=(SH[i][6]||SH[i][3]*1||.5); const dur=k=>typeof SH[k][2]==='function'?(SH[k][3]||.5):SH[k][6]; // flight: 45% before the cue, rest after
+export function camera(t){ let i=0; while(i<SH.length-1&&t>=SH[i+1][0]) i++; let fl=0,j=-1; const f=(SH[i][6]||SH[i][3]*1||.5); const dur=k=>{ const d=typeof SH[k][2]==='function'?(SH[k][3]||.5):SH[k][6]; return k&&SH[k][1]!==SH[k-1][1]?Math.min(.56,d*.7):d; }; // flight: 45% before the cue, rest after
  let a=i,b=i,u=1; if(i+1<SH.length&&t>SH[i+1][0]-dur(i+1)*.45){ a=i;b=i+1;u=(t-SH[b][0]+dur(b)*.45)/dur(b);} else if(i>0&&t<SH[i][0]+dur(i)*.55){ a=i-1;b=i;u=(t-SH[i][0]+dur(i)*.45)/dur(i); } return {a:SH[a][1],b:SH[b][1],ia:a,ib:b,u}; }
 export const SHOTS=SH; export {A};
 
