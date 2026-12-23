@@ -1,0 +1,264 @@
+Koti Chennaya: PROMPTS FOR AI SHOTS
+
+LOOK (goes with every picture):
+Photorealistic still from a live-action Indian period film, 16:9, shot on 35mm film with an anamorphic lens, natural light only, real skin with pores and sweat, slightly messy hair, worn handloom cotton, mud and moss where it belongs, soft film grain, muted greens and earth reds, shallow focus. Coastal Karnataka (Tulunadu): laterite stone, red Mangalore-tile or thatch roofs, areca and coconut palms, monsoon-wet paddy. Not glossy, not CGI, not a painting, no beauty retouching, no perfect symmetry. No text, letters, logos or watermark. No resemblance to any actor or real person.
+
+CHARACTER PICTURES, make these first and attach them to every shot of that person:
+- DEYI: Deyi, a dark-skinned woman of about 28, strong calm eyes, hair tied back, plain moss-green handloom sari, small cloth herb bag. Plain background, front view and three-quarter view.
+- KOTI: Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow. Plain background, front view and three-quarter view.
+- CHEN: Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword. Plain background, front view and three-quarter view.
+- KING: Perumala Ballala, a heavy man of about 50 with a thick greying moustache, indigo shawl, simple gold ear studs. Plain background, front view and three-quarter view.
+- BUDY: Budyanta, a thin man of about 45, sharp face, mustard-yellow turban. Plain background, front view and three-quarter view.
+- KINNI: Kinnidaru, a woman of about 32 with the same strong eyes as Deyi, dull blue cotton sari. Plain background, front view and three-quarter view.
+- CHANDU: Chandugidi, a smooth-faced man of about 50, dark green turban, polite smile. Plain background, front view and three-quarter view.
+- DEVA: Deva Ballala, a straight-backed man of about 60, white hair and beard, plain white shawl. Plain background, front view and three-quarter view.
+
+S01 PICTURE: Close-up of Deyi, a dark-skinned woman of about 28, strong calm eyes, hair tied back, plain moss-green handloom sari, small cloth herb bag pressing crushed green herbs with steady hands, lamp light.
+S01 MOVEMENT: Her hands work, her eyes come up to us. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S02 PICTURE: Perumala Ballala, a heavy man of about 50 with a thick greying moustache, indigo shawl, simple gold ear studs turning his face away into shadow.
+S02 MOVEMENT: He turns slowly, the light leaves his eye. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S03 PICTURE: An empty battlefield of wet red mud at dawn, one broken bow, mist.
+S03 MOVEMENT: Slow push over the mud. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S04 PICTURE: Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow and Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword standing back to back in rain, looking out.
+S04 MOVEMENT: Rain runs down their faces, Chennaya's jaw tightens. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S05 PICTURE: An archer in an indigo shawl seen only from behind, bow drawn, mist in front.
+S05 MOVEMENT: String stretches. Cut before it is released. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S06 PICTURE: Sea shore near Malpe at sunrise before any town, one fishing boat.
+S06 MOVEMENT: Slow waves, slow aerial forward. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S07 PICTURE: An elderly couple in simple white cotton kneeling on wet sand beside a woven basket with a wrapped baby, golden light.
+S07 MOVEMENT: The woman lifts the cloth, her hand covers her mouth. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S08 PICTURE: A small girl in a plain ochre skirt and blouse, about 10, standing alone and small among huge forest trees, from behind and far away.
+S08 MOVEMENT: Mist moves. She looks around. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S09 PICTURE: A strong bearded man of about 40 running through forest at dusk with a palm torch, worried face.
+S09 MOVEMENT: Handheld tracking, branches pass the lens. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S10 PICTURE: Deyi, a dark-skinned woman of about 28, strong calm eyes, hair tied back, plain moss-green handloom sari, small cloth herb bag choosing leaves in a wet forest, morning.
+S10 MOVEMENT: She smells a leaf and puts it in the bag. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S11 PICTURE: Deyi, a dark-skinned woman of about 28, strong calm eyes, hair tied back, plain moss-green handloom sari, small cloth herb bag holding a bowl to the lips of a sick old villager in a mud-wall house.
+S11 MOVEMENT: He drinks, she supports his head. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S12 PICTURE: A wooden manor house of a local chief, big sloping tile roof, laterite steps, monsoon hills behind.
+S12 MOVEMENT: Slow aerial toward the house. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S13 PICTURE: Perumala Ballala, a heavy man of about 50 with a thick greying moustache, indigo shawl, simple gold ear studs on horseback in forest, reins loose, wincing with pain, hunters around him.
+S13 MOVEMENT: The horse stops, he bends forward. No wound seen. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S14 PICTURE: Healers leaving a dark wooden bedroom one by one, heads shaking, Perumala Ballala, a heavy man of about 50 with a thick greying moustache, indigo shawl, simple gold ear studs lying on a carved cot.
+S14 MOVEMENT: They walk past the camera out of focus. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S15 PICTURE: Deyi, a dark-skinned woman of about 28, strong calm eyes, hair tied back, plain moss-green handloom sari, small cloth herb bag, heavily pregnant, walking up laterite steps in rain, one hand on her back.
+S15 MOVEMENT: She stops, breathes, keeps climbing. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S16 PICTURE: Perumala Ballala, a heavy man of about 50 with a thick greying moustache, indigo shawl, simple gold ear studs sweating on the cot, gripping the hand of Deyi, a dark-skinned woman of about 28, strong calm eyes, hair tied back, plain moss-green handloom sari, small cloth herb bag, begging.
+S16 MOVEMENT: His hand tightens, she nods once. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S17 PICTURE: Green medicine smoke and steam rising past the calm face of Deyi, a dark-skinned woman of about 28, strong calm eyes, hair tied back, plain moss-green handloom sari, small cloth herb bag.
+S17 MOVEMENT: Steam moves, she wipes her forehead. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S18 PICTURE: Perumala Ballala, a heavy man of about 50 with a thick greying moustache, indigo shawl, simple gold ear studs sitting up healthy on the cot, Deyi, a dark-skinned woman of about 28, strong calm eyes, hair tied back, plain moss-green handloom sari, small cloth herb bag standing in front of him waiting.
+S18 MOVEMENT: He stretches his arm and smiles, then sees her waiting. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S19 PICTURE: Close-up of Perumala Ballala, a heavy man of about 50 with a thick greying moustache, indigo shawl, simple gold ear studs, the smile going, eyes sliding away.
+S19 MOVEMENT: Slow push in. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S20 PICTURE: A present-day Mangaluru shopkeeper leaning on his counter, listening with a tired smile to a customer who is explaining too much.
+S20 MOVEMENT: The customer points at a wall calendar, the shopkeeper nods slowly. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S21 PICTURE: Deyi, a dark-skinned woman of about 28, strong calm eyes, hair tied back, plain moss-green handloom sari, small cloth herb bag walking out of the big wooden doorway into rain without looking back.
+S21 MOVEMENT: Seen from inside the dark hall, the door frame around her. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S22 PICTURE: A queen of about 40 in a dark maroon sari on wet laterite steps, hands joined, in front of Deyi, a dark-skinned woman of about 28, strong calm eyes, hair tied back, plain moss-green handloom sari, small cloth herb bag.
+S22 MOVEMENT: The queen bows her head, Deyi closes her eyes and turns back. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S23 PICTURE: Two empty bronze medicine bowls side by side on a window sill, rain outside.
+S23 MOVEMENT: Rain drops, focus moves from the first bowl to the second. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S24 PICTURE: Two newborn babies wrapped in white cotton in one wooden cradle, lamp light.
+S24 MOVEMENT: One small hand moves. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S25 PICTURE: An empty mat, a moss-green sari folded on it, one oil lamp.
+S25 MOVEMENT: The flame bends in a small wind. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S26 PICTURE: A garadi, a mud-floor wrestling hall with wooden pillars, two boys of about 12 training with wooden sticks, their bearded uncle watching.
+S26 MOVEMENT: Sticks hit, dust in the light beam. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S27 PICTURE: Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow sitting still with closed eyes in the garadi.
+S27 MOVEMENT: He opens his eyes. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S28 PICTURE: Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword swinging his sword in the garadi, dust and sweat.
+S28 MOVEMENT: Fast swing, he stops it one inch from a pillar. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S29 PICTURE: Two present-day brothers of about 8 and 10 on a school-day morning, one tying his shoe calmly, the other jumping down the steps.
+S29 MOVEMENT: The second one jumps, the first shakes his head. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S30 PICTURE: A small leather ball rolling over dry red earth.
+S30 MOVEMENT: It rolls toward the lens and stops. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S31 PICTURE: Village boys in simple cotton cloth playing a ball game in red dust, evening light.
+S31 MOVEMENT: Running feet, laughter, handheld. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S32 PICTURE: Budyanta, a thin man of about 45, sharp face, mustard-yellow turban holding the ball up out of reach of two small boys, seen from the boys' height.
+S32 MOVEMENT: He puts it under his arm and turns away. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S33 PICTURE: Two twin boys of about 8 standing side by side in dust, dirty faces, not crying, staring up.
+S33 MOVEMENT: They do not blink. Slow push in. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S34 PICTURE: Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow and Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword ploughing a wet field with two buffaloes.
+S34 MOVEMENT: Water sprays, they shout to the animals. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S35 PICTURE: Budyanta, a thin man of about 45, sharp face, mustard-yellow turban on the next bund, arms crossed, watching.
+S35 MOVEMENT: Wind in his turban, eyes narrow. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S36 PICTURE: Night, a hand breaking a mud bund with a hoe, water rushing through.
+S36 MOVEMENT: Water bursts through. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S38 PICTURE: Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow and Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword knee-deep in the flooded field at sunrise, seeds floating, Budyanta, a thin man of about 45, sharp face, mustard-yellow turban laughing on the bund.
+S38 MOVEMENT: He laughs and points, they stand still. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S39 PICTURE: Extreme close-up of the eyes of Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword.
+S39 MOVEMENT: The eyes stop moving. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S40 PICTURE: Dark field water with the reflection of a yellow turban, then ripples.
+S40 MOVEMENT: Ripples break the reflection. Nothing else shown. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S41 PICTURE: A strong muddy hand taking the old leather ball from a wooden shelf.
+S41 MOVEMENT: The hand closes on it. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S42 PICTURE: Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow and Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword, muddy, walking into the dark hall of the chief's house, guards stepping back.
+S42 MOVEMENT: Follow from behind. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S43 PICTURE: Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow standing in the hall, quiet, asking one question, Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword behind him.
+S43 MOVEMENT: His lips move slowly, no anger. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S44 PICTURE: Perumala Ballala, a heavy man of about 50 with a thick greying moustache, indigo shawl, simple gold ear studs on a carved wooden seat, looking away to the window.
+S44 MOVEMENT: His fingers tap the arm of the seat and stop. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S45 PICTURE: Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow and Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword leaving a village at sunrise with small cloth bundles, people watching from doorways.
+S45 MOVEMENT: Wide, they get smaller on the path. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S46 PICTURE: A wide monsoon river with a boatman refusing with his hand, Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow and Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword on the bank.
+S46 MOVEMENT: The boatman shakes his head and pushes off. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S47 PICTURE: Bare feet stepping on the shining surface of the river at dawn, rings of water around each step.
+S47 MOVEMENT: Slow motion, close on the feet. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S48 PICTURE: A mud-wall house with a well at Panja, evening, Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow and Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword dusty at the gate.
+S48 MOVEMENT: A door opens, warm light falls on them. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S49 PICTURE: Kinnidaru, a woman of about 32 with the same strong eyes as Deyi, dull blue cotton sari holding a bronze water pot, studying their faces.
+S49 MOVEMENT: Her eyes move from one to the other. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S50 PICTURE: Close-up of water spilling over the edge of the bronze pot in shaking hands.
+S50 MOVEMENT: The pot tilts, water falls on the ground. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S51 PICTURE: Kinnidaru, a woman of about 32 with the same strong eyes as Deyi, dull blue cotton sari holding the faces of Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow and Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword in her hands, all three crying and smiling.
+S51 MOVEMENT: She pulls them close. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S52 PICTURE: Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow and Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword eating rice from banana leaves on the floor, Kinnidaru, a woman of about 32 with the same strong eyes as Deyi, dull blue cotton sari serving, lamp light.
+S52 MOVEMENT: She serves again, Chennaya laughs with his mouth full. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S53 PICTURE: Chandugidi, a smooth-faced man of about 50, dark green turban, polite smile in a courtyard, welcoming with open arms.
+S53 MOVEMENT: He bows a little too low. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S54 PICTURE: A new wooden hall with lamps and flowers, heavy open door, darkness inside.
+S54 MOVEMENT: Koti and Chennaya walk in, the door shuts behind them. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S55 PICTURE: Total darkness, two hands finding each other, thin line of light.
+S55 MOVEMENT: The hands grip. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S56 PICTURE: A mud and wood wall breaking outwards, dust and sunlight, two men coming through.
+S56 MOVEMENT: Slow motion, dust toward the lens. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S58 PICTURE: Deva Ballala, a straight-backed man of about 60, white hair and beard, plain white shawl on dry stony land, pointing across it, Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow and Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword beside him.
+S58 MOVEMENT: Wind and dust, he looks a little ashamed of the land. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S59 PICTURE: A sword and a bow leaning on a tree, Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow and Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword digging behind them out of focus.
+S59 MOVEMENT: Focus moves to the digging. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S60 PICTURE: First water running into a dry red channel, children running beside it.
+S60 MOVEMENT: The water reaches the lens. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S61 PICTURE: The same land now green with young paddy, new thatched houses, smoke from kitchens.
+S61 MOVEMENT: Slow aerial. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S62 PICTURE: Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow and Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword sitting on a bund at sunset, muddy, sharing a tender coconut, laughing.
+S62 MOVEMENT: Chennaya pushes his brother, both laugh. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S64 PICTURE: Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword running in forest with a bow, eyes on something ahead.
+S64 MOVEMENT: Fast handheld tracking. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S65 PICTURE: A wild boar crossing a mossy boundary stone and running into tall grass.
+S65 MOVEMENT: It jumps over the stone and is gone. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S66 PICTURE: Two groups of men shouting across a boundary stone in forest light.
+S66 MOVEMENT: Hands point at the ground. No one touches. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S67 PICTURE: Chandugidi, a smooth-faced man of about 50, dark green turban, polite smile listening to a messenger, slowly smiling.
+S67 MOVEMENT: The smile comes late. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S68 PICTURE: Deva Ballala, a straight-backed man of about 60, white hair and beard, plain white shawl standing up in front of a messenger, Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow and Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword behind him.
+S68 MOVEMENT: He shakes his head once. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S69 PICTURE: Deva Ballala, a straight-backed man of about 60, white hair and beard, plain white shawl placing his hand on Koti's shoulder.
+S69 MOVEMENT: Koti lowers his head. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S70 PICTURE: Perumala Ballala, a heavy man of about 50 with a thick greying moustache, indigo shawl, simple gold ear studs arriving with men and horses through mist.
+S70 MOVEMENT: He looks straight ahead, not at us. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S71 PICTURE: Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow awake at night, lamp dying beside him, Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword asleep.
+S71 MOVEMENT: He sits up, breathing hard. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S72 PICTURE: Chennaya, about 24, Koti's twin with the same face and beard, restless burning eyes, brick-red cloth, short sword tying a shield strap at grey dawn, talking to Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow with worry.
+S72 MOVEMENT: He holds his brother's arm. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S73 PICTURE: Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow walking past him with his bow.
+S73 MOVEMENT: He does not stop, only touches his brother's cheek. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S74 PICTURE: Wide battle in fog, only shapes, dust, shields and feet, no blood.
+S74 MOVEMENT: Camera moves through the fog. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S75 PICTURE: A sword falling into mud beside bare feet.
+S75 MOVEMENT: It drops, mud jumps. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S76 PICTURE: Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow lowering his sword before a frightened unarmed chief on his knees.
+S76 MOVEMENT: He points with his chin, telling him to go. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S77 PICTURE: One arrow in flight through fog, side view.
+S77 MOVEMENT: Slow motion, fog curls behind it. It leaves the frame, no hit. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S78 PICTURE: Koti, about 24, lean and strong, still calm eyes, short beard, shoulder-length tied hair, undyed cream cloth, wooden bow turning slowly to look behind him, face confused, not in pain.
+S78 MOVEMENT: Sound stops. He turns. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S79 PICTURE: Perumala Ballala, a heavy man of about 50 with a thick greying moustache, indigo shawl, simple gold ear studs in the fog, bow in his hands, face changing as he understands.
+S79 MOVEMENT: His mouth opens, the bow comes down. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S81 PICTURE: The indigo shawl lying in red mud, rain starting.
+S81 MOVEMENT: Rain drops hit the cloth. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S82 PICTURE: Perumala Ballala, a heavy man of about 50 with a thick greying moustache, indigo shawl, simple gold ear studs on his knees in the rain, hands over his face.
+S82 MOVEMENT: His shoulders shake. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S83 PICTURE: Koti's muddy hand holding the king's wrist firmly and gently.
+S83 MOVEMENT: The grip tightens, the king's hand opens. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S84 PICTURE: Hands of three chiefs placed one on another, Koti's hand below them.
+S84 MOVEMENT: The last hand comes down. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S85 PICTURE: Rain stopping over the field, first sun, men laying down shields.
+S85 MOVEMENT: Shields go down one after another. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S86 PICTURE: Two oil lamps side by side on a stone, night.
+S86 MOVEMENT: The first goes out. Wait. The second goes out. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+
+S97 PICTURE: Two present-day brothers in their thirties on two sides of a family house veranda, not talking, one looks at his phone and smiles a little.
+S97 MOVEMENT: He gets up and walks toward the other. Real camera, natural speed, one continuous shot, no morphing, no text, no speech.
+

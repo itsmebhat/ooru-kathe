@@ -1,5 +1,7 @@
 # Panjurli, YouTube video. Follow `video-tools/animated-youtube-rules.md`
 
+**Not in use. Praveen chose the film look on 23 Dec 2026. Follow `shotlist.md` and `video-tools/film-look-rules.md`.**
+
 Mood: a story grandmother tells at night. Funny while he is a piglet, respectful from the moment he becomes a daiva.
 
 ## Style: moving storybook

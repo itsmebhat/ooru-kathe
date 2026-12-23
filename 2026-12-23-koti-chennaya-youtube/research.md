@@ -1,5 +1,5 @@
 # Koti Chennaya: sources and care notes (23 Dec 2026)
-Script approved by Praveen, 23 Dec 2026. About 10 minutes at the Pilichamundi pace.
+Script approved by Praveen, 23 Dec 2026. Voice recorded: 6:45.
 
 - Main plot: https://billawar.com/koti-chennaya/ and https://www.aneelanike.com/2015/08/koti-chennaya-legendary-heroes-of-tulu.html . Both have the arrow from behind by Perumala Ballala, Koti stopping his suicide and asking for peace.
 - Twice healed, promise refused twice, ball game, flooded field, Kinnidaru, Dindumale trap, Enmoor land, boar at the border, Koti sparing the Panja king: same pages.

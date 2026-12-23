@@ -1,5 +1,7 @@
 # Koti Chennaya, YouTube video. Follow `video-tools/animated-youtube-rules.md`
 
+**Not in use. Praveen chose the film look on 23 Dec 2026. Follow `shotlist.md` and `video-tools/film-look-rules.md`.**
+
 Mood: an epic about a broken promise. Light jokes at the start, none after the war begins.
 
 ## Style: comic book epic
