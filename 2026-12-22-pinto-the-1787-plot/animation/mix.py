@@ -23,7 +23,7 @@ import re
 C=[]
 for a,k in re.findall(r"^ \[([\d.]+),'(\w+)'",open('scenes.js').read(),re.M)[1:]:
     a=float(a); C.append({'open':('zoom_whoosh',a,.6),'slam':('impact',a,.7),'fall':('page',a,1.1)}.get(k,('whoosh',a,.55)))
-C+=[('click',.05,1.2),('impact',.06,.6),('scrib',3.3,.7),('pop',5.6,.6),('click',7.78,1.3),('impact',7.8,.5),('ding',9.45,.35)]
+C+=[('click',.05,1.2),('impact',.06,.6),('scrib',2.45,.7),('pop',5.05,.6),('click',7.78,1.3),('impact',7.8,.5),('ding',9.45,.35)]
 C+=[('cricket',10.4,.22),('cricket',12.6,.2),('pop',11.5,.5),('click',13.5,1.2),('pop',14.0,.5),('impact',15.62,.8),('pop',17.42,.6)]
 C+=[('page',18.8,.9)]+[('page',20.3+i*.35,.7) for i in range(6)]+[('stamp',20.9,1.0),('stamp',21.75,1.1),('squeak',22.1,.28)]
 C+=[('scrib',24.1+i*.45,.8) for i in range(4)]+[('impact',25.62,.7),('impact',26.3,.6)]

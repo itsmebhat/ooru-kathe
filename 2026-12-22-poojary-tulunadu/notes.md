@@ -2,11 +2,11 @@
 
 `draft.mp4`: 1080x1920, 30 fps, 1 min 44 s, lamp-lit shadow play style. Not posted.
 
-**The voice is the old one.** `voices.md` still says "Chennaya sounds like Chennai, 0:30". Praveen said to go ahead, so the full reel is made on it.
+**Voice fixed 23 Dec 2026, 7 pm.** "Chennaya" at 0:30 swapped (`voice/chennaya_fix.mp3`). No other timing changed, the picture is the same.
 
 ## Listen to these words (times in draft.mp4)
 I checked the voice with speech-to-text only, not by ear.
-- 0:30.6 Chennaya: heard as "Chennai". The most important one, it is a revered name. The caption and title say "Chennaya".
+- 0:30.6 Chennaya: new take, listen once.
 - 0:28.3 and 0:33.5 Garadi: heard as "Garhadi".
 - 1:42.3 Ooru Kathe: heard as "Urukate".
 - Poojary is heard as "Pujari" every time. Both are the same sound, so this is fine.

@@ -2,16 +2,13 @@
 
 `draft.mp4`: 1080x1920, 30 fps, 1 min 15 s, comic case board style. Not posted.
 
-**The voice is the old one.** `voices.md` still says "NOT FINAL: line 1 says the year in Kannada". Praveen said to go ahead, so the full reel is made on it.
+**Voice fixed 23 Dec 2026, 7 pm.** Line 1 now says the year in English (`voice/line1_fix.mp3`). It fits in the same time, so only the opener's captions and torch cues moved.
 
 ## Listen to these words (times in draft.mp4)
 I checked the voice with speech-to-text only, not by ear.
-- 0:00.8 to 0:03: the year 1787 is said in Kannada. The caption shows "1787", so people can still follow.
 - 1:14.1 Ooru Kathe: heard as "Urukate".
 - All other names (Pinto, Candolim, Tipu Sultan, Mangaluru) are heard correctly.
 - The voice says "We're not saying" (script: "We are") and ends with "for more". Captions follow the voice.
-
-If you record line 1 again, the scene times after it will move. Ask for a new timing pass.
 
 ## Facts to check
 - "Only three of the 47 were Pintos" and "one was let off" come from one site (abbefaria.com). The screen says "ONE ACCOUNT". The cover uses a question mark.
