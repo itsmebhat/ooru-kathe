@@ -28,3 +28,6 @@ I checked the voice with speech-to-text only, not by ear.
 
 ## Skipped
 - Nothing from the scene table. `caption.md` is not changed.
+
+
+Approved by Praveen, 23 Dec 2026. `draft.mp4` renamed to `final.mp4`. Not posted: waits for "share".
