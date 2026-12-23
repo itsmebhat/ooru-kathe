@@ -28,3 +28,6 @@ I checked the voice with speech-to-text only, not by ear.
 - `caption.md` is not changed. It spells Surathkal and Yermal, the video says SURATKAL and YERMALU.
 
 To change something, see `animation/README.md`. A full render takes about 2 minutes.
+
+
+Approved by Praveen, 23 Dec 2026. `draft.mp4` renamed to `final.mp4`. Not posted: waits for "share".

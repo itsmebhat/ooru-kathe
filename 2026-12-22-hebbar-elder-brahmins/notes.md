@@ -34,3 +34,6 @@ I checked the voice with speech-to-text only, not by ear.
 - Nothing from the scene table.
 
 To change something, see `animation/README.md`. A full render takes about 8 minutes.
+
+
+Approved by Praveen, 23 Dec 2026. `draft.mp4` renamed to `final.mp4`. Not posted: waits for "share".

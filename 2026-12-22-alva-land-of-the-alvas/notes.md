@@ -36,3 +36,6 @@ I checked the voice with speech-to-text only, not by ear.
 - `caption.md` is not changed.
 
 Nothing in the scene table was skipped. To change something, see `animation/README.md`.
+
+
+Approved by Praveen, 23 Dec 2026. `draft.mp4` renamed to `final.mp4`. Not posted: waits for "share".
