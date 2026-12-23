@@ -1,0 +1,15 @@
+# Clip check
+
+Gate 1 (0:00 to 0:31.8). Rebuild: `cd edit && python3 build.py gate1.json out.mp4`
+
+| Shot | Kind | Status | Notes |
+|---|---|---|---|
+| S01 boar | AI | Usable | Slowed 14 percent. The steam puff is a little big. |
+| S02 farmer | AI, second try | Usable only in a tight frame | The full clip has fake film-reel edges and a second torch that appears from nowhere at 4 s. Both are cropped out. A small far light shows behind him for a moment. First try was rejected: it had a sacred thread. |
+| S03 hoof prints | AI | Usable only in a tight frame | The near hoof print looks like a clay ring, so it is cropped out. We see the broken rice, rain rings and torch light, not a clear print. |
+| S04, S05, S06 | REAL | Missing | Black frames with the shot number. |
+| All other shots | | Missing | See `shotlist.md`. |
+
+S01 to S03 are 720p clips made with Google's video model (Gemini Omni Flash). They are enlarged to fit 1080p.
+Cuts moved from the shot list: S02 starts at 5.83 (was 5.7), S03 at 12.88 (was 13.2), both within 0.4 s.
+Sound: the rain, fire and insects come from the AI clips. Real recordings and `credits.md` come before the final.
