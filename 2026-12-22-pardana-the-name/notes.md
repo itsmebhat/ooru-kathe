@@ -1,11 +1,11 @@
 # Pardana notes (23 Dec 2026)
 
-`final.mp4` (the approved overnight draft, unchanged): 1080x1920, 30 fps, 1 min 45 s, living letters style. Not posted.
+`final.mp4` (overnight draft, one word changed at 1:35): 1080x1920, 30 fps, 1 min 45 s, living letters style. Not posted.
 
 ## Listen to these words (times in final.mp4)
 I checked the voice with speech-to-text only, not by ear.
 - 0:05, 1:08, 1:25: the Tulu word sounds like "paardana". The screen says PAADDANA, as the prompt asks.
-- **1:35 to 1:37: "paaddana or paardana?" The two words may sound the same. This line is the question to viewers, so check it first.** Checked again word by word: speech-to-text hears "pardana" both times. The take at 0:05 sounds closer to "paaddana" and could be used for the first word.
+- 1:35, fixed on 23 Dec: the first word in "paaddana or paardana?" is now the clearer take from 0:05, raised 3 semitones to sit closer to the words after it. Speech-to-text hears it alone as "paadu-dana", but in the full line still as "pardana". Listen once by ear.
 - 0:57: "handi" may sound like "handhi".
 - 1:43: "Ooru Kathe" is heard as "Urukate".
 
