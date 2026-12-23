@@ -23,7 +23,7 @@ for q,g,k in J['beats']:
 for d,g in ((.083,.22),(.141,.14),(.23,.08)): n=int(d*SR); drum[n:]+=drum[:-n]*g
 drum=drum[:D]/np.abs(drum).max()
 # quiet under the voice, strong in the gaps
-w=int(.06*SR); e=np.sqrt(np.convolve(out**2,np.ones(w)/w,'same')); talk=np.convolve((e>.02).astype(float),np.ones(int(.12*SR))/int(.12*SR),'same'); drum*=.40*(1-talk)+.115*talk
+w=int(.06*SR); e=np.sqrt(np.convolve(out**2,np.ones(w)/w,'same')); talk=np.convolve((e>.02).astype(float),np.ones(int(.12*SR))/int(.12*SR),'same'); drum*=.55*(1-talk)+.20*talk
 fx={n:load(SFX+n+'.wav') for n in ['pop','whoosh','zoom_whoosh','impact','bass_impact','reveal']}
 C=[('bass_impact',4.31,1.3),('impact',10.86,.6),('pop',13.1,.5),('pop',14.3,.5),('pop',23.75,.5),('pop',25.5,.5),('whoosh',26.7,.5),('whoosh',32.5,.4),('whoosh',37.3,.4),('whoosh',41.2,.4),('reveal',46.6,.5),('zoom_whoosh',59.1,.8),('bass_impact',59.35,.8),('whoosh',63.6,.5),('pop',67.2,.6),('pop',67.35,.6),('pop',67.5,.6),('whoosh',68.35,.7),('bass_impact',68.92,1.5),('impact',74.83,.9),('whoosh',75.6,.5)]+[('pop',q,.5) for q in (76.9,77.15,77.5,77.7,77.95)]+[('whoosh',q,.45) for q in (78.9,79.68,80.5,81.16,81.98,89.7,94.4,101.1)]+[('pop',q,.5) for q in (84.9,86.4,88.75,96.5,97.4,99.8,100.1,100.5,103.6)]
 for n,q,g in C:
