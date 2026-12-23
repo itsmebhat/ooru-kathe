@@ -13,3 +13,8 @@ Gate 1 (0:00 to 0:31.8). Rebuild: `cd edit && python3 build.py gate1.json out.mp
 S01 to S03 are 720p clips made with Google's video model (Gemini Omni Flash). They are enlarged to fit 1080p.
 Cuts moved from the shot list: S02 starts at 5.83 (was 5.7), S03 at 12.88 (was 13.2), both within 0.4 s.
 Sound: the rain, fire and insects come from the AI clips. Real recordings and `credits.md` come before the final.
+
+## The voice has two holes (found 23 Dec with speech-to-text)
+- `voice/part1.mp3` at 2:34: jumps from "ಮಣ್ಣು" to "ಆದ್ರೆ ಕೊನೆ ಎರಡರಲ್ಲೂ ಒಂದೇ". Shiva's anger and Parvati standing between are missing. Text: `voice/missing_1.txt`.
+- `voice/part2.mp3` at 2:27 (film time 5:45): jumps from "ದೈವದ ಸಿಟ್ಟು" to "ಹೆಸರಿನಲ್ಲಿ? ಊರಿನ ಹೆಸರು ಹಾಕಿ". The whole forest message is missing. Text: `voice/missing_2.txt`.
+- The times in `shotlist.md` were made as if the voice was complete, so they do not fit the words after 1:03. The edit now uses `edit/cut.py`: every picture starts on its own line of the script.
