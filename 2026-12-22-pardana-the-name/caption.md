@@ -26,4 +26,6 @@ Did your ajji sing a paaddana in the paddy field? Which one? 👇
 Paattu, Haadu, Paaddana: one mother, three words #shorts
 
 ## Status
-Final video ready (`final.mp4`, 23 Dec 2026). Not shared. Say "share" to post.
+- Instagram: https://www.instagram.com/reel/DhRntajAYrf/ (posted 23 Dec 2026)
+- Facebook: https://www.facebook.com/reel/1684303963477818/ (posted 23 Dec 2026)
+- YouTube: not uploaded yet. Composio's shared daily upload limit was full; retry after 1:30 PM IST, 23 Dec.
