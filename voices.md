@@ -21,3 +21,4 @@ Each reel's cleaned ElevenLabs voice is `<folder>/voice/voice_raw.mp3`. Checked 
 | devadiga | [listen](2026-12-22-devadiga-moily-surname/voice/voice_raw.mp3) | one word swapped in 6 places, listen once |
 | sherigar | [listen](2026-12-22-sherigar-two-communities/voice/voice_raw.mp3) |  |
 | mascarenhas | [listen](2026-12-22-mascarenhas-the-islands/voice/voice_raw.mp3) |  |
+| haleyangadi | [listen](2026-12-23-haleyangadi-kings-kambala/voice/voice_raw.mp3) | king rule: confirm with someone in Mulki |

@@ -1,6 +1,6 @@
 # Haleyangadi: the king who cannot watch his own kambala
 
-Status: v1 for ElevenLabs, 23 Dec 2026. Not approved yet. Paste text: voice/eleven_text.txt
+Status: v1, voice recorded in ElevenLabs 23 Dec 2026. Paste text: voice/eleven_text.txt
 Post by Friday 25 Dec evening: the Mulki Arasu Kambala is on Saturday 26 Dec 2026. After that, cut the "This year, it is on Saturday" line.
 
 This ಕಂಬಳ belongs to a king. But the king is not allowed to WATCH it.
