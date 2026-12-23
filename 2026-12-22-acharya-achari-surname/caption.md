@@ -26,4 +26,4 @@ Acharya, Achari or Achar? Tell us your spelling and what your family does or did
 Achari: a surname dropped 1,300 years ago? #shorts
 
 ## Status
-Not recorded. Not posted. Series: One Name, Many Families (Hegde, Shetty, Bhat, Baidya, Devadiga, Poojary, Acharya)
+Final video ready, approved 23 Dec 2026. Not posted. Series: One Name, Many Families (Hegde, Shetty, Bhat, Baidya, Devadiga, Poojary, Acharya)

@@ -25,4 +25,4 @@ Title: Sherigar: the drum or the fort? #shorts
 Description: same caption, with #shorts added.
 
 # Status
-Not recorded, not posted. Pair with the Devadiga/Moily reel. Waiting on voice.
+Final video ready, approved 23 Dec 2026. Not posted. Pair with the Devadiga/Moily reel.

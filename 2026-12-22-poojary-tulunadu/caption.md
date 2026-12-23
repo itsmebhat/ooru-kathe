@@ -27,5 +27,5 @@ Poojary, Poojari, Pujary or Pujari? Tell us your spelling, and the garodi neares
 Poojary: the priests who trained in a GYM #shorts
 
 ## Status
-- Not recorded. Not posted.
+- Final video ready, approved 23 Dec 2026. Not posted.
 - Series: One Name, Many Families (Hegde, Shetty, Bhat, Baidya, Devadiga, Poojary)

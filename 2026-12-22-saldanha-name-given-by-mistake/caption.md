@@ -15,7 +15,7 @@ Share this with your Saldanha friends 📲
 Thanks @yshalisaldanha for asking 🙏
 Follow @oorukathe for more ooru kathegalu ❤️
 
-Sources: Geneanet surname dictionary, Wikipedia (António de Saldanha, Mangalorean Catholics, V. J. P. Saldanha), Catholic Association of South Kanara
+Voice: AI audio. Sources: Geneanet surname dictionary, Wikipedia (António de Saldanha, Mangalorean Catholics, V. J. P. Saldanha), Catholic Association of South Kanara
 
 #Saldanha #Mangaluru #Kudla #Tulunadu
 

@@ -14,7 +14,7 @@ Tulu, Havyaka or Iyengar Hebbar? 👇
 Share this with your Hebbar friends 📲
 Follow @oorukathe for more ooru kathegalu ❤️
 
-Sources: Wikipedia (Hebbar, Hebbar Iyengar, Karnataka Tamils), hebbarsabha.org, havyaka.in
+Voice: AI audio. Sources: Wikipedia (Hebbar, Hebbar Iyengar, Karnataka Tamils), hebbarsabha.org, havyaka.in
 
 #Hebbar #Tulunadu #Karnataka #Kudla
 
@@ -28,4 +28,4 @@ Title: Hebbar means elder Brahmins. But which Hebbar are you? #shorts
 Description: same caption, with #shorts added.
 
 # Status
-Not recorded, not posted. Waiting on voice.
+Final video ready, approved 23 Dec 2026. Not posted.
