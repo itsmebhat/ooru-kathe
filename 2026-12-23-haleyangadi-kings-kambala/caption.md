@@ -35,4 +35,4 @@ Have you been to the Mulki Arasu Kambala? Yes / No 👇
 2. OLD SHOP? OLD CAPITAL!
 3. 20 CHIEFS. ONE FIELD.
 
-Status: not posted
+Status: video ready (24 Dec 2026), not posted. Must go out by Fri 25 Dec.
