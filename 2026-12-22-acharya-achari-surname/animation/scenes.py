@@ -6,7 +6,11 @@ def stage(c=None,ro=1): s=Stage(base=c or (.86,.50,.215),SS=SSF[0]); s.ro=ro; s.
 SSF=[1.5]
 def cam(s,cx=540,cy=960,z=1,r=0): s.push(540,960,z,r); s.push(-cx,-cy); s.cam=(z,cx-540/z,cy-960/z)
 def L_(t,a0=-.60,**k): return dict(light=(a0,-.62,.66),**k)
-def out(s,**k): k.setdefault('tex',s.cam); return s,k
+def out(s,**k):  # effects and lamps follow the camera too
+    z,tx,ty=s.cam; k.setdefault('tex',s.cam); f=lambda x,y:((x-tx)*z,(y-ty)*z)
+    s.post=[(p[0],*f(p[1],p[2]),*p[3:]) if p[0] in('chips','dust','flame','glow','glory','embers') else p for p in s.post]
+    if 'pts' in k: k['pts']=[(*f(p[0],p[1]),*p[2:]) for p in k['pts']]
+    return s,k
 def hits_chips(s,x,y,t,hits,n=9,d=-1,c=None):
     for i,h in enumerate(hits):
         if 0<=t-h<.95: s.post.append(('chips',x,y,t-h,n,d,i+int(x),c)); s.post.append(('dust',x,y,t-h,1.1,i))

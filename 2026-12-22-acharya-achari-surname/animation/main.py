@@ -51,7 +51,7 @@ def post(im,items):
                 if i==0: M=np.zeros((480,270),np.float32)
                 M+=m/255.
             Y,X=np.mgrid[0:480,0:270].astype(np.float32); d=np.hypot(X*4-x,Y*4-y); M=cv2.GaussianBlur(M,(0,0),3)*np.exp(-d/330)*.55*g; M=cv2.resize(M,(1080,1920))[...,None]; im[:]=(im+(255-im.astype(np.float32))*np.array((1,.80,.42),np.float32)*M).astype(np.uint8)
-            blend(im,GLOW,x,y-20,1050,(255,196,96),.80*g); blend(im,GLOW,x,y-40,560,(255,246,215),1.0*g); blend(im,GLOW,x,y-40,430,(255,250,228),1.0*g)
+            blend(im,GLOW,x,y-20,1500,(255,196,96),.80*g); blend(im,GLOW,x,y-50,980,(255,240,200),1.0*g); blend(im,GLOW,x,y-60,700,(255,250,228),1.0*g)
         elif k=='embers':
             _,x,y,t=p; r=random.Random(8)
             for i in range(14): q=(t*r.uniform(.5,1.0)+r.random())%1; blend(im,GLOW,x+r.uniform(-50,50)+S(q*7+i)*24,y-q*330,12*(1-q)+4,(255,170,60),1.0*(1-q))
