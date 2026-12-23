@@ -1,8 +1,8 @@
-# Saldanha draft notes (overnight, 23 Dec 2026)
+# Saldanha notes (23 Dec 2026)
 
-`draft.mp4`: 1080x1920, 30 fps, 1 min 32 s, 3D miniature world. Not posted.
+`final.mp4`: 1080x1920, 30 fps, 1 min 32 s, 3D miniature world. Not posted.
 
-## Listen to these words (times in draft.mp4)
+## Listen to these words (times in final.mp4)
 I checked the voice with speech-to-text only, not by ear.
 - 0:32, 0:42 and 0:48: Saldanha is heard as "Saldana" (at 0:02, 0:07, 0:14 and from 1:10 it is heard correctly).
 - 0:55: Saldanya is heard as "Saldania".
@@ -27,7 +27,7 @@ I checked the voice with speech-to-text only, not by ear.
 - Added: a seagull and a crab who react to the wrong sign, crew on the ship, and the phone that gets network again for "share" (1:28).
 - The voice ends with "for more", which is not in the script. The caption follows the voice.
 - Hammer, buzzer, splash and sea sounds are made in code, because the sound folder has none. No music.
-- `caption.md` is not changed. It writes the Spanish town as Saldaña, the video writes SALDANYA. Its status line still says the voice is not recorded.
+- `caption.md` is not changed. It writes the Spanish town as Saldaña, the video writes SALDANYA.
 
 ## Skipped
 - Nothing from the scene table.
