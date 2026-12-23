@@ -125,7 +125,7 @@ def pickle(t,u):
     for y in(1330,1490,1660,1830): s.line([(-60,y),(1140,y)],13,4,m='add',c=rgb('#f4e6c4'),ca=.85)
     s.ell(250,1255,150,34,26,z=165,c=(1,.97,.9),ro=.05,g=.5); s.ell(250,1250,104,20,12,m='sub',c=(.8,.76,.7)); jar(s,jx,jy+8,.98,z=120)
     if t<T-.1 and t>25.0: speech(s,410,502,300,120,'ACHAR...',k=bk(sg(t,25.05,.2)),tail=(-70,90),size=52,z=150)
-    if t>27.45: s.gold('PICKLE!',400,502,130,k=1,c=(1.3,1.1,.75),dark=rgb('#8f1c10'),r=-5,g=.3,w=560*bk(sg(t,27.4,.2)),grow=20)
+    if t>27.45: s.gold('PICKLE!',400,512,112,k=1,c=(1.3,1.1,.75),dark=rgb('#8f1c10'),r=-5,g=.3,w=560*bk(sg(t,27.4,.2)),grow=20)
     if sc and t<T+.8: s.post.append(('dust',620,1210,t-T-.25,1.6,3))
     return out(s,texamp=.8,alb=.25,key=(1.35,1.25,1.1),amb=(.42,.40,.42),vig=.4)
 # ---------------- 5 a wall of faces
@@ -134,9 +134,9 @@ FOLK=[mix(DUGGI,wrapc=(.62,.22,.12)),mix(W1,look=(0,0)),BALA,mix(DUGGI,hair='bal
 def niche(s,x,y,w,h):
     s.poly(f'M{x-w/2},{y+h/2} V{y-h*.1} C{x-w/2},{y-h*.42} {x-w*.18},{y-h*.44} {x},{y-h*.56} C{x+w*.18},{y-h*.44} {x+w/2},{y-h*.42} {x+w/2},{y-h*.1} V{y+h/2}Z',34,26,z=22); s.poly(f'M{x-w*.42},{y+h*.46} V{y-h*.08} C{x-w*.42},{y-h*.34} {x-w*.16},{y-h*.36} {x},{y-h*.46} C{x+w*.16},{y-h*.36} {x+w*.42},{y-h*.34} {x+w*.42},{y-h*.08} V{y+h*.46}Z',44,12,m='sub',c=TR,ca=.3)
 def crowd(t,u):
-    s=stage(); cam(s,540,960,1.0+.05*u/1.7); wall(s); s.gold('WHO?',540,330,190,k=[bk(sg(t,28.2+i*.05,.2)) for i in range(4)],r=S(u*3)*1.2)
+    s=stage(); cam(s,540,960,1.0+.05*u/1.7); wall(s); s.gold('WHO?',540,356,140,k=[bk(sg(t,28.2+i*.05,.2)) for i in range(4)],r=S(u*3)*1.2)
     for i,o in enumerate(FOLK+FOLK[:3]):
-        x=200+(i%3)*340;y=640+(i//3)*350; niche(s,x,y,310,330); lk=S(t*2.3+i*2.1); head(s,x,y+20,.86,B(mix(o,bo=i*.7),t,look=(round(lk*1.3)*.9 if t<29.2 else 0,.1),mouth=['flat','o','smile','flat'][i%4] if t<29.2 else 'o',by=(1.2,0) if (i+int(t*2))%2 else .5,brow=-.03,tilt=S(t*2+i)*5),z=10)
+        x=200+(i%3)*340;y=(592,884,1176,1650)[i//3]; niche(s,x,y,300,286); lk=S(t*2.3+i*2.1); head(s,x,y+16,.76,B(mix(o,bo=i*.7),t,look=(round(lk*1.3)*.9 if t<29.2 else 0,.1),mouth=['flat','o','smile','flat'][i%4] if t<29.2 else 'o',by=(1.2,0) if (i+int(t*2))%2 else .5,brow=-.03,tilt=S(t*2+i)*5),z=10)
     s.post.append(('motes',t,.6)); return out(s)
 # ---------------- 6 palm leaf book, teachers and scholars
 def book(t,u):
@@ -164,7 +164,7 @@ def craft(s,i,t):  # drawn in a 440 x 300 panel, middle at 0,0
     w=t*7; K=dict(c=(.40,.17,.06),ro=.4)
     if i==0: s.rect(-200,40,400,46,34,10,z=10,gr=(1,5,11,0,0,88,0),**K); x=S(w)*60; s.rect(x-80,-6,170,50,46,14,z=34,**K); s.poly([(x+20,-6),(x+52,-6),(x+30,-54),(x+8,-50)],30,10,z=40,**K); arm(s,190,-112,x+44,-34,1,(120,120),'fist',130,z=50,sc=.8); arm(s,-190,-112,x-50,-20,-1,(120,120),'fist',60,z=50,sc=.8); [s.ell(-150+j*34+S(j*3)*10,18-12*(j%2),17,10,18,30*j,z=40,c=(.95,.68,.36)) for j in range(4)]
     if i==1: 
-        h=abs(S(w*.6)); s.poly('M-110,20 H120 L160,34 L70,62 V104 H110 V126 H-90 V104 H-40 V62 Q-100,56 -110,20Z',50,16,z=10,c=GRAN,g=.3,ro=.25); s.rect(-70,2,150,22,26,8,z=40,c=(2.6,.55,.10),ro=.2); a=-30-58*h; hx,hy=170,-60; mallet_iron(s,hx,hy,180-a*-1 if 0 else 180+(h*62)+8,z=70); arm(s,190,-112,hx,hy,1,(110,110),'grip',200,z=60,sc=.8); arm(s,-190,-112,-86,8,1,(120,120),'grip',20,z=50,sc=.8)
+        h=abs(S(w*.6)); s.poly('M-110,20 H120 L160,34 L70,62 V104 H110 V126 H-90 V104 H-40 V62 Q-100,56 -110,20Z',50,16,z=10,c=GRAN,g=.3,ro=.25); s.rect(-70,2,150,22,26,8,z=40,c=(2.6,.55,.10),ro=.2); a=-30-58*h; hx,hy=128,-34; mallet_iron(s,hx,hy,180-a*-1 if 0 else 180+(h*62)+8,z=70); arm(s,190,-112,hx,hy,1,(110,110),'grip',200,z=60,sc=.8); arm(s,-190,-112,-86,8,1,(120,120),'grip',20,z=50,sc=.8)
     if i==2: s.poly('M-96,96 C-150,40 -130,-20 -70,-50 L-84,-86 H84 L70,-50 C130,-20 150,40 96,96Z',70,50,z=14,c=(.62,.30,.07),g=1,ro=.12); s.line('M-108,20 Q0,50 108,20',7,9,m='add',c=(.62,.30,.07),g=1); s.line('M-84,-84 Q0,-66 84,-84',8,10,m='add',c=(.62,.30,.07),g=1); arm(s,190,-112,lp(60,100,.5+.5*S(w)),-10+30*S(w*1.0),1,(120,120),'flat',190,z=80,sc=.8); arm(s,-190,-90,-120,30,1,(120,120),'open',10,z=60,sc=.8)
     if i==3:
         for q in range(15): a=math.pi*(.06+.88*q/14); s.ell(math.cos(a)*118,-60+S(a)*118,12,12,22,z=20,c=GOLD,g=1.2,ro=.1)
@@ -177,7 +177,7 @@ def five(t,u):
     if t<36.4: s.gold('VISHWAKARMA',540,350,116,k=[bk(sg(t,34.1+i*.04,.22)) for i in range(11)],w=880)
     else: s.gold('5 CRAFTS',540,350,122*bk(sg(t,36.45,.2)),w=800)
     ppl=[FOLK[5],mix(FOLK[1],hairc=(.2,.09,.04)),FOLK[0],FOLK[6],FOLK[2]]
-    P=[(300,560),(780,560),(300,880),(780,880),(540,1200)]
+    P=[(300,552),(780,552),(300,860),(780,860),(540,1168)]
     for i,((nm,a),(x,y)) in enumerate(zip(CR,P)):
         k=sg(t,a-.12,.34); c=abs(math.cos(k*math.pi)); tone=[None,GRAN,TR,None,TR][i]; inn=eo(sg(t,33.35+i*.12,.35)); 
         s.rect(x-228,y-152,456,304,26,10,m='sub',c=DK,ca=.55)
@@ -359,10 +359,10 @@ def karkala(t,u):
     mx,my=960,880; ex,ey=cx+math.cos(math.radians(-40))*310,cy+math.sin(math.radians(-40))*310; ang=math.degrees(math.atan2(ey-my,ex-mx)); mallet(s,mx,my,ang-sw,z=290,sc=1.15,l=math.hypot(ex-mx,ey-my)/1.15+10); oldhand(s,mx+20,my+46,1.6,-110,'grip',z=280,L=640)
     qq=eo(sg(t,79.85,.4)); 
     if qq>0: oldhand(s,lp(-160,330,qq),lp(1330,1196,qq)+4*S(t*4),1.15,-24,'open',z=230,L=560,age=0,flip=1)
-    bq=eo(sg(t,77.6,.3)); s.rect(84,286-420*(1-bq),912,248,24,14,z=128,c=(.20,.08,.035),ca=.9,gr=(1,4,40,0,0,88,0),ro=.5) if bq>0 else None
-    if t>77.75: s.gold('SHYAMARAYA',540,345,108,k=[bk(sg(t,77.8+i*.03,.2)) for i in range(10)],w=860); s.gold('ACHARYA',540,468,108,k=[bk(sg(t,78.4+i*.03,.2)) for i in range(7)],w=640)
-    if t>79.25: s.rect(290,548,500,84,20,10,z=134,c=(.20,.08,.035),ca=.9,ro=.5)
-    if t>79.25: s.gold('KARKALA',540,590,74,z=150,w=440*bk(sg(t,79.3,.2)),c=PALE,g=.1)
+    bq=eo(sg(t,77.6,.3)); s.rect(84,306-420*(1-bq),912,234,24,14,z=128,c=(.20,.08,.035),ca=.9,gr=(1,4,40,0,0,88,0),ro=.5) if bq>0 else None
+    if t>77.75: s.gold('SHYAMARAYA',540,372,98,k=[bk(sg(t,77.8+i*.03,.2)) for i in range(10)],w=860); s.gold('ACHARYA',540,482,98,k=[bk(sg(t,78.4+i*.03,.2)) for i in range(7)],w=640)
+    if t>79.25: s.rect(290,552,500,84,20,10,z=134,c=(.20,.08,.035),ca=.9,ro=.5)
+    if t>79.25: s.gold('KARKALA',540,594,74,z=150,w=440*bk(sg(t,79.3,.2)),c=PALE,g=.1)
     elephant(s,250,1790,.78,z=110,up=1); lampstand(s,560,1800,.95,z=110); s.poly('M700,1800 C640,1740 660,1650 720,1630 L708,1596 H892 L880,1630 C940,1650 960,1740 900,1800Z',80,60,z=110,gr=(1,8,40,800,0,0,0)); s.ell(800,1594,92,20,26,z=150); s.ell(800,1592,66,12,20,m='sub',c=DK,ca=.6)
     for i in range(9): s.ell(60+i*121+S(i*7)*30,1850+S(i*3)*24,24+i%3*8,15,24,i*37,z=80,ro=1.3)
     hits_chips(s,cx,cy,t,H,n=7); s.post.insert(0,('rain',t,600,1290)); return out(s,light=(-.62,-.6,.62),key=(1.15,1.06,.95),amb=(.33,.34,.38),vig=.5)
