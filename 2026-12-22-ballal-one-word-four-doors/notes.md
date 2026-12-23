@@ -26,3 +26,6 @@ I checked the voice with speech-to-text only, not by ear.
 - `caption.md` is not changed. It spells some places differently from the video (Kulur, Panambur, Moodbidri, Barkur).
 
 To change something, see `animation/README.md`. A full render takes about 7 minutes.
+
+
+Approved by Praveen, 23 Dec 2026. `draft.mp4` renamed to `final.mp4`. Not posted: waits for "share".
