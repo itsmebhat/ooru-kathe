@@ -50,3 +50,11 @@ Praveen is asleep, so do not wait at the gates. Replace each gate with your own 
 - Commit and push after each step, so nothing is lost if usage runs out. If the folder already has partial work, continue from it.
 - One reel only. Never post, upload or message anyone.
 - If push to main is refused, push a branch and write its name in `notes.md`.
+
+## Learned from the first five reels
+- The first frame (0:00) must already be the full strong picture with its title. No fade in from an empty scene.
+- Do not leave the lower third as plain empty ground. Put something there: people, water, grass, props.
+- Never use "THE TWIST" as a title. Use the question of that story.
+- Captions must not cover a face or hands.
+- The cover must say only what the voice says.
+- Reuse engines: comic = `2026-12-22-agoli-manjanna-bhima/animation`, 3D miniature = `2026-12-22-ballal-one-word-four-doors/animation`, shadow play = `2026-12-22-kallurti-sisters-vow/animation`. Copy the code into the new reel folder, never edit the old one.
