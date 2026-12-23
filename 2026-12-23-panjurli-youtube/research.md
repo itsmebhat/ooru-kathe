@@ -1,5 +1,5 @@
 # Panjurli: sources and care notes (23 Dec 2026)
-Script v1, not approved yet. About 9 minutes at the Pilichamundi pace.
+Script approved by Praveen, 23 Dec 2026. About 9 minutes at the Pilichamundi pace.
 
 - Garden story (boars killed, piglet raised by Parvati, tusks, Shiva's anger, sent to guard fields), Shiva kills and revives him, Guliga land dispute and peace, 1897 paddana opening in Vaikuntha: https://saysolmelu.org/stories/panjurli/ (cites K. Hari Kumar, Burnell / Indian Antiquary 26, Live History India). Also Wikipedia: Panjurli, Buta Kola.
 - Name (panji kurle; uri = fierce), Annappa, Tembikalla, Kuppettu, Bolada forms, "Panjurli Ajja", lost buffaloes and sick temple elephant, early-farming theory: https://tulu-research.blogspot.com/2010/03/233-panjurli.html

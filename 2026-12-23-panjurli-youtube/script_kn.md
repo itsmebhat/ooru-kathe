@@ -1,5 +1,7 @@
 # ಪಂಜುರ್ಲಿ ಕಥೆ (YouTube, long)
 
+ElevenLabs: Praveen clone oqV6eNDSogtMnBO5J7DC, eleven_v3, seed 29, stability 0.3. Save audio as voice/part1.mp3 and voice/part2.mp3.
+
 Title: ಬೆಳೆ ಹಾಳು ಮಾಡಿದ ಹಂದಿ, ದೈವ ಆದದ್ದು ಹೇಗೆ? | ಪಂಜುರ್ಲಿ ಕಥೆ | ಕಾಂತಾರ
 
 [ಹುಕ್]

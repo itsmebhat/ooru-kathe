@@ -1,5 +1,7 @@
 # ಕೋಟಿ ಚೆನ್ನಯ ಕಥೆ (YouTube, long)
 
+ElevenLabs: Praveen clone oqV6eNDSogtMnBO5J7DC, eleven_v3, seed 29, stability 0.3. Save audio as voice/part1.mp3 and voice/part2.mp3.
+
 Title: ತಾಯಿ ಉಳಿಸಿದ ರಾಜ, ಮಗನಿಗೆ ಮಾಡಿದ್ದೇನು? | ಕೋಟಿ ಚೆನ್ನಯ ಪೂರ್ತಿ ಕಥೆ
 
 [ಹುಕ್]
