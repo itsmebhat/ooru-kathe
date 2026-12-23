@@ -18,5 +18,5 @@
 {wr} *Wrong *title | on top. | {own} Our own | *songs inside. |
 {word} So the word | was *theirs. | {ours} The *stories | are *OURS. |
 {ask} What do you | call it | at home? | {q1} *Daiva or | {q2} *Bhuta? | {com} *Comment. |
-{send} Send this | to that *cousin | who says | {dd} "*devil *dance" | to outsiders. |
+{send} Send this | to that *cousin | who says | {dd} *"devil *dance" | to outsiders. |
 {fol} Follow | *Ooru~Kathe.
