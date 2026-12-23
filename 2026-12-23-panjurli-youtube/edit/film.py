@@ -11,7 +11,7 @@ for a,b,s in J['subs']: L.append([sh(a) if a>1 else a,sh(a)+(b-a),s,0])
 for i,g in enumerate(G):
     t=g['at']+sum(q['d'] for q in G[:i])
     for s,d in g['lines']: L.append([t+.1,t+d-.15,s,1]); t+=d
-L.sort(); END=round(J['end']+sum(g['d'] for g in G),2)
+L.sort(); END=round(J['end']+sum(g['d'] for g in G)+3.5,2) # last card stays a little
 def start(p,after):
     return next((x for x in L if x[0]>=after-.01 and x[2].startswith(p[:len(p)])),None) or sys.exit('no line '+p)
 T=[];t=-1
