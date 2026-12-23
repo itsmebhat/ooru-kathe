@@ -1,21 +1,33 @@
-# Pinto notes (overnight, 23 Dec 2026)
+# Pinto draft notes (23 Dec 2026)
 
-**Stopped before the video: the voice is not final.** `voices.md` still says "NOT FINAL: line 1 says the year in Kannada". So there is no `draft.mp4`.
+`draft.mp4`: 1080x1920, 30 fps, 1 min 15 s, comic case board style. Not posted.
 
-## Made
-- Engine in `animation/`: comic case board with cork, pinned cards, red string and torch light.
-- `stills/1-case-1787.jpg`, `stills/2-the-baker.jpg`, `stills/3-only-three.jpg`
-- `cover.jpg`: "ONLY 3 WERE PINTOS?" with 47 cards, three glowing.
+**The voice is the old one.** `voices.md` still says "NOT FINAL: line 1 says the year in Kannada". Praveen said to go ahead, so the full reel is made on it.
 
-## What you need to do
-1. Make line 1 again so the year is said in English, "seventeen eighty-seven".
-2. Save it as `voice/voice_raw.mp3` and change the row in `voices.md`.
-3. Ask for the full reel. The captions in the stills are placeholders, not timed to the voice.
+## Listen to these words (times in draft.mp4)
+I checked the voice with speech-to-text only, not by ear.
+- 0:00.8 to 0:03: the year 1787 is said in Kannada. The caption shows "1787", so people can still follow.
+- 1:14.1 Ooru Kathe: heard as "Urukate".
+- All other names (Pinto, Candolim, Tipu Sultan, Mangaluru) are heard correctly.
+- The voice says "We're not saying" (script: "We are") and ends with "for more". Captions follow the voice.
 
-## Check on the stills
-- The ajji (gold glasses on a chain, torch), the baker (round, floury, sweating) and the board look.
-- The Goa map is a simple drawn shape, not to scale.
-- The cover question comes from one source (abbefaria.com, only three of the 47). The voice says "One account says", the cover uses a question mark. Tell me if you want "ONE ACCOUNT" on the cover too.
+If you record line 1 again, the scene times after it will move. Ask for a new timing pass.
+
+## Facts to check
+- "Only three of the 47 were Pintos" and "one was let off" come from one site (abbefaria.com). The screen says "ONE ACCOUNT". The cover uses a question mark.
+- The baker is also "one account". Another source names a different informer (`script.md`).
+
+## Check on screen
+- 0:14 and 0:39: the four plotters wear plain dark robes with a small white collar. Invented people, no church, no service.
+- 0:19: joke notice board, "BISHOP: NOT YOU, AGAIN".
+- 0:27: only a letter goes to "TO TIPU SULTAN". No person is shown.
+- 0:35: the baker's shock is a face joke. No poison is shown.
+- 0:43: "47 CAUGHT" is a wall of cards. No prison, no punishment.
+- The Goa map and the coast are simple shapes, not to scale.
+
+## Changed or added
+- The voice says "twist" at 0:50. The title there is "BUT WAIT...".
+- Pin, stamp, paper, marker, footstep and cricket sounds are made in code. No music. No pause was cut, voice speed is not changed.
 
 ## Skipped
-- All other scenes, captions, sound and the video.
+- Nothing from the scene table. `caption.md` is not changed.

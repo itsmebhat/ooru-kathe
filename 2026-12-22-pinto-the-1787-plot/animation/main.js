@@ -1,10 +1,11 @@
 // Page assembly: scenes with panel transitions, paper print, label, captions. show(t) is a pure function of time.
 const grain=(()=>{ const q=document.createElement('canvas'); q.width=q.height=360; const g=q.getContext('2d'), im=g.createImageData(360,360), R=rng(11); for(let i=0;i<im.data.length;i+=4){ const v=R(); im.data[i]=im.data[i+1]=im.data[i+2]=v<.5?60:255; im.data[i+3]=Math.abs(v-.5)*46; } g.putImageData(im,0,0); return x.createPattern(q,'repeat'); })();
 function drawScene(i,t){ const s=SCENES[i]; s[3]?s[2](t,t-s[0]):panel(FULL,()=>s[2](t,t-s[0])); }
-const TR={ cut:.01, slam:.2, L:.3, R:.3, U:.3, D:.3, diag:.32, fall:.75 };
+const TR={ cut:.01, slam:.2, L:.3, R:.3, U:.3, D:.3, diag:.32, fall:.75, open:.42 };
 function FRAME(t){ x.setTransform(1,0,0,1,0,0); x.globalAlpha=1; bg(PAPER); let i=SCENES.length-1; while(i&&SCENES[i][0]>t) i--; const [t0,tr]=SCENES[i], d=TR[tr], k=sg(t,t0,d);
  if(k>=1||!i||tr==='cut') return drawScene(i,t);
  if(tr==='fall'){ drawScene(i,t); const q=ei(k); [[[0,0,560,0,470,900,0,980],-1],[[560,0,1080,0,1080,840,470,900],1],[[0,980,470,900,600,1920,0,1920],-1],[[470,900,1080,840,1080,1920,600,1920],1]].forEach(([p,s],j)=>{ x.save(); const dl=j<2?.12:0, v=ei(sg(t,t0+dl,d-.12)); x.translate(540+s*v*160,960+v*2100); x.rotate(s*v*.6); x.translate(-540,-960); x.save(); x.clip(pl(...p)); drawScene(i-1,t0-.02); x.restore(); x.lineWidth=14; x.strokeStyle=PAPER; x.stroke(pl(...p)); x.restore(); }); return; }
+ if(tr==='open'){ const [cx,cy]=OPEN[t0]||[540,900], e=io(k), z=lp(.2,1,e); at(540,960,1,0,()=>{ x.translate(-540,-960); drawScene(i-1,t0-.02); }); x.fillStyle=`rgba(14,18,48,${.6*e})`; x.fillRect(0,0,1080,1920); x.save(); x.translate(lp(cx,540,e),lp(cy,960,e)); x.rotate((1-e)*-.14); x.scale(z,z); x.translate(-540,-960); x.fillStyle='rgba(12,10,26,.7)'; x.fillRect(50,60,1080,1920); drawScene(i,t); if(e<.9) pin(540,70,3.2); x.restore(); return; }
  drawScene(i-1,t); const e=bk(k)*.35+eo(k)*.65; x.save(); if(tr==='slam'){ const s=lp(1.5,1,eo(k)); x.globalAlpha=cl(k*3); x.translate(540,960); x.scale(s,s); x.rotate((1-eo(k))*-.07); x.translate(-540,-960); }
  else if(tr==='diag'){ const q=lp(-700,1900,eo(k)); x.clip(pl(-100,-100,q+500,-100,q-300,2020,-100,2020)); }
  else { const [a,b]={L:[1,0],R:[-1,0],U:[0,1],D:[0,-1]}[tr]; x.translate(540+a*1150*(1-e),960+b*2000*(1-e)); x.rotate((1-e)*.12*(a||b)); x.translate(-540,-960); }
