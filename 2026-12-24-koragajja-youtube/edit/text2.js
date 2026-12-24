@@ -1,0 +1,6 @@
+// tl.json -> transparent PNGs for subtitles and titles. usage: node text2.js tl.json outdir
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const J=JSON.parse(fs.readFileSync(process.argv[2])),out=process.argv[3],b=await chromium.launch(),p=await b.newPage({viewport:{width:1920,height:1080}}),f=fs.readFileSync(__dirname+'/fonts/noto-sans-kannada-500.woff2').toString('base64');
+const css=`<style>@font-face{font-family:K;src:url(data:font/woff2;base64,${f})}body{margin:0;color:#f3efe6;text-shadow:0 2px 8px rgba(0,0,0,.85),0 0 2px rgba(0,0,0,.8);font-family:K,'Noto Sans','DejaVu Sans',sans-serif}.s{position:absolute;bottom:168px;width:100%;text-align:center;font-size:46px}.m{position:absolute;top:52px;right:60px;font-size:26px;color:#d8b36a}.t{position:absolute;left:0;width:100%;text-align:center;letter-spacing:.02em}.p{position:absolute;font-size:34px}</style>`;
+const shot=async(n,h)=>{await p.setContent(css+h);await p.evaluate(()=>document.fonts.load('46px K','ಕ'));await p.screenshot({path:`${out}/${n}.png`,omitBackground:true})};
+for(const[i,l]of J.lines.entries())await shot('l'+i,`<div class=s>${l[2]}</div>`+(l[3]?`<div class=m>ROUGH CUT: voice missing here</div>`:''));
+for(const[n,h]of Object.entries(J.titles))await shot(n,h);await b.close()})()
