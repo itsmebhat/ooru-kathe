@@ -6,15 +6,12 @@ def sil(f):
     o=sp.run(['ffmpeg','-hide_banner','-i',f,'-af','silencedetect=n=-36dB:d=0.1','-f','null','-'],capture_output=True,text=True).stderr
     return list(zip(map(float,re.findall(r'silence_start: ([\d.]+)',o)),map(float,re.findall(r'silence_end: ([\d.]+)',o))))
 ln=lambda s:sum(U.category(c)=='Lo' or c.isdigit() for c in s)+.45*sum(U.category(c) in('Mn','Mc') for c in s)
-# lines that are in the script but NOT in the voice files (checked with speech-to-text). Delete this when the new voice is in
-MISSING={1:('ಮಣ್ಣು ಅಗೆಯಿತು. ಗಿಡ ಮುರಿಯಿತು.','ಆದ್ರೆ ಕೊನೆ ಎರಡರಲ್ಲೂ'),2:('ಹಾಗೆ ಶುರು ಆದ ನಂಬಿಕೆ','ಊರಿನ ಹೆಸರು ಹಾಕಿ')}
 shots=[]
 out=[];sils=[];off=0;GAPS=[]
 for p in (1,2):
-    f=f'{H}/voice/part{p}.mp3'; T=dur(f); S=[x for x in sil(f) if x[1]<T-.2]; S.append((T,T))
+    f=f'{H}/voice/part{p}_full.mp3'; T=dur(f); S=[x for x in sil(f) if x[1]<T-.2]; S.append((T,T))
     txt=[l.strip() for l in open(f'{H}/panjurli_part{p}.txt',encoding='utf8') if l.strip()]
     sen=[s.strip() for l in txt for s in re.findall(r'[^.?!]+[.?!]+|[^.?!]+$',l) if ln(s)]
-    i0=[i for i,q in enumerate(sen) if MISSING[p][0].startswith(q[:14]) and MISSING[p][0][:14]==q[:14]][0]; i1=[i for i,q in enumerate(sen) if q.startswith(MISSING[p][1])][0]; lost=sen[i0:i1]; sen=sen[:i0]+sen[i1:]; print('missing',len(lost),lost[0],'...',lost[-1])
     speech=T-sum(b-a for a,b in S); r=speech/sum(map(ln,sen)); n,m=len(sen),len(S); INF=1e9
     AN=[any(abs(off+x[1]-t)<.16 for t in shots) for x in S]; an=[0]
     for q in AN: an.append(an[-1]+q)
@@ -35,7 +32,6 @@ for p in (1,2):
         for z in range(i-1,h-1,-1): g0=a+(b-a)*sum(map(ln,sen[h:z]))/tot; ends.append((g0,g)); g=g0
         i,j=h,k
     ends=ends[::-1]
-    GAPS.append(dict(at=round(off+ends[i0][0],2),lines=[[q,round(ln(q)*r+.35,2)] for q in lost]))
     for s,(a,b) in zip(sen,ends):
         mid=[x for x in S if a<x[0] and x[1]<b]
         parts=[s]
