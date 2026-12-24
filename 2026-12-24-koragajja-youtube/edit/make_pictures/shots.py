@@ -31,7 +31,7 @@ P={
 "K25":("{MOM}, walking on a country road with a big brown clay pot on her head, two family members behind her, morning light, wide shot."+TN,""),
 "K26":("Close-up of {MOM}, a clay pot on her head, looking with surprise and pity at something beside the narrow red mud path, green bushes behind, soft morning light.",""),
 "K27":("A coconut palm climber in simple cotton cloth high on a palm tree against the morning sky, a clay pot tied at his waist, seen from below."+TN,""),
-"K28":("A dense wild green bush beside a narrow red mud path, two small dark brown hands of a South Indian child holding the leaves together from behind to hide, nobody visible, soft morning light.",""),
+"K28":("Extreme close-up of dense wild green leaves of a big bush, one small dark gap between the leaves with only shadow inside, soft morning light, a red mud path blurred far behind, empty landscape.",""),
 "K29":("Close-up of a woman's hands with silver bangles untying a folded white cotton cloth from the neck of a brown clay pot, soft morning light.",""),
 "K30":("Close-up of a woman's hand with silver bangles holding out a folded white cotton cloth, the small dark brown hand of a South Indian child reaching to take it, green leaves behind, faces not visible.",""),
 "K31":("Extreme close-up of only the two small dark brown hands of a South Indian child tightly holding a folded white cotton cloth, a few tear drops on the cloth, blurred green leaves behind.",""),
