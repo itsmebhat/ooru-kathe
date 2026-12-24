@@ -91,6 +91,8 @@ def shot(i,k,a,mv,b):
 if __name__=='__main__':
     out=sys.argv[1]; only=sys.argv[2:]
     if '--list' in only: [print(k,round(a,2),round(b-a,2)) for k,a,m,b in T]; print('end',END,'shortest',min(b-a for k,a,m,b in T)); sys.exit()
+    if 'PART' in os.environ: # one of several workers, e.g. PART=0/4
+        q,m_=map(int,os.environ['PART'].split('/')); [shot(i,k,a,m,b) for i,(k,a,m,b) in enumerate(T) if i%m_==q]; sys.exit()
     fs=[shot(i,k,a,m,b) for i,(k,a,m,b) in enumerate(T) if not only or k in only]; open(WK+'/l.txt','w').write(''.join(f"file '{f}'\n" for f in fs))
     if only: sp.run(FF+['-f','concat','-safe','0','-i',WK+'/l.txt','-c','copy',out],check=True); sys.exit()
     json.dump(dict(end=END,lines=L,gaps=G,cuts=[[k,a,b] for k,a,m,b in T]),open(WK+'/tl.json','w'),ensure_ascii=False); print('picture track ready',END)
