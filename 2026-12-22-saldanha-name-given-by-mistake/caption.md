@@ -29,4 +29,5 @@ Title: A Dutch sailor named a bay Saldanha by mistake #shorts
 Description: same caption, with #shorts added to the hashtags.
 
 # Status
-Final video ready (`final.mp4`), approved 23 Dec 2026. Not posted. Verify list is in script.md and notes.md.
+Posted as an Instagram TRIAL reel 24 Dec 2026 (manual graduation): https://www.instagram.com/reel/DhVTyuTtC7l/
+Facebook and YouTube: not posted. Verify list is in script.md and notes.md.
