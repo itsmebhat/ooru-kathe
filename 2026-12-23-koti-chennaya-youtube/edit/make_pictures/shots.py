@@ -115,12 +115,13 @@ P={
 "S70":("{KING}, riding a horse through thick mist with foot soldiers carrying spears behind him, looking straight ahead, grey dawn.",""),
 "S71":("{KOTI}, sitting upright with crossed legs on a mat at night, wide awake and worried, staring into the dark, a small oil lamp burning beside him, dark empty hut, medium shot.",""),
 "S72":("{TWINS}, at grey dawn outside a thatched camp, the one in red holding the arm of the one in cream and speaking with worry, medium shot.",""),
+"S172":("Two identical twin brothers, lean strong dark-skinned South Indian men of about 24, both with {FACE}, bare chests and bare arms, one with only an undyed cream cotton cloth wrapped around his waist and draped over one shoulder, the other with only a brick-red cotton cloth wrapped around his waist and draped over one shoulder, no shirts, at grey dawn outside a thatched palm-leaf hut, the one in red holding the arm of the one in cream and speaking to him with worry, medium shot.","upright teaser version of S72"),
 "S73":("{KOTI}, walking forward at dawn with a wooden bow, calm and decided, mist, medium shot.",""),
 "S76":("{KOTI}, lowering his sword in front of a frightened unarmed chief kneeling in the mud with raised empty hands, thick fog, wide shot, no blood.",""),
 "S78":("Close-up of {KOTI}, turning his head to look behind him, confused face, thick white fog.",""),
 "S79":("{KING}, standing in thick white fog holding a wooden bow, shocked face, mouth a little open, medium shot.",""),
 "S82":("{KING}, on his knees in heavy rain in red mud, covering his face with both hands, wide shot.",""),
 }
-P={k:(re.sub(r',\s*,',',',a.format(**D)),b) for k,(a,b) in P.items()}
+P={k:(re.sub(r',\s*,',',',a.format(FACE=FACE,**D)),b) for k,(a,b) in P.items()}
 FACES=[k for k in P if k in 'T1 S01 S02 S10 S11 S13 S14 S15 S16 S17 S18 S19 S21 S22 S27 S28 S32 S34 S35 S38 S39 S42 S43 S44 S45 S46 S49 S51 S52 S53 S58 S62 S64 S67 S68 S69 S70 S71 S72 S73 S76 S78 S79 S82'.split()]
 REST=[k for k in P if k[0]=='S' and k not in FACES and k!='S04']
