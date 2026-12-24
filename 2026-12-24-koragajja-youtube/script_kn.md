@@ -1,8 +1,8 @@
 # ಕೊರಗಜ್ಜ ಕಥೆ (YouTube, long)
 
-ElevenLabs: Praveen clone oqV6eNDSogtMnBO5J7DC, eleven_v3, seed 29, stability 0.3. Save as voice/part1.mp3 … part4.mp3.
+ElevenLabs text: see eleven_text.md (5 parts).
 
-Title: ಬಾಗಿಲಲ್ಲಿ ನಿಲ್ಲಿಸಿದ ಹುಡುಗ, ದೈವ ಆದ | ಕೊರಗಜ್ಜ ಕಥೆ
+Title: ಬಾಗಿಲಲ್ಲಿ ನಿಲ್ಲಿಸಿದ ಹುಡುಗ ದೈವ ಆದ ಕಥೆ | ಕೊರಗಜ್ಜ
 
 ## Part 1
 
