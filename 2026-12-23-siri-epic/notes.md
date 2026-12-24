@@ -13,3 +13,6 @@ No retakes, no gap over 0.7 s. Speed is not changed.
 - Jokes are only about the husband. Siri is calm in every scene. The jatre (0:51) shows only lamps and women as silhouettes.
 - 0:59 the husband's name is not shown ("NAME A?", "NAME B?"), to keep community names out.
 - Added words: "bad delivery" order screen, and the saree bill "1 x heartbreak, total: 1 lesson".
+
+## Status
+Approved by Praveen, 24 Dec 2026. Not posted yet.

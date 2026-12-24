@@ -11,3 +11,6 @@ No retakes. Voice timing and speed are not changed.
 - 0:06 bus board "MANGALURU - UDUPI" and the shops are invented. 0:35 the palace is an invented building, not the real one.
 - 0:47 twenty plain stones and lamps. No names, no track near them. 0:54 has the label "1938 book's estimate".
 - 0:42 "Corner site also there!" is an added joke. It cuts away before the tombs.
+
+## Status
+Approved by Praveen, 24 Dec 2026. Not posted yet.

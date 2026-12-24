@@ -11,3 +11,6 @@ No retakes. Two long gaps were shortened (0:30 by 0.7 s, 0:51 by 1 s). Speed is 
 - All pictures are illustrations. The Siddi family (0:33) is drawn plainly, with no joke. The Bijapur building (0:37) is invented.
 - For "Hindu, Muslim, Kannada, Konkani, Marathi" the screen shows five people with the same badge, and no labels.
 - 0:54 the soldier has two stripes, the mark of a Naik. The uniform is simplified.
+
+## Status
+Approved by Praveen, 24 Dec 2026. Not posted yet.

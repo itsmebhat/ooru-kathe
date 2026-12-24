@@ -12,3 +12,6 @@ No retakes. Pauses (longest 0.85 s, before the twist) and speed are not changed.
 - The twins are only silhouettes. The two sleeping babies are plain and calm.
 - 0:21 Ulepadi is an invented lamp-lit room with two bows. The real place may look different.
 - Added joke: "In the attic since 1996?"
+
+## Status
+Approved by Praveen, 24 Dec 2026. Not posted yet.

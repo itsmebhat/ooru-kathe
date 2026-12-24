@@ -16,3 +16,6 @@ No retakes. Two gaps were shortened (0:38 by 0.45 s, 0:51 by 0.3 s). Speed is no
 ## Check on screen
 - Daivas are shown only as lamps, garlands and light. Koti Chennaya are silhouettes. Burnell is a silhouette.
 - Jokes are only about the word: "worst translation award", "no edit button".
+
+## Status
+Approved by Praveen, 24 Dec 2026. Not posted yet.
