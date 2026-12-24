@@ -113,7 +113,7 @@ P={
 "S68":("{DEVA}, standing up from a wooden seat and refusing firmly with his raised hand to a messenger, behind him {TWINS}, wooden hall.",""),
 "S69":("{DEVA}, placing his hand on the shoulder of {KOTI}, who lowers his head, warm light, wooden hall, medium shot.",""),
 "S70":("{KING}, riding a horse through thick mist with foot soldiers carrying spears behind him, looking straight ahead, grey dawn.",""),
-"S71":("{KOTI}, sitting up awake at night on a mat, breathing hard, worried, a small oil lamp beside him, a man sleeping behind him in the dark.",""),
+"S71":("{KOTI}, sitting upright with crossed legs on a mat at night, wide awake and worried, staring into the dark, a small oil lamp burning beside him, dark empty hut, medium shot.",""),
 "S72":("{TWINS}, at grey dawn outside a thatched camp, the one in red holding the arm of the one in cream and speaking with worry, medium shot.",""),
 "S73":("{KOTI}, walking forward at dawn with a wooden bow, calm and decided, mist, medium shot.",""),
 "S76":("{KOTI}, lowering his sword in front of a frightened unarmed chief kneeling in the mud with raised empty hands, thick fog, wide shot, no blood.",""),
