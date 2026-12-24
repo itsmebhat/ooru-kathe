@@ -21,7 +21,7 @@ for n,(k,a,b,mv,crop) in enumerate(P.S):
     t+=d
 END=t+CARD; bg=P.S[-1][0]
 json.dump(dict(cap=cap,end=t),open(WK+'/cap.json','w'),ensure_ascii=False); T=WK+'/txt'; shutil.rmtree(T,ignore_errors=True); os.makedirs(T)
-sp.run(['node',TD+'/teaser_text.js',WK,H,P.PV+'/'+P.COVER+'.png',P.COVER_TEXT,D+'/teaser_cover.jpg'],check=True)
+os.environ['COVER_SHIFT']=str(getattr(P,'COVER_SHIFT',0)); sp.run(['node',TD+'/teaser_text.js',WK,H,P.PV+'/'+P.COVER+'.png',P.COVER_TEXT,D+'/teaser_cover.jpg'],check=True)
 open(WK+'/l.txt','w').write(''.join(f"file '{f}'\n" for f in clips)); inp=['-f','concat','-safe','0','-i',WK+'/l.txt','-loop','1','-framerate','24','-t',str(CARD),'-i',T+'/card.png']; v=f"[0:v]settb=1/24[a];[1:v]scale=1080:1920,setsar=1,format=yuv420p,fade=in:d=0.4,settb=1/24[b];[a][b]concat=n=2:v=1:a=0[c0];"
 n=2
 ev=[]
