@@ -36,5 +36,10 @@ for a,b in R:
     if M and a-M[-1][1]<.1: M[-1][1]=b
     else: M.append([a,b])
 e='+'.join(f"clip(min((t-{a-.6:.2f})/1.2\\,({b+.6:.2f}-t)/1.2)\\,0\\,1)" for a,b in M) or '0'
-v+=f"anoisesrc=c=pink:r=48000:a=.5:d={END}:s=3,highpass=500,lowpass=7500,volume='.035*({e})':eval=frame[rn];anoisesrc=c=brown:r=48000:a=.5:d={END}:s=9,lowpass=400,volume=.03[rm];[rn][rm]amix=2:normalize=0[bed];[vo]apad,atrim=0:{END}[vo2];[vo2][bed]amix=2:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000,afade=out:st={END-1.5:.2f}:d=1.5[a]"; v=v.replace('asplit=2[vo][key]','anull[vo]')
-sp.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',v,'-map','[v]','-map','[a]','-t',os.environ.get('LEN',str(END)),'-r','24','-c:v','libx264','-preset',os.environ.get('PRE','veryfast'),'-b:v',os.environ.get('BR','1500k'),'-maxrate','4M','-bufsize','8M','-c:a','aac','-b:a','160k','-movflags','+faststart',out],check=True); print(out,os.path.getsize(out)/1e6,'MB')
+v+=f"anoisesrc=c=pink:r=48000:a=.5:d={END}:s=3,highpass=500,lowpass=7500,volume='.035*({e})':eval=frame[rn];anoisesrc=c=brown:r=48000:a=.5:d={END}:s=9,lowpass=400,volume=.03[rm];[rn][rm]amix=2:normalize=0[bed];[vo]apad=whole_dur={END},atrim=0:{END}[vo2];[vo2][bed]amix=2:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000,afade=out:st={END-1.5:.2f}:d=1.5[a]"; v=v.replace('asplit=2[vo][key]','anull[vo]')
+# picture and sound are made side by side, then joined (one big graph could hang at the end)
+k=v.index('[2:a]'); LEN=os.environ.get('LEN',str(END)); X=['ffmpeg','-v','error','-y']
+pv=sp.Popen(X+[*inp,'-filter_complex',v[:k].rstrip(';'),'-map','[v]','-t',LEN,'-r','24','-c:v','libx264','-preset',os.environ.get('PRE','veryfast'),'-b:v',os.environ.get('BR','1500k'),'-maxrate','4M','-bufsize','8M',WK+'/v.mp4'])
+pa=sp.Popen(X+['-i',B+'/voice/part1.mp3','-i',B+'/voice/part2.mp3','-filter_complex',v[k:].replace('[2:a]','[0:a]').replace('[3:a]','[1:a]'),'-map','[a]','-t',LEN,'-c:a','aac','-b:a','160k',WK+'/a.m4a'])
+assert pa.wait()==0 and pv.wait()==0
+sp.run(X+['-i',WK+'/v.mp4','-i',WK+'/a.m4a','-c','copy','-movflags','+faststart',out],check=True); print(out,os.path.getsize(out)/1e6,'MB')
