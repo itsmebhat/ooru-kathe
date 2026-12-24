@@ -1,0 +1,25 @@
+# YouTube upload
+
+Status: saved 24 Dec 2026. Upload planned 25 Dec 2026. Not uploaded yet. Turn on the altered/synthetic content label.
+Files: final.mp4, thumbnail.jpg
+
+## Title
+ಬೆಳೆ ಹಾಳು ಮಾಡಿದ ಹಂದಿ, ದೈವ ಆದದ್ದು ಹೇಗೆ? | ಪಂಜುರ್ಲಿ ಕಥೆ | ಕಾಂತಾರ
+
+## Description
+ಬೆಳೆ ಹಾಳು ಮಾಡಿದ ಕಾಡುಹಂದಿ, ಅದೇ ಬೆಳೆ ಕಾಯುವ ದೈವ ಆದ ಕಥೆ. ಕಥೆ ಊರಿಂದ ಊರಿಗೆ ಬದಲಾಗ್ತದೆ.
+
+0:00 ಹಂದಿಗೆ ಕೈ ಮುಗಿಯುದು ಯಾಕೆ?
+0:52 ಪಂಜುರ್ಲಿ ಹೆಸರಿನ ಅರ್ಥ
+1:19 ಕೈಲಾಸದ ಕಥೆ
+2:49 ಶಿವನ ಸಿಟ್ಟು, ಪಾರ್ವತಿಯ ಮಾತು
+3:16 ಭೂಮಿಗೆ ಬಂದ ಪಂಜುರ್ಲಿ
+4:00 ಪಂಜುರ್ಲಿ ಮತ್ತು ಗುಳಿಗ
+5:14 ಊರೂರಿನ ಪಂಜುರ್ಲಿ
+5:49 ಸತ್ಯ ಎಂತ?
+6:38 ತೋಟ ಹಾಳು ಮಾಡಿದ್ದು ಯಾರು?
+
+Voice: AI audio. Visuals: AI illustrations.
+Sources: Tulu research blog (Dr. Ravindra Mundkur, H. Vishwanath), Burnell's Tulu paddanas (Indian Antiquary, 1897), Says Ol Melu, Wikipedia.
+
+#Panjurli #Tulunadu #OoruKathe
