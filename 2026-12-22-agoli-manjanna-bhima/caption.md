@@ -26,4 +26,5 @@ Have you seen Manjanna's stone at Bappanadu? Send us a photo 👇
 Agoli Manjanna: the Tulunadu strongman who carried a bridge #shorts
 
 ## Status
-Not shared. Waiting for ElevenLabs audio.
+Posted on Instagram 24 Dec 2026: https://www.instagram.com/reel/DhVHLOFhhNA/
+Facebook and YouTube: not posted.
