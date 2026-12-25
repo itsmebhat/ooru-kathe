@@ -1,6 +1,7 @@
 # YouTube upload
 
-Status: saved 24 Dec 2026. Upload planned 25 Dec 2026. Not uploaded yet. Turn on the altered/synthetic content label.
+Status: uploaded 25 Dec 2026, public: https://www.youtube.com/watch?v=Pwsz6jnUcAo
+Zapier note: use the "YouTube #2" connection for @oorukathe. The default one is the personal @itsmebhat channel.
 Files: final.mp4, thumbnail.jpg
 
 ## Title
