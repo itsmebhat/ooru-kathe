@@ -1,0 +1,19 @@
+{open} *Lobo from | {kad} *Kadri. | {l2} *Lobo from | {der} *Derebail. |
+{same} Same *surname... | {diff} *DIFFERENT | family. |
+{how} How do | you know? | {ask} Ask them | one *word. | {paik} *Paik. |
+{if} If you're | a *Lobo or | a {dz} *D'Souza, | {yrs} yours may be | *coming up. |
+{k1} *Kadri Lobo? | {r1} *KAMATH. | {k2} *Derebail Lobo? | {r2} *PRABHU. | {k3} *Pezar Lobo? | {r3} *SHENOY. | {k4} *Taccode Lobo? | {r4} *SHET. |
+{one} One *surname. | {four} Four *old | families, | {hid} *hiding inside. |
+{pk} *Paik is the | family's *old | *surname, | {bef} from *before | they became | {cat} Catholic. |
+{then} Then where did | *Lobo come | from? | {por} From the | *Portuguese. |
+{bap} At *baptism, | families got | the {sur} *surname of | their {spo} Portuguese | *sponsor. |
+{now} Now, | *D'Souza people. | {turn} Your *turn! |
+{b1} *Bijai?=bijay | {s1} *KAMATH.=kamat | {b2} *Karangalpady? | {s2} *PRABHU. | {b3} *Kulshekar=kula side? | {s3} *SHET, or | {s4} *KAMATH.=kamat |
+{wed} So at | a *wedding, | {aun} when *aunty | asks, | {wh} "WHICH | *D'Souza?"... | {ser} it's a *serious | question. |
+{tw} And here's | the *twist. |
+{two} Two *Lobos | {not} may *not be | related | at all. |
+{but} But a | {la} *Lobo and a | {da} *D'Souza... | {both} may *BOTH | be {kk} *KAMATH.=karmat |
+{nev} Not every | family has | a *paik.=pike | {forg} And many have | *forgotten it. |
+{call} So call your | *oldest aunty | today. | {askh} Ask her, | {q} "What's our | *paik?"=pike |
+{com} Comment your | *surname, | {oo} your *ooru,=uru | {pp} and your | *paik.=pike |
+{fol} Follow | *Ooru~Kathe.=urukathe
