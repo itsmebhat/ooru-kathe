@@ -18,3 +18,6 @@ Story as told in Tulunadu tellings. Fun lines added. AI voice, illustrations.
 #Tulunadu #DevuPoonja #Kudla #Mangaluru
 
 Devu Poonja Perinje Guttu Tulu folk story Tulunadu history
+
+## Posts
+- Short cut (70s), IG trial reel, 25 Dec: https://www.instagram.com/reel/DhXDp6ugSGm/
