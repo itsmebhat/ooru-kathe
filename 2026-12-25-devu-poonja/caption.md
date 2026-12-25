@@ -1,4 +1,4 @@
-# Devu Poonja reel (draft, not posted)
+# Devu Poonja reel (posted on Instagram 25 Dec)
 
 He went to war at 16... and got stuck in a man's ARMPIT! 😂
 
