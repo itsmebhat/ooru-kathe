@@ -25,5 +25,7 @@ These are some old families from one list. Is yours different? Tell us your surn
 ## YouTube title
 Which Lobo are you? The Mangalorean Catholic PAIK #shorts
 
-## Status
-Approved by Praveen 25 Dec 2026. To go live on Instagram, Facebook and YouTube by 4:00 pm IST.
+## Posts (25 Dec 2026, about 3:42 pm IST)
+- Instagram: https://www.instagram.com/reel/DhXiGKdy7sL/
+- Facebook: https://www.facebook.com/reel/1902081687660888/
+- YouTube: https://www.youtube.com/shorts/O73WIC5kJBw
