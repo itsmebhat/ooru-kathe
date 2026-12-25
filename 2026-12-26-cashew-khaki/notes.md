@@ -1,0 +1,4 @@
+- final.mp4 1080x1920 30 fps 108 s, cover.jpg. Voice untouched.
+- Render: cd animation; python3 captions.py; node render.js video <frames> 0 108.2; python3 mix.py mix.m4a; ffmpeg join.
+- Invented for fun: sailor and rust (said in the voice), Haller in the rain, boiling scene, nut police.
+- The journal page on screen is a drawing, not a scan.

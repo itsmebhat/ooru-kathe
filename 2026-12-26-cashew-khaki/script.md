@@ -1,4 +1,4 @@
-# Cashew + khaki: script v3 (full)
+# Cashew + khaki: script v3 (recorded 25 Dec)
 1. Police khaki started in MANGALURU. / And the colour came from cashew's COUSIN.
 2. So next time police stop you near MAJESTIC in Bangalore, / look at that khaki. / It is from TULUNADU.
 3. Wait. First, the cashew.
