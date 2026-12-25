@@ -1,6 +1,7 @@
 # YouTube upload
 
 Status: uploaded 25 Dec 2026, public: https://www.youtube.com/watch?v=Pwsz6jnUcAo
+Facebook page, 25 Dec 2026: https://www.facebook.com/reel/1853890009230922/ (custom thumbnail not set)
 Zapier note: use the "YouTube #2" connection for @oorukathe. The default one is the personal @itsmebhat channel.
 Files: final.mp4, thumbnail.jpg
 
