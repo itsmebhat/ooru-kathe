@@ -1,6 +1,6 @@
-# Cashew + khaki: script v1 (draft, waiting for Praveen's OK)
+# Cashew + khaki: script v2 (draft, waiting for Praveen's OK)
 1. Police khaki started in MANGALURU. / And the colour came from cashew's COUSIN.
-2. So next time a traffic police stops you in Hampankatta, / remember, that uniform is from YOUR ooru.
+2. So next time police stop you near MAJESTIC in Bangalore, / look at that khaki. / It is from OUR ooru.
 3. Wait. First, the cashew.
 4. It is not even Indian. / The Portuguese brought it from Brazil to Goa.
 5. The books say, to hold the soil.
@@ -13,6 +13,7 @@
 12. And a 1904 journal says / the first police to wear khaki cloth / were the police in Mangalore.
 13. Cousin became police. / And cashew? / Cashew went into BUSINESS.
 14. 1925. Jeppu. / India's first organised cashew factory.
+14b. And today? / One out of every FOUR cashews processed in India / goes through Dakshina Kannada and Udupi.
 15. Today, open the cashew association's book for Karnataka. / Read the names.
 16. Kamath. Prabhu. Pai. Nayak. Shenoy. / Konkani homes know these names well.
 17. Number one? / KAMATH. / Number two? / SHETTY!

@@ -18,3 +18,7 @@
 - Portuguese brought cashew to Goa 1560s; sources say to hold soil (DCCD govt page, Wikipedia). Ship anti-rust oil story: no source found.
 - AICA Directory 2025, Karnataka entries: 157; Udupi 89, Mangalore 18. Contact surnames: Kamath 25, Shetty 16, Prabhu 11, Pai 10, Nayak 9, Bhat 7, Hegde 6, Shenoy 6. About 74 of 157 (47%) have surnames common among Konkani-speaking families, but these surnames are shared. Members only, contact name may not be owner.
 - 1955 association founders: Hobbs (Peirce Leslie), Mizar Govinda Pai, Sujeer Damodar Nayak, Balthazar Fernandes.
+## Production check (25 Dec)
+- "India's most produced cashew is ours": NO. Growing 2024-25 (AICA/DCCD table): Maharashtra 1.92 lakh t, Andhra 1.40, Odisha 1.32, Karnataka 0.82.
+- PROCESSING: DK + Udupi over 5 lakh t a year (ETV Bharat, KCMA president); about a quarter of India's capacity (News Karnataka 8 Nov 2025: 25%; Renub). Much of the raw nut is imported. Kollam claims largest exporter.
+- Line 2 says "police", not "traffic police": Bengaluru traffic police shirts are white, trousers khaki.
