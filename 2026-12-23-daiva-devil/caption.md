@@ -15,7 +15,7 @@ Send this to that cousin who says "devil dance" to outsiders 📲
 
 Follow @oorukathe for more ooru kathegalu ❤️
 
-Voice: AI audio. Pictures are AI illustrations. The journal page is re-set in type from the real page text. Source: Indian Antiquary vol. 23, January 1894, preface by R. C. Temple (jainqq.org/explore/032515/5).
+Voice: AI audio. Pictures are AI illustrations. The journal page is the real 1894 scan. Source: Indian Antiquary vol. 23, January 1894, preface by R. C. Temple (jainqq.org/explore/032515/5).
 
 #Daiva #Tulunadu #Paddana #Bhuta
 
@@ -28,4 +28,4 @@ Title: We say DAIVA. In 1894 they printed DEVIL #shorts
 Which daiva does your family pray to? Tell us with respect 👇
 
 ## Status
-Video ready (24 Dec 2026). Not posted. TODO: swap in the real scanned page at 0:20 to 0:26 (see notes.md).
+Video ready with the real 1894 page (26 Dec 2026). Not posted.

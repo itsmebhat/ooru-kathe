@@ -1,10 +1,9 @@
 # Notes
 `final.mp4`: 1080x1920, 30 fps, 1 min 5 s. Not posted.
 
-## Needs your eye: the 1894 page is NOT the real scan
-- 0:20 to 0:26 and the cover show the page text re-set in type (title and first lines copied from the real page). It is labelled "PAGE TEXT, RE-SET".
-- Reason: this session's network does not allow jainqq.org or its image server (s3.us-east-2.wasabisys.com), so the scan could not be downloaded.
-- To fix: allow those hosts, or save the page image from https://jainqq.org/explore/032515/5 into `photos/`. Then replace `page()` in `animation/scenes.js` and render again.
+## Real 1894 page (added 26 Dec 2026)
+- 0:20 to 0:26, 0:39 and the cover show the real first page, from jainqq.org/explore/032515/5. File: `photos/indian-antiquary-1894-jan-p1.jpg`. The "Illustration" label is hidden from 0:20 to 0:26.
+- The page says the title was Burnell's own, from the cover of his papers. R. C. Temple published it. Someone may point this out in the comments.
 
 ## Words to listen to (times in final.mp4, checked with speech-to-text, not by ear)
 - 0:44 paddanas is heard as "pardhans".
