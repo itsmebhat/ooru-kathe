@@ -13,3 +13,6 @@ Share this with someone who has made a harake to Ajja 📲
 Voice: AI audio. Visuals: AI illustrations.
 
 #Koragajja #Tulunadu #OoruKathe #Mangalore
+
+---
+Status: posted on Instagram 26 Dec 2026, 2:18 pm IST: https://www.instagram.com/reel/DhZ9UKuyBY8/ (not on Facebook)

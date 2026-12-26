@@ -1,6 +1,6 @@
 # YouTube upload
 
-Status: uploaded 25 Dec 2026, scheduled to go public 26 Dec 2026, 2 pm IST: https://www.youtube.com/watch?v=ek6E74P50HM (AI label on). Zapier connection: "YouTube #2".
+Status: public since 26 Dec 2026, 2 pm IST: https://www.youtube.com/watch?v=ek6E74P50HM (AI label on). Zapier connection: "YouTube #2".
 Files: final.mp4, thumbnail.jpg, subtitles_kn.srt
 
 ## Title
