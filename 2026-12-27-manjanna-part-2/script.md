@@ -1,6 +1,6 @@
 # Agoli Manjanna Part 2: the langoti story
 
-Status: v1 for ElevenLabs, 26 Dec 2026. Waiting for Praveen's ok. Paste text: voice/eleven_text.txt
+Status: v1 approved by Praveen, 26 Dec 2026. Waiting for the ElevenLabs mp3. Paste text: voice/eleven_text.txt
 
 One man brought the soil for a whole kambala... inside his LANGOTI.
 
