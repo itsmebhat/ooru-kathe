@@ -31,4 +31,4 @@ What should these islands be: tourism or harbour? 👇
 ₹279 crore on Malpe's islands: eco-tourism or resort? #shorts
 
 ## Status
-Approved by Praveen 26 Dec 2026. 8 am schedule cancelled by Praveen, 26 Dec 11:10 pm. Not posted.
+Posted 26 Dec 2026, 11:13 pm IST. Instagram: https://www.instagram.com/reel/Dha6jhkhg_c/ | Facebook: https://www.facebook.com/reel/1703059147877162/ | YouTube: not posted. Follow up after 5 January.
