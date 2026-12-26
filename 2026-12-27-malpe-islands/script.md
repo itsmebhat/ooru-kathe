@@ -40,3 +40,4 @@ Follow ಊರು ಕಥೆ. On January fifth, the minister is coming. I will tel
 - "Resort" stays a QUESTION. No report found that mentions a resort, cottages or rooms.
 - No party names, no leaders' faces. No jokes on the prayer.
 - Small text on the rent scene: Rs 3.87 crore a year / 12 / 3,000 boats = about Rs 1,075 a month. Govt also gets min 2% of income.
+- Voice was recorded with the old line (one tender, one company). Cut in the edit to: All three. Private company. Thirty years.

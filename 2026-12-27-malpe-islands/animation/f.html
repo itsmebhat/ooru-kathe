@@ -1,0 +1,66 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:'Barlow Condensed';font-weight:500;src:url(../bf/package/files/barlow-condensed-latin-500-normal.woff2);unicode-range:U+0-FF,U+2000-206F}@font-face{font-family:'Barlow Condensed';font-weight:500;src:url(../bf/package/files/barlow-condensed-latin-ext-500-normal.woff2);unicode-range:U+100-2AF,U+20A0-20CF}@font-face{font-family:'Barlow Condensed';font-weight:600;src:url(../bf/package/files/barlow-condensed-latin-600-normal.woff2);unicode-range:U+0-FF,U+2000-206F}@font-face{font-family:'Barlow Condensed';font-weight:600;src:url(../bf/package/files/barlow-condensed-latin-ext-600-normal.woff2);unicode-range:U+100-2AF,U+20A0-20CF}@font-face{font-family:'Barlow Condensed';font-weight:700;src:url(../bf/package/files/barlow-condensed-latin-700-normal.woff2);unicode-range:U+0-FF,U+2000-206F}@font-face{font-family:'Barlow Condensed';font-weight:700;src:url(../bf/package/files/barlow-condensed-latin-ext-700-normal.woff2);unicode-range:U+100-2AF,U+20A0-20CF}
+*{margin:0;box-sizing:border-box}body{background:#000;width:1080px;height:1920px;overflow:hidden;position:relative;font-family:'Barlow Condensed','Noto Sans Kannada',sans-serif;color:#fff}
+.a{position:absolute}.bg{inset:-70px;background-size:cover;opacity:0}
+.card{left:30px;width:1020px;box-shadow:0 40px 90px #000c;background:#fff;opacity:0;padding:14px 10px}.in{position:relative}.card img{display:block;width:100%}
+.hl{position:absolute;background:#ffd54a;mix-blend-mode:multiply;transform-origin:0 50%;transform:scaleX(0)}.bar{position:absolute;background:#0a0a0a;transform-origin:100% 50%}
+.src{left:60px;font:600 34px 'Barlow Condensed';letter-spacing:3px;text-shadow:0 2px 10px #000,0 0 4px #000;opacity:0;white-space:nowrap}.src i{display:inline-block;width:46px;height:5px;background:#e0332a;vertical-align:middle;margin-right:16px}
+.x{left:60px;right:60px;font-weight:700;line-height:.98;text-shadow:0 6px 30px #000c,0 2px 6px #000a;opacity:0}
+.cap{left:60px;right:60px;top:1400px;text-align:center;font:600 64px/1.2 'Barlow Condensed','Noto Sans Kannada';text-shadow:0 0 16px #000,0 3px 6px #000,0 0 3px #000}.cap b{color:#ffd54a;font-weight:600}
+.cred{left:60px;right:60px;top:1700px;font:500 23px 'Barlow Condensed';color:#cfd6d9;text-shadow:0 1px 4px #000}
+</style><body><div id=B></div><div class=a id=dim style="inset:0;background:#04080b"></div><div class=a style="inset:0;background:linear-gradient(#05090cbb 0,#05090c33 34%,#05090c22 50%,#05090cee 88%)"></div>
+<svg class=a id=map width=1080 height=1920 style="opacity:0"></svg><div id=L></div><div class="a cap" id=cap></div><div class="a cred" id=cred></div>
+<script>
+const $=q=>document.querySelector(q),C=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),P=(t,a,d)=>C((t-a)/d),O=x=>1-Math.pow(1-x,4),IO=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,F=(t,a,z,i=.45,o=.35)=>IO(P(t,a,i))*(1-IO(P(t,z-o,o)));
+const W='Lusi Lindwurm / Wikimedia Commons, CC BY-SA 4.0',CR=['File photo, Malpe harbour: '+W,'File photo, Malpe harbour: '+W,'File photo, Malpe: Rudolph A. Furtado / Wikimedia Commons, public domain','File photo, Malpe port: KR Sanjana Hebbar / Wikimedia Commons, CC BY-SA 4.0','Satellite: Sentinel-2 cloudless by EOX (modified Copernicus Sentinel data 2016), CC BY 4.0'];
+// bg: img,start,end,dim,blur,pos,zoom0,zoom1,bw
+const BG=[[0,-1,3.95,0,0,'40% 50%',1.02,1.07],[4,3.95,7.0,.08,0,'',0,0],[0,7,14.3,.52,8,'40% 50%',1.1,1.17],[0,14.3,19.1,.5,9,'60% 50%',1.1,1.15],[4,19.1,27.45,.05,0,'',0,0],[3,27.45,32.45,.45,5,'35% 50%',1.05,1.1],[3,32.45,35.25,.45,6,'70% 50%',1.05,1.1],[1,35.25,38.75,.12,0,'50% 50%',1.0,1.07],[4,38.75,42.1,.35,3,'',0,0],[3,42.1,45.2,.72,8,'35% 50%',1.1,1.14],[2,45.2,49.45,.45,5,'40% 50%',1.04,1.1],[0,49.45,53.25,.12,0,'40% 50%',1.08,1.14],[0,53.25,59.88,.3,0,'40% 50%',1.04,1.12,1],[0,59.88,60.55,.93,0,'40% 50%',1.12,1.12,1],[3,60.55,67.4,.5,6,'35% 50%',1.05,1.12],[0,67.4,75.1,.55,9,'40% 50%',1.1,1.18],[3,75.1,79.3,.55,3,'60% 50%',1.04,1.1],[0,79.3,82.35,.2,0,'45% 50%',1.0,1.06],[4,82.35,90,.35,2,'',0,0]];
+$('#B').innerHTML=BG.map((b,i)=>`<div class="a bg" id=g${i} style="background-image:url(b${b[0]}.jpg);background-position:${b[5]}"></div>`).join('');
+// cards: img,label,top,start,end,tilt,hl[[l,w,t,h,at]]
+const K=[['dc2','DECCAN CHRONICLE · 19 SEPT 2026',600,14.4,19.05,-7,[[2.4,19,41,17.5,15.2]],1],
+['pray','DECCAN HERALD · 26 DEC 2026',1110,25.1,27.4,5,[[2.6,62.6,54,28,26]]],
+['list','TENDER LISTING · MUNICIPALITYTENDERS.CO.IN',560,27.75,32.4,-4,[[30,39.5,18,25,28.3]]],
+['list2','',830,30.35,32.4,-4,[[30,39,18,25,30.7]]],
+['policy','DECCAN HERALD · STATE MARITIME POLICY',620,32.5,35.2,5,[[2.2,45,52,17,33.7]]],
+['shelter','MANGALOREAN.COM · 26 DEC 2026',560,38.75,42.05,-5,[[8.7,89,22,14,39.4],[2.5,9.5,36.3,14,40.3]]],
+['decade','DECCAN HERALD · DECEMBER 2026',600,45.2,49.4,5,[[2.7,73,72,15.5,47.9]]],
+['dj3','DAIJIWORLD · 9 DEC 2026',600,49.4,53.2,-5,[[73.6,13.4,31,19,49.9],[7.6,23.2,50.5,19,50.8]]],
+['dh','DECCAN HERALD · 26 DEC 2026',560,53.6,59.85,-6,[[3,26.5,17.5,12,55.9]]],
+['uv','UDAYAVANI · 23 DEC 2026',600,60.6,63.1,5,[[57,40,29,18,61.8]]],
+['cancel','MANGALOREAN.COM · 26 DEC 2026',600,63.1,67.35,-5,[[86.8,11,39.5,18,66],[2.5,16.8,64.5,18,66.3]]],
+['dc2','DECCAN CHRONICLE · 19 SEPT 2026',480,67.5,75.05,-5,[[42,52.6,58,17,69.2]],2],
+['jan5','UDAYAVANI · 23 DEC 2026',560,83.3,86.0,5,[[69,28.6,8.5,13,84],[2.5,17.2,25,13,84.3]]]];
+const bars=[[20.8,76.4,42,15.5],[2.4,95,58.5,15.5],[2.4,55,75,15.5]];
+let h='';K.forEach((k,i)=>{h+=(k[1]?`<div class="a src" id=r${i} style="top:${k[2]-70}px"><i></i>${k[1]}</div>`:'')+`<div class="a card" id=c${i} style="top:${k[2]}px"><div class=in><img src=../news/c_${k[0]}.png>${k[6].map((q,j)=>`<b class=hl id=h${i}_${j} style="left:${q[0]}%;width:${q[1]}%;top:${q[2]}%;height:${q[3]}%"></b>`).join('')}${k[7]?bars.map((q,j)=>`<b class=bar id=b${i}_${j} style="left:${q[0]}%;width:${q[1]}%;top:${q[2]}%;height:${q[3]}%"></b>`).join(''):''}</div></div>`});
+// texts: html,start,end,style
+const T=[['₹279 crore',.1,3.95,'top:600px;font-size:232px;letter-spacing:-4px;white-space:nowrap',1],['for “eco-tourism”',2.6,3.95,'top:855px;font-size:92px;font-weight:500'],
+['₹279 crore.',7.9,10.45,'top:640px;font-size:210px;letter-spacing:-3px'],['What are you<br>building there?',10.5,11.8,'top:640px;font-size:150px'],['A bird bath?',11.85,13.0,'top:680px;font-size:150px;font-weight:500;color:#c8d0d3'],['Or a<br><span style="font-size:300px;color:#ffd54a;letter-spacing:-4px">RESORT?</span>',13.0,14.3,'top:560px;font-size:120px'],
+['30 YEARS',31.35,32.4,'top:1115px;font-size:190px'],
+['They already<br>have a job.',36.0,37.3,'top:560px;font-size:150px'],['It is called<br><span style="color:#ffd54a;font-size:230px">fishing.</span>',37.35,38.75,'top:560px;font-size:120px'],
+['“Sorry sir.<br>Check-in is at 2 pm.”',42.8,45.15,'top:680px;font-size:122px;font-weight:500;font-style:italic'],
+['SHUT',59.9,60.6,'top:690px;font-size:460px;text-align:center;letter-spacing:-6px'],
+['₹3.87 crore ÷ 12 months ÷ 3,000 boats',70.1,75.05,'top:820px;font-size:56px;font-weight:600;color:#dfe6e8'],['₹1,075',72.75,75.05,'top:900px;font-size:300px;letter-spacing:-6px;color:#ffd54a'],['a month, for one boat’s shelter (approx.)',73.5,75.05,'top:1190px;font-size:58px;font-weight:500'],['Starting rent. Rises 5% a year. Govt also gets at least 2% of income.',70.4,75.05,'top:1290px;font-size:34px;font-weight:500;color:#cfd6d9'],
+['Not even<br><span style="font-size:248px;letter-spacing:-4px">ONE NIGHT</span>',76.6,79.25,'top:580px;font-size:130px;white-space:nowrap'],
+['<span style="font-family:Noto Sans Kannada;font-weight:900">ಮಲ್ಪೆ</span>',80.6,82.35,'top:640px;font-size:330px;text-align:center'],
+['ಊರು ಕಥೆ',86.0,90,'top:700px;font-size:150px;text-align:center;font-family:Noto Sans Kannada'],['@oorukathe',86.3,90,'top:930px;font-size:90px;font-weight:500;text-align:center']];
+T.forEach((x,i)=>h+=`<div class="a x" id=t${i} style="${x[3]}">${x[0]}</div>`);$('#L').innerHTML=h;
+const CP=[[.05,2.55,'279 crore'],[2.6,3.9,'for “eco-tourism”'],[3.96,5.35,'on the island where'],[5.38,6.95,'our <b>Mogaveera</b> people pray'],[7.04,7.9,'boss...'],[7.95,10.5,'279 crore'],[14.6,15.95,'and wait for the <b>rent</b>'],[16,17.5,'that is the real joke'],[17.55,19.05,'I will tell you at the end'],[19.16,21.7,'three islands, near Malpe harbour'],[21.74,22.75,'Bahadurgad'],[22.8,23.7,'Malpe island'],[23.74,25.2,'and <b>Maltidevi</b>'],[25.3,27.45,'where they have prayed for generations'],[27.8,28.9,'all three'],[30.3,31.3,'private company'],[31.36,32.4,'thirty years'],[32.44,35.2,'the government says, tourism and jobs'],[35.24,37.3,'the fishermen already have a job'],[38.7,40.4,'and when the sea goes mad'],[40.44,41.9,'where will the <b>boats</b> run?'],[41.92,42.8,'to the reception?'],[45.14,47.6,'for ten years, they asked for these islands'],[47.64,49.4,'to make the harbour bigger'],[49.5,51.2,'for boats, no space'],[51.26,53.1,'for tourists, welcome drink'],[53.18,55.25,'so on December 26'],[55.3,56.5,'Malpe gave its answer'],[56.56,57.5,'no boats'],[57.54,58.5,'no auction'],[58.56,59.8,'shops closed'],[60.75,63,'the minister says, tender on hold'],[63.02,65.4,'Malpe says, we did not ask for hold'],[65.44,67.3,'we asked for <b>CANCEL</b>'],[67.5,68.7,'now, the rent'],[68.78,71.3,'divide it by the 3,000 boats there'],[71.4,72.8,'one boat’s shelter is'],[72.84,75,'about <b>1,000 rupees</b> a month'],[75.02,77,'you will not get a resort room'],[77.05,79.2,'for <b>one night</b> at that price'],[79.22,80.7,'if you are with Malpe'],[80.76,82.2,'comment <b>ಮಲ್ಪೆ</b>'],[82.3,83.5,'follow Ooru Kathe'],[83.52,86,'on January 5, the minister is coming'],[86.05,87.8,'I will tell you what happens']];
+// islands in b4 px (2x of sat)
+const I=[[1514,3246],[1706,3494],[1828,3804]],HB=[2390,3108];
+$('#map').innerHTML=I.map((_,i)=>`<g id=i${i}><circle r=74 fill=none stroke="#ffd54a" stroke-width=6 /><circle class=p r=74 fill=none stroke="#ffd54a" stroke-width=3 /></g>`).join('')+`<g id=hb><circle r=11 fill="#e0332a"/><text x=0 y=-34 text-anchor=middle font-family="Barlow Condensed" font-weight=600 font-size=46 fill="#fff" stroke="#000a" stroke-width=8 paint-order=stroke>Malpe harbour</text></g><text id=nm x=60 y=0 />`;
+function mapT(t,a,z,wide){const d=C((t-a)/(z-a));let s,cx,cy;if(wide){s=.62+.62*IO(C(d*1.0));cx=2050-(2050-1760)*IO(d);cy=3000+(3520-3000)*IO(d)}else{s=.86+.1*d;cx=1985;cy=3420}return{s,cx,cy}}
+window.draw=t=>{
+ let dim=0,cr='';
+ BG.forEach((b,i)=>{const[im,a,z]=b,e=$('#g'+i),hard=(i==13||i==14);const f=IO(P(t,a-.2,hard?.06:.45)),o=t<a-.2?0:(t>z+.4?0:f);e.style.opacity=o;if(!o)return;dim=dim*(1-f)+b[3]*f;if(f>.5)cr=CR[im];const d=C((t-a)/(z-a));
+  if(im==4){const m=mapT(t,a,z,i==1);e.style.inset='0';e.style.backgroundSize=`${3584*m.s}px ${5120*m.s}px`;e.style.backgroundPosition=`${540-m.cx*m.s}px ${(i==4?700:860)-m.cy*m.s}px`;e.style.transform='none';e.style.filter=`blur(${b[4]}px) brightness(1.5) contrast(1.12)`;
+   if(i==4||i==1){window._m={...m,oy:i==4?700:860,i}}}
+  else{e.style.transform=`scale(${b[6]+(b[7]-b[6])*d}) translate(${-14*d}px,${8*d}px)`;e.style.filter=`grayscale(${b[8]?IO(P(t,a,.6)):0}) contrast(${b[8]?1.2:1.05}) brightness(${b[8]?.72:.9}) blur(${b[4]}px)`}});
+ $('#dim').style.opacity=Math.max(dim,1-IO(P(t,0,.35)),IO(P(t,88.6,.5)));$('#cred').textContent=cr;
+ const mo=t>19.3&&t<27.4?F(t,19.4,27.4):(t>4.3&&t<7?F(t,4.6,7):0);$('#map').style.opacity=mo;
+ if(mo){const m=window._m,at=t<10?[5.2,5.45,5.7]:[19.7,19.95,20.2];I.forEach((q,i)=>{const g=$('#i'+i),k=O(P(t,at[i],.5)),pu=((t-at[i])%1.6)/1.6;g.setAttribute('transform',`translate(${540+(q[0]-m.cx)*m.s} ${m.oy+(q[1]-m.cy)*m.s}) scale(${(2-k)*(.8+.3*m.s)})`);g.style.opacity=k;const c=g.querySelector('.p');c.setAttribute('r',74+pu*46);c.style.opacity=(1-pu)*.8});
+  $('#hb').setAttribute('transform',`translate(${540+(HB[0]-m.cx)*m.s} ${m.oy+(HB[1]-m.cy)*m.s})`);$('#hb').style.opacity=t<10?0:IO(P(t,20.4,.4))}
+ K.forEach((k,i)=>{const[,,,a,z,ry,H,B]=k,c=$('#c'+i),e=O(P(t,a,.85)),o=IO(P(t,z-.35,.35)),d=C((t-a)/(z-a)),v=e*(1-o);c.style.opacity=v;const r=$('#r'+i);if(r){r.style.opacity=O(P(t,a+.2,.5))*(1-o);r.style.transform=`translateX(${(1-O(P(t,a+.2,.6)))*-60}px)`}if(!v)return;
+  c.style.transform=`perspective(1800px) translateY(${(1-e)*230-o*120}px) rotateX(${(1-e)*20}deg) rotateY(${ry*(1-d)}deg) scale(${.955+d*.045})`;H.forEach((q,j)=>$(`#h${i}_${j}`).style.transform=`scaleX(${IO(P(t,q[4],.5))})`);
+  if(B)[0,1,2].forEach(j=>$(`#b${i}_${j}`).style.transform=`scaleX(${B==1?1:1-IO(P(t,68.3+j*.16,.45))})`)});
+ T.forEach((x,i)=>{const e=$('#t'+i),v=(x[0]=='SHUT')?(t>=x[1]&&t<x[2]?1:0):O(P(t,x[1],.35))*(1-IO(P(t,x[2]-.25,.25)));e.style.opacity=v;if(v)e.style.transform=x[0]=='SHUT'?`scale(${1.06-.06*O(P(t,x[1],.25))})`:`translateY(${(1-O(P(t,x[1],.5)))*34}px)`;if(x[4])e.textContent='₹'+Math.round(279*O(P(t,.15,1.7)))+' crore'});
+ const big=T.some(x=>!x[4]&&t>=x[1]&&t<x[2]);const c=CP.find(c=>t>=c[0]&&t<c[1]);$('#cap').innerHTML=c?c[2]:'';$('#cap').style.opacity=c?P(t,c[0]-.02,.1):0;
+};draw(0)</script>
