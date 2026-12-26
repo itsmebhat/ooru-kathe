@@ -5,3 +5,5 @@
 - 850 boat capacity, about 3,000 boats, islands sought for 10 years: Dayanand Suvarna, former association president (Daijiworld 9 Dec, Deccan Herald).
 - Tender on hold (meeting Tue 22 Dec), minister K.S. Basavanthappa to visit 5 Jan (Udayavani 23 Dec).
 - Not confirmed: 30 + 30 year extension, tender month. Left out.
+- TWO tenders, listed 26 Nov 2026: Ayaba + Malpe (2026_Infrastr_93628_1) and Dariya Bhadurgad (2026_Infrastr_93637_1). Seen on tender listing sites; bid deadline 11 Jan 2027 on one listing. Official papers not read: Praveen to check them for rent, lease years and extension.
+- Style (Praveen, 26 Dec): serious documentary, real news screenshots only, nothing made up. news/ has unedited crops; black bars and yellow marks are ours.
