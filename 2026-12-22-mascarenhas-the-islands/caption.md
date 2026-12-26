@@ -1,19 +1,21 @@
 # Caption (Instagram / Facebook)
 
-🏝️ Mauritius, Réunion and Rodrigues have one name together: the MASCARENE Islands. Named after a Mascarenhas!
+Your friends go to Mauritius for honeymoon. If you are a Mascarenhas, they are going to YOUR islands! 🏝️😂
 
-⛵ In 1528, a Portuguese captain named them after Pedro Mascarenhas, who later became Viceroy in Goa.
-🏘️ The surname itself comes from a small place in Portugal, also called Mascarenhas.
-😮 The twist: Falnir in Mangaluru has an old family known as the Mascarenhas Prabhus. Two surnames, two worlds.
-📍 We are not saying our families come from Pedro. Many families share one name.
+🗺️ Mauritius, Réunion and Rodrigues together are called the MASCARENE Islands
+⛵ Named in 1528 after Pedro Mascarenhas, who later became Viceroy in Goa
+🏘️ And he got the name from a small place in Portugal, also called Mascarenhas
+🏡 In Mangaluru, Falnir has an old family known as the Mascarenhas Prabhus
+
+Our families need not be from Pedro. Many families share one name.
 
 Which ooru is your Mascarenhas family from? 👇
 
-Share this with your Mascarenhas friends 📲
+Send this to every Mascarenhas you know and ask for one free Mauritius ticket 📲
 
 Follow @oorukathe for more ooru kathegalu ❤️
 
-Voice: AI audio. Sources: Wikipedia (Pedro Mascarenhas, Mascarene Islands), rfcmascarenhas.org. AI images marked Illustration.
+Sources: Wikipedia (Pedro Mascarenhas, Mascarene Islands), rfcmascarenhas.org, CASK Mangalore. Voice: AI audio. Illustrations, map not to scale.
 
 #Mascarenhas #Mangaluru #Falnir #Kudla
 
@@ -26,4 +28,4 @@ Does your family have a second surname like Prabhu, Shenoy or Kamath? 👇
 Mascarenhas: the surname that owns Mauritius? #shorts
 
 ## Status
-Not shared. Waiting for approval and ElevenLabs audio.
+Video approved 23 Dec 2026. Caption refreshed 26 Dec 2026. Not posted.
