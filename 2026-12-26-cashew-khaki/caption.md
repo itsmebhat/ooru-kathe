@@ -25,4 +25,4 @@ Kamath, Prabhu, Pai, Nayak, Shenoy, Shetty... whose family is in the cashew busi
 ## Posts (all set for 26 Dec 2026, 8 am IST)
 - YouTube Shorts (scheduled on YouTube, AI label on): https://www.youtube.com/watch?v=TkY5Xd1H7kI
 - Facebook page (scheduled on Facebook): https://www.facebook.com/reel/3416967975179624/
-- Instagram: posted from chat at 8 am, link to be added
+- Instagram (posted 8:02 am IST): https://www.instagram.com/reel/DhZSObYhqBx/
