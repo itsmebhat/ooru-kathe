@@ -1,7 +1,7 @@
 // Manjanna Part 2. SCENES: [start, transition, draw(t,u)]. A.* = word times from cap.txt
 // cuts sit in the real pauses of the voice, a little off the Whisper times
 Object.assign(A,{cows:42.1,ppl:47.98,bec:53.5,mind:80.96,twist:94.97,gang:114.66,fol:118.93});
-for(const [a,b] of [[53.31,53.6],[80.53,81.05]]) CAPS.forEach((c,i)=>{ if(Math.abs(c[0]-a)<.06){ c[0]=b; c[2][0][2]=b; if(CAPS[i-1][1]>a-.05) CAPS[i-1][1]=b; } });
+for(const [a,b] of [[53.31,53.45],[80.53,80.95],[42.33,42.05],[48.03,47.95],[95.09,94.93],[114.79,114.63],[119.03,118.9]]) CAPS.forEach((c,i)=>{ if(Math.abs(c[0]-a)<.06){ c[0]=b; c[2][0][2]=b; if(CAPS[i-1][1]>Math.min(a-.05,b)) CAPS[i-1][1]=b; } });
 const YM={dress:'pants',lun:'#34507e',sh:'#f0f0f0',tee:1,skin:'#a9683c',f:{hair:'modern'}};
 const UNC={lun:'#fdf6e3',sh:'#fdf6e3',bare:1,skin:'#a9683c',towel:'#d9412b',f:{hair:'short',hc:'#cfcad0',bc:'#a9a2ac',must:'thin',wr:1}};
 const AUNT=mix(AKKA,{lun:'#2f8f7a',sh:'#e07b39',f:{hair:'oldbun',hc:'#6a6070',bc:'#5a5060'}});
