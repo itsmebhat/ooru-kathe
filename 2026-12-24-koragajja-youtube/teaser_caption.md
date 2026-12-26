@@ -15,4 +15,4 @@ Voice: AI audio. Visuals: AI illustrations.
 #Koragajja #Tulunadu #OoruKathe #Mangalore
 
 ---
-Status: posted on Instagram 26 Dec 2026, 2:18 pm IST: https://www.instagram.com/reel/DhZ9UKuyBY8/ (not on Facebook)
+Status: posted on Instagram 26 Dec 2026, 2:18 pm IST: https://www.instagram.com/reel/DhZ9UKuyBY8/ | Facebook 26 Dec, 2:35 pm: https://www.facebook.com/reel/1970694964098440/
