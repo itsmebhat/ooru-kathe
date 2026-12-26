@@ -70,3 +70,6 @@ Follow ಊರು ಕಥೆ.
 
 ## Check
 - Is Manjanna Gudda still there today? The article is from 2009.
+
+## Final cut (26 Dec 2026)
+The voice was split into two reels of 1 min. Part 2 = opening to "How BIG was this langoti?", then the food dream, then "Who is the Manjanne in YOUR gang". The rest is Part 3 (../2026-12-27-manjanna-part-3).

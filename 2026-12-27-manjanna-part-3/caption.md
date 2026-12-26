@@ -1,4 +1,4 @@
-# Manjanna Part 3: the rice loan (not posted)
+# Manjanna Part 3: the rice loan (approved 26 Dec 2026, Praveen uploads it himself)
 
 "Take as much as you can carry." Never say this to Manjanne 😂
 

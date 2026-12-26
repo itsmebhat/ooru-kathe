@@ -1,4 +1,4 @@
-# Manjanna Part 2: the langoti (not posted)
+# Manjanna Part 2: the langoti (approved 26 Dec 2026, Praveen uploads it himself)
 
 He carried a kambala's soil in his LANGOTI 😂
 
