@@ -63,4 +63,13 @@ window.draw=t=>{
   if(B)[0,1,2].forEach(j=>$(`#b${i}_${j}`).style.transform=`scaleX(${B==1?1:1-IO(P(t,68.3+j*.16,.45))})`)});
  T.forEach((x,i)=>{const e=$('#t'+i),v=(x[0]=='SHUT')?(t>=x[1]&&t<x[2]?1:0):O(P(t,x[1],.35))*(1-IO(P(t,x[2]-.25,.25)));e.style.opacity=v;if(v)e.style.transform=x[0]=='SHUT'?`scale(${1.06-.06*O(P(t,x[1],.25))})`:`translateY(${(1-O(P(t,x[1],.5)))*34}px)`;if(x[4])e.textContent='₹'+Math.round(279*O(P(t,.15,1.7)))+' crore'});
  const big=T.some(x=>!x[4]&&t>=x[1]&&t<x[2]);const c=CP.find(c=>t>=c[0]&&t<c[1]);$('#cap').innerHTML=c?c[2]:'';$('#cap').style.opacity=c?P(t,c[0]-.02,.1):0;
-};draw(0)</script>
+};
+// timeline
+const ND=[['18 SEP','Cabinet clears the plan'],['26 NOV','Tenders come out'],['9 DEC','Fishermen object'],['22 DEC','Tender put on hold'],['26 DEC','Malpe harbour shuts'],['5 JAN','Minister to visit Malpe']],NX=i=>95+i*178,
+ST=[[-1,0],[27.7,1],[45.2,2],[53.4,4],[60.6,3],[63.1,4],[67.5,0],[75.1,4],[83.4,5]];
+document.body.insertAdjacentHTML('beforeend',`<svg class=a id=tl width=1080 height=460 style="left:0;top:0;opacity:0"><defs><linearGradient id=tg x1=0 y1=0 x2=0 y2=1><stop offset=.3 stop-color="#05090c" stop-opacity=.8 /><stop offset=1 stop-color="#05090c" stop-opacity=0 /></linearGradient></defs><rect width=1080 height=460 fill="url(#tg)"/><path d="M95 300H985" stroke="#ffffff55" stroke-width=4 /><path id=tf stroke="#e0332a" stroke-width=6 fill=none />${ND.map((n,i)=>`<g id=n${'abcdef'[i]}><circle cx=${NX(i)} cy=300 r=9 fill="#10181d" stroke="#fff" stroke-width=4 /><text x=${NX(i)} y=268 text-anchor=middle font-family="Barlow Condensed" font-weight=600 font-size=34 letter-spacing=1 fill="#fff">${n[0]}</text></g>`).join('')}<circle id=tm cy=300 r=15 fill="#e0332a" stroke="#fff" stroke-width=5 /><circle id=tp cy=300 r=15 fill=none stroke="#e0332a" stroke-width=4 /><text id=te y=362 font-family="Barlow Condensed" font-weight=600 font-size=42 fill="#ffd54a" stroke="#000c" stroke-width=7 paint-order=stroke></text></svg>`);
+function TL(t){let k=0;while(k+1<ST.length&&t>=ST[k+1][0])k++;const a=ST[Math.max(0,k-1)][1],b=ST[k][1],m=k?IO(P(t,ST[k][0],.7)):1,x=NX(a)+(NX(b)-NX(a))*m;
+ $('#tl').style.opacity=IO(P(t,.5,.5))*(1-IO(P(t,85.9,.4)));$('#tm').setAttribute('cx',x);const pu=((t+9)%1.8)/1.8;$('#tp').setAttribute('cx',x);$('#tp').setAttribute('r',15+pu*20);$('#tp').style.opacity=1-pu;$('#tf').setAttribute('d',`M95 300H${x}`);
+ ND.forEach((n,i)=>{const on=i==b&&m>.5,g=$('#n'+'abcdef'[i]);g.style.opacity=on?1:.62;g.querySelector('text').setAttribute('fill',on?'#ffd54a':'#fff')});
+ const e=$('#te');e.textContent=ND[b][1];e.style.opacity=k?P(t,ST[k][0]+.45,.3):1;const an=b<1?'start':b>4?'end':'middle';e.setAttribute('text-anchor',an);e.setAttribute('x',b<1?60:b>4?1020:Math.max(230,Math.min(850,NX(b))))}
+const _d=window.draw;window.draw=t=>{_d(t);TL(t)};draw(0)</script>
