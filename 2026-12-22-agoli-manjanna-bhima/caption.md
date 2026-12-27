@@ -27,4 +27,4 @@ Agoli Manjanna: the Tulunadu strongman who carried a bridge #shorts
 
 ## Status
 Posted on Instagram 24 Dec 2026: https://www.instagram.com/reel/DhVHLOFhhNA/
-Facebook and YouTube: not posted.
+Facebook: https://www.facebook.com/reel/1399414258831691/ (24 Dec 2026, caption added 27 Dec). YouTube: not posted.
