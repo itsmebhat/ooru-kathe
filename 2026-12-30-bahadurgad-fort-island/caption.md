@@ -31,4 +31,4 @@ Write your boat's name 🚤 No boat? Just write ಬಹದ್ದೂರ್ ಗಡ 
 What is Bahadurgad Island in Malpe really for? | Udupi #shorts
 
 # Status
-Not posted yet.
+TRIAL reel on Instagram (manual graduation), 27 Dec 2026, 8:45 pm IST: https://www.instagram.com/reel/DhdOWrxBz3e/ (media id 18478630993189384). Not on Facebook or YouTube yet.
