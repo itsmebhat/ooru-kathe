@@ -21,3 +21,5 @@ Agoli Manjanna story Mulki kambala Panambur Kodinje Gujjarakere Tulunadu Bhima
 
 ## Pinned comment
 Which Manjanna story did your ajji tell you? 😂👇
+
+Posted by Praveen on Instagram 27 Dec 2026, 9:10 am IST: https://www.instagram.com/reel/Dhb-0KhAoR3/
