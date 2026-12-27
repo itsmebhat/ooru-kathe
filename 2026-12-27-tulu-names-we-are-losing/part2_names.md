@@ -5,3 +5,6 @@
 - @graphicsgalaxy86: Poo padikakal = Hoo hakuvakallu (P to H)
 - @hithu__07: ಪಡ್ಡಾಯಿ ಕರೆ = ಪಡುಕೆರೆ
 - @lyricdairy: Adde = Adve
+- @_sharaaannn_03: "Hermunde - permude" (order unclear, check; Permude still has the P)
+- @sathyabhama8197: Thoudugoli = Thodugoli
+- @niyazdm44: Dai pithl = Sasihithlu, Derlakatta = Deralakatte, Jeppu Muger = Jeppina Mogaru (katta/katte, muger/mogaru)
