@@ -1,0 +1,21 @@
+# Tulu village names we are losing (research, 27 Dec 2026)
+
+Angle (Praveen): we are losing our original words. Keep it neutral, no blame on Kannada. Avoid the word "Kannadikarana" in the voice.
+
+## Names
+- Periadka = Hiriyadka, "change effected in Kannada in Government Revenue records"; Posodi = Hosabettu; Bolteru (ಬೊಳ್ತೆರು) = Belthangadi; Karla = Karkala; Odipu = Udupi. https://tulu-research.blogspot.com/2015/11/353-tulu-place-name-changes-peep.html
+- Belman is Bolman (boLmaNN) in Tulu. https://tulu-research.blogspot.com/2008/07
+- Posangadi = Hosangadi. https://tulu-research.blogspot.com/2008/12/
+- Adka = field with trees, old burial field (burial part left out). https://tulu-research.blogspot.com/2010/04
+- "Paleyangadi" for Haleyangadi: no source found, do not claim.
+
+## P to H
+- Inscriptions suggest the change began 10th-11th c., nearly complete by 14th. Chandan Narayan, York University: https://ch-narayan.github.io/LSA2025-Narayan.pdf
+- p- forms far more common in Tulu (Indian Antiquary, 1933): https://jainqq.org/explore/032554/54
+
+## Loss
+- UNESCO atlas: vulnerable. https://www.thequint.com/news/india/tulu-language-karnataka-rajyothsava-day
+- More Kannada loanwords, Kannada official in the region since 1947: https://arxiv.org/pdf/2403.19142
+
+## To check
+- Posodi: Tulu spelling (ಪೊಸೋಡಿ) is ours from the English spelling. "Record, board, bus, mouth" line is storytelling.
