@@ -25,4 +25,4 @@ Tulu village names Periyadka Hiriyadka Posodi Hosabettu Bolteru Belthangady Odip
 Your ooru's Tulu name? Write it here, we will use it in Part 2 👇
 
 # Status
-Built 27 Dec 2026. Not posted.
+Posted by Praveen on Instagram 27 Dec 2026, 12:07 pm IST: https://www.instagram.com/reel/DhcTC2jAE3d/
