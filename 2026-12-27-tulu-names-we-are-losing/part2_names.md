@@ -8,3 +8,6 @@
 - @_sharaaannn_03: "Hermunde - permude" (order unclear, check; Permude still has the P)
 - @sathyabhama8197: Thoudugoli = Thodugoli
 - @niyazdm44: Dai pithl = Sasihithlu, Derlakatta = Deralakatte, Jeppu Muger = Jeppina Mogaru (katta/katte, muger/mogaru)
+- @vihan_j132 (best P to H set): Ponnakatte = Honnakatte, Poyyemar = Hoygemar, Parangadi = Haleyangadi, Tandrai (ತಂಡ್ರೈ) = Tannirbhavi, Thirtha/Mitta Bailu = Kelagina/Melina Bailu, Padyarabettu
+- @shwethaindrali96: Manna palla = Manipal
+- @charu_kulal04: Bedra = Moodabidri
