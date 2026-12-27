@@ -20,3 +20,5 @@ Voice: AI audio. Pictures: AI illustrations.
 #KotiChennaya #Tulunadu #OoruKathe #Mangaluru
 Koti Chennaya story Kannada, Deyi Baidethi, Padumale, Enmoor, Tulunadu history
 ```
+
+Posted on Facebook 27 Dec 2026: https://www.facebook.com/reel/1214125538222385/
