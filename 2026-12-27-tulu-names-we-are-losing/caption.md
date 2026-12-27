@@ -7,7 +7,7 @@ We are losing our villages. Not the land. The NAMES 💔
 🛕 Udupi is Odipu, Karkala is Karla
 🔤 Periya became Hiriya, posa became hosa. That "pa" sound is going from our map
 
-Old Kannada had the same "pa" sound about a thousand years ago. Tulu still keeps it. So this is not about one language against another, it is about remembering our own words 🙏
+Old Kannada had the same "pa" sound about a thousand years ago. Tulu still keeps it. No fight with any language here, we just want to remember our own words 🙏
 
 What does your Ajji call your ooru? Write the Tulu name 👇 We will put them in Part 2
 
