@@ -1,0 +1,68 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:BC;font-weight:500;src:url(barlow-condensed-latin-500-normal.woff2);unicode-range:U+0-FF,U+2000-206F}@font-face{font-family:BC;font-weight:500;src:url(barlow-condensed-latin-ext-500-normal.woff2);unicode-range:U+100-2AF,U+20A0-20CF}@font-face{font-family:BC;font-weight:600;src:url(barlow-condensed-latin-600-normal.woff2);unicode-range:U+0-FF,U+2000-206F}@font-face{font-family:BC;font-weight:600;src:url(barlow-condensed-latin-ext-600-normal.woff2);unicode-range:U+100-2AF,U+20A0-20CF}@font-face{font-family:BC;font-weight:700;src:url(barlow-condensed-latin-700-normal.woff2);unicode-range:U+0-FF,U+2000-206F}@font-face{font-family:BC;font-weight:700;src:url(barlow-condensed-latin-ext-700-normal.woff2);unicode-range:U+100-2AF,U+20A0-20CF}
+*{margin:0;box-sizing:border-box}body{background:#000;width:1080px;height:1920px;overflow:hidden;position:relative;font-family:BC,'Noto Sans Kannada',sans-serif;color:#fff}.a{position:absolute}
+.cap{left:60px;right:60px;top:1420px;text-align:center;font:600 64px/1.2 BC,'Noto Sans Kannada';text-shadow:0 0 16px #000,0 3px 6px #000,0 0 3px #000}.cap b{color:#ffd54a;font-weight:600}
+.cred{left:60px;right:60px;top:1700px;font:500 23px BC;color:#cfd6d9;text-shadow:0 1px 4px #000}
+.x{left:0;right:0;text-align:center;font-weight:700;text-shadow:0 6px 30px #000c,0 2px 6px #000a;opacity:0}
+.m{position:absolute;text-align:center;opacity:0}.m i{font:700 92px/1.25 'Noto Sans Kannada';font-style:normal;display:block;color:#ffd54a;text-shadow:0 4px 18px #000}.m u{text-decoration:none;font:600 66px BC;display:block;text-shadow:0 3px 12px #000}
+</style><body>
+<div class=a id=mp style="inset:0;background:url(map.jpg)"></div><svg class=a id=nm width=1080 height=1920 style="z-index:1"></svg>
+<div class=a id=rd style="left:-125px;top:-80px;width:1331px;height:2080px;opacity:0;transform-origin:52% 58%"><div class=a style="inset:0;background:url(road.jpg)"></div><div class=a id=rb style="inset:0;background:url(roadb.jpg);opacity:0"></div></div>
+<div class=a id=dim style="inset:0;background:#04080b;opacity:0"></div>
+<div class=a style="inset:0;background:linear-gradient(#05090ccc 0,#05090c33 30%,#05090c11 50%,#05090cee 90%)"></div>
+<canvas class=a id=bd width=1080 height=1400 style="left:0;top:480px;opacity:0;transform-origin:50% 100%"></canvas>
+<div class=a style="inset:0;top:1300px;background:linear-gradient(#05090c00,#05090cf2 45%)" id=ft></div>
+<div class="a x" id=t0 style="z-index:2;top:1130px;font-size:250px;letter-spacing:-4px;line-height:1;color:#ffd54a">The NAMES</div>
+<div class=m id=m0 style="left:90px;width:420px;top:1130px"><i>ಪೆರಿಯ</i><u>big</u></div><div class=m id=m1 style="left:570px;width:420px;top:1130px"><i>ಅಡ್ಕ</i><u>field</u></div>
+<svg class=a id=tl width=1080 height=460 style="opacity:0"></svg>
+<div class="a cap" id=cap></div><div class="a cred" id=cred></div><div class=a id=blk style="inset:0;background:#000;opacity:0"></div>
+<script src=cells.js></script><script>
+const $=q=>document.querySelector(q),C=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),P=(t,a,d)=>C((t-a)/d),O=x=>1-Math.pow(1-x,4),IO=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+let sd=7;const R=()=>(sd=(sd*16807)%2147483647)/2147483647,W=940,H=470;
+function tex(bg,ink,kn,en,old){const c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');g.fillStyle=bg;g.fillRect(0,0,W,H);
+ g.strokeStyle=ink;g.lineWidth=old?5:9;g.beginPath();g.roundRect(20,20,W-40,H-40,old?6:22);g.stroke();
+ g.fillStyle=ink;g.textAlign='center';let fs=old?206:196;g.font=`900 ${fs}px "Noto Sans Kannada"`;while(g.measureText(kn).width>W-110){fs-=4;g.font=`900 ${fs}px "Noto Sans Kannada"`}g.fillText(kn,W/2,268);g.font='600 104px BC';g.letterSpacing='8px';g.fillText(en,W/2,404);g.letterSpacing='0px';
+ for(let i=0;i<(old?2600:900);i++){g.fillStyle=old?`rgba(${120+R()*60},${70+R()*30},${30},${R()*.16})`:`rgba(60,40,0,${R()*.12})`;g.beginPath();g.arc(R()*W,R()*H,R()*(old?5:3),0,7);g.fill()}
+ if(old){for(let i=0;i<26;i++){const e=R(),x=e<.5?R()*W:(e<.75?R()*50:W-R()*50),y=e<.25?R()*30:e<.5?H-R()*30:R()*H,r=20+R()*70,q=g.createRadialGradient(x,y,0,x,y,r);q.addColorStop(0,`rgba(110,52,18,${.35+R()*.4})`);q.addColorStop(1,'rgba(110,52,18,0)');g.fillStyle=q;g.fillRect(x-r,y-r,2*r,2*r)}
+  for(let i=0;i<70;i++){g.strokeStyle=`rgba(${R()<.5?'255,246,220':'60,30,14'},${R()*.35})`;g.lineWidth=.6+R()*1.6;const x=R()*W,y=R()*H;g.beginPath();g.moveTo(x,y);g.lineTo(x+(R()-.5)*160,y+(R()-.5)*50);g.stroke()}}
+ else{for(let i=0;i<14;i++){const x=R()*W,l=40+R()*160,q=g.createLinearGradient(0,0,0,l);q.addColorStop(0,`rgba(90,45,0,${.12+R()*.16})`);q.addColorStop(1,'rgba(90,45,0,0)');g.fillStyle=q;g.fillRect(x,0,3+R()*12,l)}}
+ const q=g.createLinearGradient(0,0,W,H);q.addColorStop(0,'rgba(255,255,255,.16)');q.addColorStop(.45,'rgba(255,255,255,0)');q.addColorStop(1,'rgba(0,0,0,.26)');g.fillStyle=q;g.fillRect(0,0,W,H);
+ for(const[x,y]of[[190,20],[W-190,20],[190,H-20],[W-190,H-20]]){g.fillStyle='#0006';g.beginPath();g.arc(x+2,y+3,11,0,7);g.fill();g.fillStyle='#a9acae';g.beginPath();g.arc(x,y,10,0,7);g.fill();g.fillStyle='#fff8';g.beginPath();g.arc(x-3,y-3,4,0,7);g.fill()}
+ return c}
+let TOP,OLD;const cp=CELLS.map(c=>{const p=new Path2D();c.p.forEach((q,i)=>i?p.lineTo(q[0],q[1]):p.moveTo(q[0],q[1]));p.closePath();return p});
+const P0=8.75,PD=1.75;
+function board(t){const g=$('#bd').getContext('2d');g.clearRect(0,0,1080,1400);const X0=70,Y0=130;
+ for(const x of[X0+165,X0+W-215]){const q=g.createLinearGradient(x,0,x+50,0);q.addColorStop(0,'#4d5357');q.addColorStop(.35,'#b9bfc2');q.addColorStop(1,'#3a3f42');g.fillStyle=q;g.fillRect(x,Y0-20,50,1290)}
+ g.save();g.shadowColor='#000c';g.shadowBlur=50;g.shadowOffsetY=26;g.fillStyle='#222';g.fillRect(X0,Y0,W,H);g.restore();
+ g.save();g.translate(X0,Y0);g.drawImage(OLD,0,0);
+ const st=c=>P0+c.t*PD,fall=[];
+ // edge shadow of remaining paint
+ g.save();g.shadowColor='rgba(0,0,0,.75)';g.shadowBlur=9;g.shadowOffsetX=3;g.shadowOffsetY=6;const U=new Path2D();CELLS.forEach((c,i)=>{if(t<st(c))U.addPath(cp[i]);else fall.push(i)});if(t>=P0){g.beginPath();g.rect(0,0,W,H);g.clip();g.fillStyle='#8a6500';g.fill(U)}g.restore();
+ if(t<P0)g.drawImage(TOP,0,0);else{g.save();g.clip(U);g.drawImage(TOP,0,0);g.restore();g.save();g.clip(U);g.strokeStyle='rgba(70,45,0,.35)';g.lineWidth=1.2;CELLS.forEach((c,i)=>{if(t<st(c)&&t>st(c)-.35)g.stroke(cp[i])});g.restore()}
+ for(const i of fall){const c=CELLS[i],d=t-st(c);if(d>1.5)continue;const curl=C(d/.16),f=Math.max(0,d-.1),y=f*f*1500*c.v,x=c.r*70*f+Math.sin(f*7+c.r*5)*14*f;g.save();g.translate(c.c[0]+x,c.c[1]+y);g.rotate(c.r*f*4);g.scale(1-.05*curl,Math.cos(f*6*c.v)*(1-.12*curl));g.translate(-c.c[0],-c.c[1]);g.globalAlpha=C((1.5-d)*3);g.shadowColor='#000a';g.shadowBlur=10;g.shadowOffsetY=9*curl;g.fillStyle='#c99400';g.fill(cp[i]);g.shadowColor='transparent';g.clip(cp[i]);g.drawImage(TOP,0,0);if(Math.cos(f*6*c.v)<0){g.fillStyle='#d8cba6';g.fillRect(-50,-50,W+100,H+100)}g.restore()}
+ g.restore()}
+// map names, map px
+const N=[['ಪೆರಿಯಡ್ಕ',972,949,20,-26,'start',3.95],['ಪೊಸೋಡಿ',789,2094,26,16,'start',3.42],['ಬೊಳ್ತೆರು',2152,2033,10,-30,'end',3.55],['ಬೊಳ್ಮಣ್',998,1493,26,16,'start',3.68],['ಕಾರ್ಲ',1351,1356,26,16,'start',3.8],['ಒಡಿಪು',629,975,-4,74,'start',4.08]];
+$('#nm').innerHTML=`<defs><filter id=gl x=-50% y=-50% width=200% height=200%><feGaussianBlur stdDeviation=9 /></filter></defs>`+N.map((n,i)=>`<g id=n${i}><g class=g filter="url(#gl)"><circle r=20 fill="#ffb52e"/><text x=${n[3]} y=${n[4]} text-anchor=${n[5]} font-family="Noto Sans Kannada" font-weight=700 font-size=66 fill="#ffb52e">${n[0]}</text></g><circle r=9 fill="#fff4d6"/><text x=${n[3]} y=${n[4]} text-anchor=${n[5]} font-family="Noto Sans Kannada" font-weight=700 font-size=66 fill="#fff" stroke="#000b" stroke-width=9 paint-order=stroke>${n[0]}</text></g>`).join('');
+const ND=['PERIYADKA','POSODI','BOLTERU','BOLMAN','KARLA','ODIPU'],NX=i=>105+i*174;
+$('#tl').innerHTML=`<defs><linearGradient id=tg x1=0 y1=0 x2=0 y2=1><stop offset=.3 stop-color="#05090c" stop-opacity=.8 /><stop offset=1 stop-color="#05090c" stop-opacity=0 /></linearGradient></defs><rect width=1080 height=460 fill="url(#tg)"/><path d="M105 300H975" stroke="#ffffff55" stroke-width=4 />`+ND.map((n,i)=>`<g id=d${i}><circle class=p cx=${NX(i)} cy=300 r=9 fill="none" stroke="#e0332a" stroke-width=3 opacity=0 /><circle class=c cx=${NX(i)} cy=300 r=9 fill="#10181d" stroke="#fff" stroke-width=4 /><text x=${NX(i)} y=266 text-anchor=middle font-family=BC font-weight=600 font-size=33 letter-spacing=1 fill="#fff">${n}</text></g>`).join('')+`<text id=sb x=62 y=352 font-family=BC font-weight=600 font-size=36 fill="#ffd54a"></text>`;
+const CP=[[0,1.95,'we are losing our <b>villages</b>'],[2.05,3.2,'not the land'],[4.5,6.45,'maybe your <b>Ajji’s</b> village too'],[6.68,7.85,'the board says'],[7.88,8.85,'<b>Hiriyadka</b>'],[8.95,10.68,'but in <b>Tulu</b>, it is'],[10.74,11.7,'<b>Periyadka</b>'],[11.9,13.45,'Periya means <b>big</b>'],[13.5,15.4,'Adka means <b>field</b>']];
+window.init=async()=>{await document.fonts.load('600 40px BC');await document.fonts.load('900 40px "Noto Sans Kannada"');await document.fonts.ready;TOP=tex('#f2b90c','#15130c','ಹಿರಿಯಡ್ಕ','HIRIYADKA',0);OLD=tex('#e6d8b4','#6e1713','ಪೆರಿಯಡ್ಕ','PERIYADKA',1)};
+window.draw=t=>{
+ // map
+ const mo=1-IO(P(t,4.2,.4)),d=C(t/4.6),s=.64+.032*IO(d),cx=1394,cy=1450;$('#mp').style.opacity=mo;const off=IO(P(t,3.4,.8));
+ $('#mp').style.cssText=`inset:0;background:url(map.jpg);background-size:${2816*s}px ${3072*s}px;background-position:${540-cx*s}px ${890-cy*s}px;opacity:${mo};filter:brightness(${(1.3+.45*Math.sin(Math.PI*P(t,2.0,1.1)))*(1-.55*off)}) saturate(${1-.6*off})`;
+ $('#nm').style.opacity=mo;N.forEach((n,i)=>{const g=$('#n'+i),a=n[6];let v=t<a?1:Math.max(0,1-(t-a)/.4)*(((t-a)*22|0)%2?.35:1);g.setAttribute('transform',`translate(${540+(n[1]-cx)*s} ${890+(n[2]-cy)*s})`);g.style.opacity=t<a?1:Math.max(v,.13);g.querySelector('.g').style.opacity=(.75+.2*Math.sin(t*3+i*1.7))*v});
+ const n0=O(P(t,3.36,.3))*(1-IO(P(t,4.2,.3)));$('#t0').style.opacity=n0;$('#t0').style.transform=`scale(${1.12-.12*O(P(t,3.36,.35))})`;
+ // road
+ const ro=IO(P(t,4.2,.45));$('#rd').style.opacity=ro;$('#rd').style.transform=`scale(${1+.075*C((t-4.2)/11.2)})`;const bl=IO(P(t,6.45,.6));$('#rb').style.opacity=bl;$('#dim').style.opacity=ro*(.12+.26*bl);
+ // board
+ const e=O(P(t,6.55,.75));$('#bd').style.opacity=C(e*2);if(t>6.5&&t<16){board(t);const sw=Math.sin((t-6.9)*9)*Math.exp(-(t-6.9)*2.4)*(t>6.9?.7:0),z=1+.05*C((t-7)/8);$('#bd').style.transform=`translateY(${(1-e)*900}px) rotate(${sw}deg) scale(${z})`}
+ $('#ft').style.opacity=t<6.5?.55:1;
+ [[11.95],[13.52]].forEach((q,i)=>{const v=O(P(t,q[0],.45)),m=$('#m'+i);m.style.opacity=v;m.style.transform=`translateY(${(1-v)*30}px)`});
+ // timeline
+ const to=IO(P(t,6.6,.5));$('#tl').style.opacity=to;ND.forEach((n,i)=>{const g=$('#d'+i),on=i==0&&t>7.9;g.querySelector('text').setAttribute('fill',on?'#ffd54a':'#fff');const c=g.querySelector('.c');c.setAttribute('fill',on?'#e0332a':'#10181d');c.setAttribute('r',on?13:9);const p=g.querySelector('.p'),u=((t-7.9)%1.5)/1.5;p.setAttribute('opacity',on?1-u:0);p.setAttribute('r',13+u*24)});
+ $('#sb').textContent=t>7.9?'on the board: Hiriyadka':'';$('#sb').style.opacity=O(P(t,7.9,.4));
+ const c=CP.find(c=>t>=c[0]&&t<c[1]);$('#cap').innerHTML=c?c[2]:'';$('#cap').style.opacity=c?(c[0]?P(t,c[0]-.02,.1):1):0;
+ $('#cred').textContent=t<4.4?'Satellite: Sentinel-2 cloudless by EOX (modified Copernicus Sentinel data 2016), CC BY 4.0':t<6.6?'Photo: Karnire village, Dakshina Kannada / Wikimedia Commons, CC BY-SA 4.0':'Board: illustration. Photo: Karnire village / Wikimedia Commons, CC BY-SA 4.0';
+ $('#blk').style.opacity=IO(P(t,15.3,.45))};
+</script>

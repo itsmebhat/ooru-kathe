@@ -19,3 +19,7 @@ Angle (Praveen): we are losing our original words. Keep it neutral, no blame on 
 
 ## To check
 - Posodi: Tulu spelling (ಪೊಸೋಡಿ) is ours from the English spelling. "Record, board, bus, mouth" line is storytelling.
+
+## Photo credits
+- Karnire_Village.jpg, Wikimedia Commons, CC BY-SA 4.0. TODO: add photographer name before final render.
+- Sentinel-2 cloudless by EOX, CC BY 4.0
