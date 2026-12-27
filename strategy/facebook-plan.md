@@ -1,7 +1,7 @@
 # Facebook plan (checked 27 Dec 2026)
 
 ## Numbers
-- Page: 32 followers, 0 shares and 0 comments on all posts, about 6,000 video views since 23 Nov.
+- Page: 32 followers, 0 shares and 0 comments on all posts, about 5,700 video views since 23 Nov.
 - Same reels on Instagram: about 2.37 million views.
 - Average watch on Facebook 3.7 s (reels with 50+ views). Instagram top reels 25-43 s.
 - 48 videos uploaded in 10 minutes on 23 Nov: 9 got 134-508 views, the other 39 got 1-35.
