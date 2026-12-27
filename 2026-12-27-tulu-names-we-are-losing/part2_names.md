@@ -11,3 +11,6 @@
 - @vihan_j132 (best P to H set): Ponnakatte = Honnakatte, Poyyemar = Hoygemar, Parangadi = Haleyangadi, Tandrai (ತಂಡ್ರೈ) = Tannirbhavi, Thirtha/Mitta Bailu = Kelagina/Melina Bailu, Padyarabettu
 - @shwethaindrali96: Manna palla = Manipal
 - @charu_kulal04: Bedra = Moodabidri
+- @kudla_connect: Paaner = Panemangaluru, Kaati palla / Yerme kare = Yemmekere, Bollur = Bellur, Manithar = Manihalla
+- @reethu_kunder: Malapu = Malpe
+- @__shashank__ml: "We still call it Peradka" (Hiriyadka)
