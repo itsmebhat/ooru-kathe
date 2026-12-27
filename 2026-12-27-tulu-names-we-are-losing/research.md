@@ -21,5 +21,9 @@ Angle (Praveen): we are losing our original words. Keep it neutral, no blame on 
 - Posodi: Tulu spelling (ಪೊಸೋಡಿ) is ours from the English spelling. "Record, board, bus, mouth" line is storytelling.
 
 ## Photo credits
-- Karnire_Village.jpg, Wikimedia Commons, CC BY-SA 4.0. TODO: add photographer name before final render.
+- Karnire_Village.jpg, Wikimedia Commons, CC BY-SA 4.0. Photographer: Shaymmm.
 - Sentinel-2 cloudless by EOX, CC BY 4.0
+- Belman highway: "The state highway near St. Joseph Church in Belmannu.jpg", Wikimedia Commons, CC BY-SA 3.0 (photographer name still to add)
+- Udupi: Naalbeedi.jpg, Rajaraman Sundaram, CC BY 3.0
+- Atakur stone 949 CE: Holenarasipura, CC BY-SA 3.0
+- Deccan Herald, 9 July 2009: https://www.deccanherald.com/india/tulu-kodava-vanishing-unesco-2551434
