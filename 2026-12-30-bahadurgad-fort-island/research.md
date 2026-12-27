@@ -9,6 +9,8 @@
 - Rs 158 crore, Bahadurgad: https://daijiworld.com/news/newsDisplay?newsID=1337497
 - 30-year lease, on hold, 5 Jan visit: see 2026-12-27-malpe-islands/research.md
 
+- Daijiworld (9 Dec 2026) names three islands: Maltidevi, Kota and Bahadurghad. So "Kota" may be a different island from Bahadurgad (check with a Malpe person).
+
 ## Folk / weak
 - Built by Basavappa Nayaka of Bidanur: only travel sites say it. Say "local stories".
 - Fort not visible in a drone video (enidhi.net, 2022).
