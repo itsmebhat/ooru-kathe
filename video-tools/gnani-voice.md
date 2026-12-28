@@ -15,3 +15,4 @@ Key lives in Praveen's Zapier, never in chat or repo. API by Zapier (App235435CL
 - Decode with `video-tools/gnani_clone_decode.py`. Never print or commit the embedding.
 - CAPS words get spelled out letter by letter: write everything in small letters. No audio tags or speed control on this model.
 - ElevenLabs clones "Praveen" and "Me" exist but his current plan refuses cloned voices.
+- Tags use angle brackets, not [ ]: <whispers> <laugh> <giggle> <sigh> <exhales> <excited> <slow> <pauses> <shouting>. They work on timbre-v3.0 ready-made voices only. Tested 28 Dec: the clone skips them silently (not read aloud, no whisper).
