@@ -8,3 +8,10 @@ Key lives in Praveen's Zapier, never in chat or repo. API by Zapier (App235435CL
 - A 13 s clip is about 0.9 MB through Zapier, so send long scripts in parts of a few lines. 1 request a second.
 - Price on their page: Rs 18 per 10,000 characters plus GST; new accounts get 5,000 credits (1 credit = Rs 1).
 - Voices tested: Arko, Devansh, Shubham, Manjunath. Always transcribe and check Tulu words.
+
+## Praveen's cloned voice (works, 28 Dec 2026)
+- Zapier code action `code_action_app235435cliapi__gnani_speak_in_cloned_voice`, same connection. Inputs: audio_url, text, model `vachana-vc-v1` (required; the error text suggests timbre-vc-v3.0 but that is refused), sample_rate 44100.
+- Reference: https://raw.githubusercontent.com/itsmebhat/ooru-kathe/main/2026-12-07-barkur/voice/clip_29s.wav (his Barkur recording). GitHub links work, Composio temp links don't.
+- Decode with `video-tools/gnani_clone_decode.py`. Never print or commit the embedding.
+- CAPS words get spelled out letter by letter: write everything in small letters. No audio tags or speed control on this model.
+- ElevenLabs clones "Praveen" and "Me" exist but his current plan refuses cloned voices.
