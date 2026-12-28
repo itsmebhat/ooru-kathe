@@ -6,3 +6,4 @@
 - Not found: any old record or dictionary entry proving how Bayamma was formed.
 - Gate, neighbour, shop uncle: storytelling scenes.
 - Pronunciation: Praveen says it is "Paarbu" (28 Dec). Written sources: Porbulu (Tulu Research blog), Probu (Daijiworld), Porbu (Wikipedia). Voice uses ಪಾರ್ಬು, caption gives both.
+- Update 28 Dec: the shop uncle calls out "Parbule" (Praveen). Voice now uses ಪರ್ಬು for the word and ಪರ್ಬುಲೆ for the call, both with a short "a".

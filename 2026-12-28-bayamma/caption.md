@@ -1,7 +1,7 @@
 You called her Bayamma your whole life. Do you know what you said? 😄
 
 🗣 In Tulu, baayi is mouth. In her house, it means something much sweeter
-👑 And Paarbu (some say Porbu)? A Tulu researcher links it to Prabhu, lord
+👑 And Parbu (some say Porbu)? A Tulu researcher links it to Prabhu, lord
 
 Tell us your Bayamma story 👇
 
@@ -15,4 +15,4 @@ Voice: AI audio. Illustrations.
 
 #Kudla #Tulunadu #Konkani #Mangaluru
 
-Bayamma meaning Paarbu Porbu Prabhu Mangalorean Catholic Konkani Tulu words Mangalore
+Bayamma meaning Parbu Porbu Prabhu Mangalorean Catholic Konkani Tulu words Mangalore
