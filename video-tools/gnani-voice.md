@@ -16,3 +16,4 @@ Key lives in Praveen's Zapier, never in chat or repo. API by Zapier (App235435CL
 - CAPS words get spelled out letter by letter: write everything in small letters. No audio tags or speed control on this model.
 - ElevenLabs clones "Praveen" and "Me" exist but his current plan refuses cloned voices.
 - Tags use angle brackets, not [ ]: <whispers> <laugh> <giggle> <sigh> <exhales> <excited> <slow> <pauses> <shouting>. They work on timbre-v3.0 ready-made voices only. Tested 28 Dec: the clone skips them silently (not read aloud, no whisper).
+- Pronunciation test on the clone (28 Dec): local names and Tulu words in Kannada letters came out right in our check; in English letters they broke (Sullia, Ullala, "Namma oorudha marga" garbled). Always write them in Kannada letters. Write years in words. Praveen's ear decides.
