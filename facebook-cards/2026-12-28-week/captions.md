@@ -1,4 +1,4 @@
-# Facebook photo cards, one each morning (not posted yet)
+# Facebook photo cards, one each morning (card 1 live 28 Dec 2026, cards 2 to 7 scheduled 8:30 am daily to 3 Jan 2027)
 
 1. **1-karkala-karla.jpg**
 ಬೋರ್ಡ್‌ನಲ್ಲಿ ಕಾರ್ಕಳ. ನಾವು ಹೇಳೋದು ಕಾರ್ಲ ❤️
