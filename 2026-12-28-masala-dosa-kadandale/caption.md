@@ -13,11 +13,11 @@ Best masala dosa in your ooru? Only ONE hotel name 👇
 Send this to the friend who always orders masala dosa 📲
 Follow @oorukathe for more ooru kathegalu ❤️
 
-Sources: Deccan Herald, Scroll, DT Next. AI voice, AI images marked Illustration.
+Sources: Deccan Herald, Scroll, DT Next. AI voice, all pictures are illustrations.
 
 #MasalaDosa #Kadandale #Moodbidri #Tulunadu #Mangaluru
 
 Masala dosa history Krishna Rao Woodlands hotel Kadandale Moodbidri Udupi hotel story
 
 ## Status
-Script v1, waiting for Praveen
+Comic reel built 28 Dec (final.mp4, 97.6 s). Not posted. Waiting for Praveen: OK on the video, and Kadandale = grinding stone confirmed locally.
