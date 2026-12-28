@@ -5,7 +5,7 @@ Open question: what does baayi mean in Konkani? Answered only at the end (elder 
 Second surprise in the middle: Porbu comes from Prabhu, lord.
 
 ## On-screen text
-You don't know what you SAID / ಬಾಯಿ = MOUTH?! / Her HUSBAND? / ಪೊರ್ಬು / ₹10 balance! / ಪ್ರಭು = LORD / ₹10, my LORD 😂 / Then who is SHE? / KONKANI house / "ಬಾಯಿ!" / ಬಾಯಿ + ಅಮ್ಮ / Nobody asked / ಬಾಯಿ = ... / ELDER SISTER ❤️ / ಅಕ್ಕ / Comment her name / Forward it to HER
+You don't know what you SAID / ಬಾಯಿ = MOUTH?! / Her HUSBAND? / ಪೊರ್ಬು / ₹10 balance! / ಪ್ರಭು = LORD / ₹10, my LORD 😂 / Then who is SHE? / KONKANI house / "ಬಾಯಿ!" / ಬಾಯಿ + ಅಮ್ಮ / Nobody asked / ಬಾಯಿ = ... / ELDER SISTER ❤️ / ಅಕ್ಕ / Tell us YOUR Bayamma story / Share with a friend who doesn't know
 
 ## Cover
 ಬಾಯಮ್ಮ / You don't know what you SAID

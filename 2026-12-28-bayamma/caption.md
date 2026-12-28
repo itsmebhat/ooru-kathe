@@ -3,9 +3,9 @@ You called her Bayamma your whole life. Do you know what you said? 😄
 🗣 In Tulu, baayi is mouth. In her house, it means something much sweeter
 👑 And Porbu? A Tulu researcher links it to Prabhu, lord
 
-Which Bayamma gave you food when you were small? Comment her name 👇
+Tell us your Bayamma story 👇
 
-Then forward this to her 📲
+Share this with a friend who doesn't know what Bayamma means 📲
 
 Follow @oorukathe for more ooru kathegalu ❤️
 
