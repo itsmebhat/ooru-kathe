@@ -2,10 +2,10 @@
 
 Voice text: voice/eleven_text.txt. About 75 seconds. Pattern asked by Praveen: strong hook, curiosity held to the end, comment something, then forward to someone.
 Open question: what does baayi mean in Konkani? Answered only at the end (elder sister).
-Second surprise in the middle: Porbu comes from Prabhu, lord.
+Second surprise in the middle: Paarbu (Porbu in books) is linked to Prabhu, lord.
 
 ## On-screen text
-You don't know what you SAID / ಬಾಯಿ = MOUTH?! / Her HUSBAND? / ಪೊರ್ಬು / ₹10 balance! / ಪ್ರಭು = LORD / ₹10, my LORD 😂 / Then who is SHE? / KONKANI house / "ಬಾಯಿ!" / ಬಾಯಿ + ಅಮ್ಮ / Nobody asked / ಬಾಯಿ = ... / ELDER SISTER ❤️ / ಅಕ್ಕ / Tell us YOUR Bayamma story / Share with a friend who doesn't know
+You don't know what you SAID / ಬಾಯಿ = MOUTH?! / Her HUSBAND? / ಪಾರ್ಬು / ₹10 balance! / ಪ್ರಭು = LORD / ₹10, my LORD 😂 / Then who is SHE? / KONKANI house / "ಬಾಯಿ!" / ಬಾಯಿ + ಅಮ್ಮ / Nobody asked / ಬಾಯಿ = ... / ELDER SISTER ❤️ / ಅಕ್ಕ / Tell us YOUR Bayamma story / Share with a friend who doesn't know
 
 ## Cover
 ಬಾಯಮ್ಮ / You don't know what you SAID
