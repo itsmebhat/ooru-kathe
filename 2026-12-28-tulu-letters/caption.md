@@ -13,11 +13,12 @@ And write the first line of YOUR letter in Tulu.
 Send this to the friend who has a complaint about everything 📲
 Follow @oorukathe for more ooru kathegalu ❤️
 
-Sources: Deccan Herald, Mega Media News, Karnataka Tulu Sahitya Academy. AI voice, AI images marked Illustration.
+Sources: Deccan Herald, Mega Media News, Karnataka Tulu Sahitya Academy.
+Palm leaf: Tigalari manuscript, Wikimedia Commons, CC BY-SA 3.0. AI voice, 3D illustrations.
 
 #Tulu #Tulunadu #Mangaluru #Udupi
 
 Tulu official language Karnataka order Tulu lipi script Mangalore Udupi government office
 
 ## Status
-Script v1, waiting for Praveen
+Reel built 28 Dec (final.mp4, 1 min 41 s). Not posted. Waiting for Praveen OK.
