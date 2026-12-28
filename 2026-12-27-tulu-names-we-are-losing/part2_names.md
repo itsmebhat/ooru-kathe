@@ -15,3 +15,4 @@
 - @reethu_kunder: Malapu = Malpe
 - @__shashank__ml: "We still call it Peradka" (Hiriyadka)
 - @moonshifted_: ಪೆರ್ಮುಡೆ → ಹೆರ್ಮುಂಡೆ (28 Dec)
+- @suraj.sanil: Attara → Attavara (28 Dec)
