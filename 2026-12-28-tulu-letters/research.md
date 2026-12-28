@@ -17,3 +17,4 @@
 ## Do not
 - No party or politician names. No blame on Kannada. No blame on missionaries for the script.
 - Tulu lines (ಎಂಕ್ಲೆನ ಮಾರ್ಗ ಸರಿ ಮಲ್ಪುಲೆ, ತೂಕ) are ours: Praveen to confirm.
+- ElevenLabs reads ಎಂಕ್ಲೆನ as "enlen" (drops the k). Voice text now uses ಎಂಕುಲೆನ; on-screen text can stay ಎಂಕ್ಲೆನ.
