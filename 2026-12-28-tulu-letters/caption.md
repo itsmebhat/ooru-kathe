@@ -5,9 +5,9 @@
 📜 Order dated 25 November, for Dakshina Kannada and Udupi
 💬 Reply also in Tulu, along with Kannada
 👩‍💼 20 translators for the DC and taluk offices
-🔤 One condition: write it in Kannada letters, not Tulu lipi
+🤫 But there is ONE condition. Watch till the end
 
-Kannada letters are enough, or Tulu lipi also? 👇
+Is this enough, or should Tulu lipi also come inside? 👇
 And write the first line of YOUR letter in Tulu.
 
 Send this to the friend who has a complaint about everything 📲
