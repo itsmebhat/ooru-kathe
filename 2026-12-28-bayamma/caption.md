@@ -18,4 +18,5 @@ AI voice, AI images marked as illustration.
 Bayamma meaning Parbu Porbu Prabhu Mangalorean Catholic Konkani Tulu words Mangalore
 
 ## Status
-Reel built 28 Dec (final.mp4, 87.9 s). Not posted. Waiting for Praveen OK.
+Instagram: posted 28 Dec 17:08 IST, https://www.instagram.com/reel/DhfXXHOg1GM/ (at 19:35 IST: 24,677 views, 750 shares, 33.8 s avg watch, 33.3% skip)
+Facebook: not posted yet. YouTube: not found by search yet.
