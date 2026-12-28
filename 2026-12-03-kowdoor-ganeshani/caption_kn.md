@@ -38,3 +38,4 @@ Description: same body, #shorts added to hashtags.
 - "Rare / only one" claims are left out (unsourced).
 - Madhya Pradesh / Bihar / Shirali line is in the voice, not in the caption. Cut or source it.
 - Video line 1 for B1/B2 must match the hook lines above (I wrote them from the build names; check once).
+- Facebook (Kannada, B2 hook): https://www.facebook.com/reel/1190440746818044 (posted 28 Dec 2026)

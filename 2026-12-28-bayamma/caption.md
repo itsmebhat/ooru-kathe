@@ -19,4 +19,4 @@ Bayamma meaning Parbu Porbu Prabhu Mangalorean Catholic Konkani Tulu words Manga
 
 ## Status
 Instagram: posted 28 Dec 17:08 IST, https://www.instagram.com/reel/DhfXXHOg1GM/ (at 19:35 IST: 24,677 views, 750 shares, 33.8 s avg watch, 33.3% skip)
-Facebook: not posted yet. YouTube: not found by search yet.
+Facebook: https://www.facebook.com/reel/2214205762499425 (28 Dec, 19:38). YouTube: https://www.youtube.com/watch?v=OlHCCvG04CM (28 Dec, 19:39).
