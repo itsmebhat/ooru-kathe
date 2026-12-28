@@ -14,3 +14,4 @@
 - @kudla_connect: Paaner = Panemangaluru, Kaati palla / Yerme kare = Yemmekere, Bollur = Bellur, Manithar = Manihalla
 - @reethu_kunder: Malapu = Malpe
 - @__shashank__ml: "We still call it Peradka" (Hiriyadka)
+- @moonshifted_: ಪೆರ್ಮುಡೆ → ಹೆರ್ಮುಂಡೆ (28 Dec)
