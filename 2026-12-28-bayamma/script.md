@@ -1,14 +1,14 @@
-# Bayamma: why do we call her that? (v1, 28 Dec 2026, waiting for Praveen's OK)
+# Bayamma: why do we call her that? (v2, 28 Dec 2026, waiting for Praveen's OK)
 
-Voice text: voice/eleven_text.txt. About 75 to 80 seconds.
+Voice text: voice/eleven_text.txt. About 75 seconds. Pattern asked by Praveen: strong hook, curiosity held to the end, comment something, then forward to someone.
 Open question: what does baayi mean in Konkani? Answered only at the end (elder sister).
 Second surprise in the middle: Porbu comes from Prabhu, lord.
 
 ## On-screen text
-ಬಾಯಿ = MOUTH / ಬಾಯಮ್ಮ? / ALL aunties 😄 / Mouth + amma?! / KONKANI house / "ಬಾಯಿ!" / + ಅಮ್ಮ / HALF hers, HALF ours / ಪೊರ್ಬು / ಪ್ರಭು = LORD / ₹10 balance, my LORD / Konkani: ಬಾಯಿ = ? / ELDER SISTER / ಅಕ್ಕ ❤️ / Who is YOUR Bayamma?
+You don't know what you SAID / ಬಾಯಿ = MOUTH?! / Her HUSBAND? / ಪೊರ್ಬು / ₹10 balance! / ಪ್ರಭು = LORD / ₹10, my LORD 😂 / Then who is SHE? / KONKANI house / "ಬಾಯಿ!" / ಬಾಯಿ + ಅಮ್ಮ / Nobody asked / ಬಾಯಿ = ... / ELDER SISTER ❤️ / ಅಕ್ಕ / Comment her name / Forward it to HER
 
 ## Cover
-"ಬಾಯಿ = MOUTH. So why ಬಾಯಮ್ಮ?"  or  "You were calling her AKKA all along"
+ಬಾಯಮ್ಮ / You don't know what you SAID
 
 ## Do not
 - No jokes on faith, accent, food or drinking. The aunty joke is on ALL aunties.

@@ -1,12 +1,11 @@
-In Tulu, baayi means MOUTH. So why do we call her Bayamma? 😄
+You called her Bayamma your whole life. Do you know what you said? 😄
 
-🏠 In her house they speak Konkani, and there baayi means something else
-🙏 The Tulu neighbour added his own "amma"
+🗣 In Tulu, baayi is mouth. In her house, it means something much sweeter
 👑 And Porbu? A Tulu researcher links it to Prabhu, lord
 
-Do you have a Bayamma near your house? Yes / No 👇
+Which Bayamma gave you food when you were small? Comment her name 👇
 
-Send this to her, or to her children 📲
+Then forward this to her 📲
 
 Follow @oorukathe for more ooru kathegalu ❤️
 
