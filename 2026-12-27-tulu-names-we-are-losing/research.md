@@ -27,3 +27,9 @@ Angle (Praveen): we are losing our original words. Keep it neutral, no blame on 
 - Udupi: Naalbeedi.jpg, Rajaraman Sundaram, CC BY 3.0
 - Atakur stone 949 CE: Holenarasipura, CC BY-SA 3.0
 - Deccan Herald, 9 July 2009: https://www.deccanherald.com/india/tulu-kodava-vanishing-unesco-2551434
+
+## Printed proof for Karla (added 28 Dec 2026)
+- Tulu paddana of Kalkuda, Indian Antiquary vol. 25, August 1896, p. 218: "Karlada arasu Bairana Suderu". The English translation in the same issue says "Bairana Suda, King of Karkal". Scan: photos/indian-antiquary-1896-aug-p218.jpg, crop: photos/karla-1896-proof.jpg. https://jainqq.org/explore/032517/224
+- Another version, March 1896, p. 62: "Karla", "Karlagu". Same page has Ubar; the journal explains "Ubar = Upparangadi" (Uppinangady). https://jainqq.org/explore/032517/66
+- No old map found with Tulu forms (Karla, Odipu, Bolteru, Periyadka). Maps show Karkal, Mangalore.
+- Careful: Männer's Tulu dictionary (1886) lists Karkala and Mangaluru too. Do not say Karkala is not used in Tulu. No old printed proof found yet for Odipu, Bolteru, Posodi, Periyadka.
