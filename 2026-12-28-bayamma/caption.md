@@ -11,8 +11,11 @@ Follow @oorukathe for more ooru kathegalu ❤️
 
 How the word was formed is one writer's explanation, not a proven record.
 Sources: Daijiworld (Wilfred Santhosh Fernandes, Dec 2026), TuLu Research blog.
-Voice: AI audio. Illustrations.
+AI voice, AI images marked as illustration.
 
 #Kudla #Tulunadu #Konkani #Mangaluru
 
 Bayamma meaning Parbu Porbu Prabhu Mangalorean Catholic Konkani Tulu words Mangalore
+
+## Status
+Reel built 28 Dec (final.mp4, 87.9 s). Not posted. Waiting for Praveen OK.
