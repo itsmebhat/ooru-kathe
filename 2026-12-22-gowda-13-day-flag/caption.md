@@ -27,4 +27,7 @@ Which Gowda are you, and where is your family from? 👇
 Bavutagudde: the 13 days Mangaluru threw out the British #shorts
 
 ## Status
-Not shared. Waiting for voice recording.
+Shared 29 Dec 2026, 8:00 am IST.
+- Instagram: https://www.instagram.com/reel/Dhg_dogvHJH/ (id 18135380269868528)
+- Facebook: https://www.facebook.com/reel/2645564112588699
+- YouTube: PENDING (429 too many requests at 8:00, 8:02, 8:03)
