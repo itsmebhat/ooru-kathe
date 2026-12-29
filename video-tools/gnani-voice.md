@@ -30,3 +30,8 @@ Sent three wav test clips cloned from the Bhat, Belthangady and Barkur recording
 
 ## DECISION, 29 Dec 2026, 20:08 IST
 Praveen heard the smoothed clones: "all 3 are very bad, feels like person is crying and in hurry". Do NOT use the Gnani clone (vachana-vc-v1) for reels, smoothed or not. The wobble number improved but the voice did not, so don't judge by that number alone. Ready-made Gnani voices are a separate thing and still open.
+
+## VOICE PICKED, 29 Dec 2026, 20:18 IST: Avinash (ready-made, timbre-v3.0)
+- Praveen made a test himself in app.gnani.ai/voice/text-to-speech and said "this voice seems to be perfect", pronunciation still to fix. Use Avinash for Kannada, English or mixed scripts.
+- Our API calls still get the 403 block page at 20:19. Till that clears: Claude writes the paste-ready text, he generates and downloads the WAV in the Gnani app (2,000 characters at a time) and sends it here; Claude checks and joins the parts.
+- First test, heard: "ooru" as "or Uru", ನಾಯ್ಕ್ರು as "Nayakaru". So write every local word in Kannada letters, also place names and ooru.
