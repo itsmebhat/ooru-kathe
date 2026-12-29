@@ -30,4 +30,4 @@ Bavutagudde: the 13 days Mangaluru threw out the British #shorts
 Shared 29 Dec 2026, 8:00 am IST.
 - Instagram: https://www.instagram.com/reel/Dhg_dogvHJH/ (id 18135380269868528)
 - Facebook: https://www.facebook.com/reel/2645564112588699
-- YouTube: https://www.youtube.com/shorts/mE8ndXoDDIc (1:31 pm IST, uploaded through Composio after Zapier refused)
+- YouTube: https://www.youtube.com/shorts/i3oCVTRGUsY (2:31 pm IST). First copy mE8ndXoDDIc got stuck in processing and is private; Praveen to delete it.
