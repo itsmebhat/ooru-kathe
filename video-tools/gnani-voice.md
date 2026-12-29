@@ -21,3 +21,9 @@ Key lives in Praveen's Zapier, never in chat or repo. API by Zapier (App235435CL
 
 ## Where we stopped (28 Dec 2026, 23:26 IST)
 Sent three wav test clips cloned from the Bhat, Belthangady and Barkur recordings. Praveen has not picked one or said whether they still shake. Next: his pick, or one fresh raw 25 s phone recording to re-clone; if still shaky, don't use the clone for reels.
+
+## 29 Dec 2026, 19:45 IST: the shake
+- Measured with video-tools/voice_shake.py (tremor_st = fast pitch wobble in semitones). His real recordings 0.34-0.60, clones 0.59-0.74. So the shake is real.
+- Fix that works offline: video-tools/gnani_smooth.py (pyworld: removes pitch jumps, smooths pitch and loudness). Clones went to 0.39-0.44, all words kept. Run it on every clone. Waiting for his ear.
+- Better references: raw phone recordings of 8 Nov 2026 (tremor 0.28, pitch about 134). In voice-ref/raw1.wav, raw2.wav, raw3.wav. NOT tried yet: Gnani's Cloudflare returned a 403 block page to Zapier from 19:37. One retry at 19:42, still blocked. Don't work around it. Try once another day; if still blocked he should write to Gnani support.
+- Voice conversion (kNN-VC, open source: steady Gnani voice turned into his voice) was refused by the app's auto mode check. Do not run it unless he approves.
