@@ -20,3 +20,6 @@
 - https://en.wikipedia.org/wiki/Tulu_Gowda
 - https://en.wikipedia.org/wiki/Amara_Sullia_Rebellion
 - https://en.wikipedia.org/wiki/Gowda_(surname)
+
+## Added 29 Dec 2026
+- Ramaiah Gowda set out from Ubaradka Mittur, Sullia taluk, on 30 March 1837 (Deccan Herald, 185th anniversary report). Left out of the reel; @j1thuu.___ pointed it out. Birthplace not confirmed.
