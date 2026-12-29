@@ -1,6 +1,6 @@
 # YouTube upload
 
-Status: text ready 24 Dec 2026. Not uploaded. Turn on the altered/synthetic content label.
+Status: 29 Dec 2026, Praveen said go. API upload failed (97 MB file dropped, then daily upload limit). Retry set for 30 Dec 1:37 pm with final_youtube_71mb.mp4, unless he uploads it himself.
 Files: final.mp4, thumbnail.jpg, subtitles_kn.srt
 
 ## Title
