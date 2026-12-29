@@ -27,3 +27,6 @@ Sent three wav test clips cloned from the Bhat, Belthangady and Barkur recording
 - Fix that works offline: video-tools/gnani_smooth.py (pyworld: removes pitch jumps, smooths pitch and loudness). Clones went to 0.39-0.44, all words kept. Run it on every clone. Waiting for his ear.
 - Better references: raw phone recordings of 8 Nov 2026 (tremor 0.28, pitch about 134). In voice-ref/raw1.wav, raw2.wav, raw3.wav. NOT tried yet: Gnani's Cloudflare returned a 403 block page to Zapier from 19:37. One retry at 19:42, still blocked. Don't work around it. Try once another day; if still blocked he should write to Gnani support.
 - Voice conversion (kNN-VC, open source: steady Gnani voice turned into his voice) was refused by the app's auto mode check. Do not run it unless he approves.
+
+## DECISION, 29 Dec 2026, 20:08 IST
+Praveen heard the smoothed clones: "all 3 are very bad, feels like person is crying and in hurry". Do NOT use the Gnani clone (vachana-vc-v1) for reels, smoothed or not. The wobble number improved but the voice did not, so don't judge by that number alone. Ready-made Gnani voices are a separate thing and still open.
