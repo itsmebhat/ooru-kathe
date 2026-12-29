@@ -27,4 +27,7 @@ Title: Mulki's own twins: their cradle was a tree, and it fell in 2024 #shorts
 Do you have a photo of the old Takode tree? Send it to us 👇
 
 ## Status
-Video ready (24 Dec 2026). Not posted.
+Shared 29 Dec 2026, 4:00 pm IST.
+- Instagram: https://www.instagram.com/reel/Dhh2bxKB733/ (id 18126194656987211)
+- Facebook: https://www.facebook.com/reel/2142777626372528
+- YouTube: https://www.youtube.com/shorts/OIaED9wk_2U
