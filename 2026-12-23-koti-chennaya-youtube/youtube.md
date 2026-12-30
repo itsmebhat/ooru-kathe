@@ -1,6 +1,6 @@
 # YouTube upload
 
-Status: LIVE. Praveen uploaded it himself 30 Dec 2026, 12:06 pm IST: https://www.youtube.com/watch?v=58IaTnVKtqw (picture changes about every 3 s; edit/close.py). Do not upload again.
+Status: LIVE. Praveen uploaded it himself 30 Dec 2026, 12:06 pm IST: https://www.youtube.com/watch?v=58IaTnVKtqw (picture changes about every 3 s; edit/close.py). Do not upload again. Playlist (Koragajja, Koti Chennaya, Panjurli): https://www.youtube.com/playlist?list=PLN2JDgqxqZ8A. Add every new long Kannada story to it. Link is in the Koragajja description.
 Files: final.mp4, thumbnail.jpg, subtitles_kn.srt
 
 ## Title
