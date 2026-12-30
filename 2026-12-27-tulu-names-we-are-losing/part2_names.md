@@ -18,3 +18,4 @@
 - @suraj.sanil: Attara → Attavara (28 Dec)
 - ಮಾವಿನಕುರ್ವೆ (Mavinkurve), island in the Sharavati river near Murdeshwar, ~3 km from the NH bridge. @themavinkurve (29 Dec): digital maps don't show it, only a different "Mavinkurva" some distance away. Earlier reached only by boat; the boat station is now called "Santa Maria". Follower's account, verify before use.
 - ನೆಲ್ಲಿಅಡ್ಕ → ನೆಲ್ಲಿಯಡುಕ್ಕ (Nelliadka → Nelliyadukka), Kasaragod. @_gurukiran_gk (29 Dec)
+- Belman = Bolman, said by @josh.alva's grandmother (comment, 30 Dec 2026)
