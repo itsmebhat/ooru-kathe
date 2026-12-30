@@ -20,3 +20,8 @@ Sushan Kotian, @_sushan_kotian_, author of the research book on Kantabare Budaba
 - Aikala bow: used in the kola of Yeru Banta. So do not say "a man carries a bow at the kambala".
 - Photos: he has them in his Drive and will share. Ask OK for each use, credit his name.
 - Book is in Tulu (Kannada letters). Contents page seen: full story p.1; "only Orumba Magane?" p.35; Guddesana, Orapadi p.38; Aikala p.59; which period they lived p.103; meaning of the word "Baare" p.109; beera texts p.111 on.
+
+## Third round (30 Dec, about 15:38)
+- Book cover: he said yes, we can use it.
+- Bow is used during Yeru Banta kola. He asked us to say it is BELIEVED to be their bow, since the pardana has no proof.
+- Drive link for photos: asked, not sent yet.

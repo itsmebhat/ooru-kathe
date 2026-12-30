@@ -1,4 +1,4 @@
-# Kantabare Budabare Part 2 (Kannada, draft 6, 30 Dec 2026, not approved)
+# Kantabare Budabare Part 2 (Kannada, draft 7, 30 Dec 2026, not approved)
 
 Shape he asked for: hook 2 (full name challenge) -> one thing left open -> reveal it at the end (the bow) -> comment -> forward.
 His word: write ಗೊತ್ತಂಟು / ಗೊತ್ತಂಟಾ (he says "gothntu"), never ಗೊತ್ತುಂಟು. Simple Mangaluru slang.  English words stay in English letters (full, bet, time, comment, friend, follow). Paste text: voice/part2_eleven_text.txt
@@ -6,7 +6,7 @@ His word: write ಗೊತ್ತಂಟು / ಗೊತ್ತಂಟಾ (he says "go
 ## Voice text
 ಐಕಳ ಕಂಬಳದ ಫುಲ್ ಹೆಸರು ಹೇಳಿ ನೋಡುವ. ತುಂಬಾ ಜನಕ್ಕೆ ಗೊತ್ತಿಲ್ಲ, ಬೆಟ್!
 
-ಅದು ಇಬ್ಬರು ಅಣ್ಣ ತಮ್ಮನ ಹೆಸರು. ಅವರ ಒಂದು ವಸ್ತು, ಈಗ ಸಹ ಐಕಳದಲ್ಲಿ ಉಂಟು. ಕಂಬಳದ ಟೈಮಲ್ಲಿ ಹೊರಗೆ ಬರ್ತದೆ. ಏನದು? ಕಡೆಗೆ ಹೇಳ್ತೇನೆ.
+ಅದು ಇಬ್ಬರು ಅಣ್ಣ ತಮ್ಮನ ಹೆಸರು. ಅವರದ್ದು ಅಂತ ನಂಬುವ ಒಂದು ವಸ್ತು, ಈಗ ಸಹ ಐಕಳದಲ್ಲಿ ಉಂಟು. ಕಂಬಳದ ಟೈಮಲ್ಲಿ ಹೊರಗೆ ಬರ್ತದೆ. ಏನದು? ಕಡೆಗೆ ಹೇಳ್ತೇನೆ.
 
 ಮೊದಲು ಹೆಸರು. ಕಾಂತಬಾರೆ, ಬೂದಬಾರೆ ಕಂಬಳ. ಅದೇ ಫುಲ್ ಹೆಸರು. ನಾವು ಬರೀ "ಐಕಳ ಕಂಬಳ" ಅಂತ ಹೇಳಿ, ಸೀದಾ ಗೋಳಿಬಜೆ ತಿನ್ಲಿಕ್ಕೆ ಹೋಗುದು.
 
@@ -18,7 +18,7 @@ His word: write ಗೊತ್ತಂಟು / ಗೊತ್ತಂಟಾ (he says "go
 
 ಈಗ ಆ ವಸ್ತು. ಐಕಳದ ಒಂದು ಮನೆಯಲ್ಲಿ ಇಟ್ಟಿದ್ದಾರೆ. ಕಂಬಳದ ಟೈಮಲ್ಲಿ, ಕೋಲಕ್ಕೆ ಹೊರಗೆ ತೆಗಿತಾರೆ.
 
-ಅವರ ಬಿಲ್ಲು, ಬಾಣ! ಅವರದ್ದೇ ಅಂತ ಅಲ್ಲಿಯವರು ನಂಬ್ತಾರೆ. ನೀವು ಕೋಣ ನೋಡ್ತಾ ಇದ್ರಿ, ಬಿಲ್ಲು ಅಲ್ಲೇ ಇತ್ತು.
+ಒಂದು ಬಿಲ್ಲು, ಬಾಣ! ಅದು ಇವರದ್ದೇ ಅಂತ ಅಲ್ಲಿಯವರು ನಂಬ್ತಾರೆ. ಪಾಡ್ದನದಲ್ಲಿ ಇದಕ್ಕೆ ಪ್ರೂಫ್ ಇಲ್ಲ. ನೀವು ಕೋಣ ನೋಡ್ತಾ ಇದ್ರಿ, ಬಿಲ್ಲು ಅಲ್ಲೇ ಇತ್ತು.
 
 ಇದೆಲ್ಲ ನಮಗೆ ಹೇಳಿದ್ದು ಸುಶಾನ್ ಕೋಟ್ಯಾನ್. ಇವರ ಬಗ್ಗೆ ತುಳುವಲ್ಲಿ ಒಂದು ಪುಸ್ತಕವೇ ಬರ್ದಿದ್ದಾರೆ. "ಕಾಂತಬಾರೆ ಬೂದಬಾರೆ".
 
@@ -31,7 +31,7 @@ His word: write ಗೊತ್ತಂಟು / ಗೊತ್ತಂಟಾ (he says "go
 ಊರು ಕಥೆ ಫಾಲೋ ಮಾಡಿ.
 
 ## Check before recording
-- Author to confirm: bow and arrow at Aikala, used in the kola at kambala time, and whether the public can see it.
+- Author confirmed 30 Dec: the Aikala bow is used in Yeru Banta kola. Always say BELIEVED to be theirs (nambuva / nambtare); there is no proof in the pardana. Same in caption, cover and on-screen text. Not confirmed: whether visitors can see it.
 - Do not name the house, or the place of the shared chavadi. Well: show the place only.
 
 ## Sources
@@ -39,5 +39,5 @@ His word: write ಗೊತ್ತಂಟು / ಗೊತ್ತಂಟಾ (he says "go
 - Kambala name and 50th year, Feb 2026: kambala.info, varthabharati.in, megamedianews.
 
 ## Book on screen and in the caption
-- Show the cover when his name is said (get his OK first). On-screen: ಸುಶಾನ್ ಕೋಟ್ಯಾನ್ | ಕಾಂತಬಾರೆ ಬೂದಬಾರೆ, ಒಂಜಿ ಸಮಗ್ರ ಅಧ್ಯಯನ
+- Show the cover when his name is said (he said OK, 30 Dec). On-screen: ಸುಶಾನ್ ಕೋಟ್ಯಾನ್ | ಕಾಂತಬಾರೆ ಬೂದಬಾರೆ, ಒಂಜಿ ಸಮಗ್ರ ಅಧ್ಯಯನ
 - Caption: 📖 Story and research help: @_sushan_kotian_, author of the Tulu book "Kantabare Budabare, Onji Samagra Adhyayana" (@tulu_tcrf). Not a paid promotion.
