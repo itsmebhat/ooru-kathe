@@ -1,15 +1,25 @@
-# Teaser caption (Instagram / Facebook)
+# Teaser caption (Instagram / Facebook), 30 Dec 2026
 
-🏹 A mother saved a king's life twice. He gave her his word, and broke it.
+38 s, Kannada, cut from the film: python3 edit/teaser.py. Not posted yet.
 
-Her twin sons paid the price. Everyone in Tulunadu knows Koti and Chennaya. But do you know who shot that arrow?
+```
+🏹 ಕೋಟಿಗೆ ಬಾಣ ಬಿಟ್ಟದ್ದು ಯಾರು?
 
-▶️ Full story on YouTube @oorukathe
+ಒಬ್ಬ ತಾಯಿ ಒಬ್ಬ ರಾಜನ ಜೀವ ಉಳಿಸಿದ್ಲು. ಆ ರಾಜ ಅವಳಿಗೆ ಒಂದು ಮಾತು ಕೊಟ್ಟ, ಮತ್ತೆ ಮುರಿದ.
+ಅದರ ಬೆಲೆ ಕೊಟ್ಟದ್ದು ಅವಳ ಇಬ್ಬರು ಮಕ್ಕಳು. ಕೋಟಿ, ಚೆನ್ನಯ.
 
-Who are you like: calm Koti or fiery Chennaya? 👇
+▶️ ಪೂರ್ತಿ ಕಥೆ YouTube ನಲ್ಲಿ: Ooru Kathe
 
-Share this with your brother 📲
+ಉತ್ತರ ಗೊತ್ತಂಟಾ? ಹೆಸರು comment ಮಾಡಿ 👇
 
-Voice: AI audio. Visuals: AI illustrations.
+ನಿಮ್ಮ ಅಣ್ಣನಿಗೋ ತಮ್ಮನಿಗೋ ಕಳ್ಸಿ 📲
 
-#KotiChennaya #Tulunadu #OoruKathe #Mangalore
+Follow @oorukathe ❤️
+
+Voice: AI audio. Pictures: AI illustrations. ಇದು ಪಾಡ್ದನದ ಒಂದು ರೂಪ, ಊರಿಂದ ಊರಿಗೆ ಸ್ವಲ್ಪ ಬದಲಾಗ್ತದೆ.
+
+#KotiChennaya #Tulunadu #OoruKathe #Mangaluru
+Koti Chennaya story Kannada Padumale Enmoor Tulunadu
+```
+
+Facebook: same text, with the link https://youtu.be/58IaTnVKtqw in the first comment.
