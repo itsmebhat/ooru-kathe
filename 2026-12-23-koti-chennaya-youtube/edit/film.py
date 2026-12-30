@@ -19,6 +19,9 @@ for k,p,m in C: t=start(p,t)[0]; T.append([k,t,m]); t+=.1
 T[0][1]=0
 for a,b in zip(T,T[1:]+[[0,END,0]]): a.append(b[1])
 fr=lambda t:round(t*FPS)
+if os.environ.get('SPLIT','1')=='1':
+    from close import split; T=split(T,L)
+UP=os.environ.get('UP','/home/claude/work/kc/up')+'/%s.jpg' # 4x sharper copies
 # ---- noise helpers
 rs=np.random.RandomState(4)
 def fbm(h,w,s):
@@ -34,8 +37,11 @@ def rainsheet(n,l,s):
     return cv2.GaussianBlur(im,(3,3),0)
 RAIN=[rainsheet(420,46,1),rainsheet(170,90,2)]
 YY,XX=np.mgrid[0:H0,0:W0].astype(np.float32)
-def depth(k):
-    f=f'{WK}/{k}.npy'
+def crop(a,c):
+    h,w=a.shape[:2]; q=min(h,int(w*H0/W0)); y=(h-q)//2; a=a[y:y+q]; x,y,z=c; cw,ch=int(w/z),int(q/z); x0=int(min(max(x*w-cw/2,0),w-cw)); y0=int(min(max(y*q-ch/2,0),q-ch)); return a[y0:y0+ch,x0:x0+cw]
+def depth(k,cr=None):
+    f=UP[:-4]%k+'.npy'
+    f=f if os.path.exists(f) else f'{WK}/{k}.npy'
     if not os.path.exists(f):
         import torch; from transformers import AutoImageProcessor,AutoModelForDepthEstimation; from PIL import Image; torch.set_num_threads(int(os.environ.get('NT','2')))
         global DM
@@ -44,18 +50,22 @@ def depth(k):
         im=Image.open(pic(k)).convert('RGB')
         with torch.no_grad(): d=DM[1](**DM[0](images=im,return_tensors='pt')).predicted_depth[0].numpy()
         d=(d-d.min())/(d.max()-d.min()); np.save(f,d.astype(np.float32))
-    d=cv2.resize(np.load(f),(W0,H0),interpolation=cv2.INTER_CUBIC); d=cv2.dilate(d,np.ones((9,9),np.uint8)); return cv2.GaussianBlur(d,(0,0),7)
+    d=np.load(f)
+    if cr: d=crop(d,cr)
+    d=cv2.resize(d,(W0,H0),interpolation=cv2.INTER_CUBIC); d=cv2.dilate(d,np.ones((9,9),np.uint8)); return cv2.GaussianBlur(d,(0,0),7)
 def pic(k):
+    if os.path.exists(UP%k): return UP%k
     for e in ('/opt/ai/kc/pictures/%s.png',B+'/pictures/%s.jpg'):
         if os.path.exists(e%k): return e%k
 def frames(k,mv,n,seed):
+    cr=mv[4] if len(mv)>4 else None
     p=pic(k)
     if not p:
         im=np.zeros((H0,W0,3),np.uint8); cv2.putText(im,k,(840,420),0,3,(90,90,90),4,cv2.LINE_AA)
         for _ in range(n): yield im
         return
-    im=cv2.imread(p); h,w=im.shape[:2]; c=int(w*H0/W0); y0=(h-c)//2; im=im[max(0,y0):max(0,y0)+min(c,h)]; im=cv2.resize(im,(W0,H0),interpolation=cv2.INTER_LANCZOS4)
-    im=cv2.addWeighted(im,1.35,cv2.GaussianBlur(im,(0,0),1.6),-.35,0); D=depth(k); dx,dy,z,fx=mv; near=D-.45
+    im=cv2.imread(p); im=crop(im,cr or (.5,.5,1)); im=cv2.resize(im,(W0,H0),interpolation=cv2.INTER_AREA if im.shape[1]>W0 else cv2.INTER_LANCZOS4)
+    im=cv2.addWeighted(im,1.2,cv2.GaussianBlur(im,(0,0),1.4),-.2,0); D=depth(k,cr); dx,dy,z,fx=mv[:4]; near=D-.45
     b,g,r=[im[...,i].astype(np.float32) for i in range(3)]; warm=np.clip((r-b-40)/80,0,1)*np.clip((r-120)/90,0,1); hot=cv2.GaussianBlur(np.clip((r-225)/25,0,1)*np.clip((g-150)/60,0,1)*np.clip((r-b-30)/60,0,1),(0,0),3); glow=cv2.GaussianBlur(warm,(0,0),40)
     green=cv2.GaussianBlur(np.clip((g-np.maximum(r,b)-2)/14,0,1),(0,0),4)*(.35+.65*D) if 'w' in fx else None; r1=np.random.RandomState(seed); ph=r1.rand(9)*7; du=r1.rand(70,5)
     for i in range(n):

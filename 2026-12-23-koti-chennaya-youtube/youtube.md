@@ -1,6 +1,6 @@
 # YouTube upload
 
-Status: 29 Dec 2026, Praveen said go. API upload failed (97 MB file dropped, then daily upload limit). Retry set for 30 Dec 1:37 pm with final_youtube_71mb.mp4, unless he uploads it himself.
+Status: 30 Dec 2026, re-cut so the picture changes about every 3 s (184 shots, was 99; edit/close.py). Praveen uploads final.mp4 himself; he wants full quality, no smaller copy. Original-file retry 1:37 pm if it is not on the channel.
 Files: final.mp4, thumbnail.jpg, subtitles_kn.srt
 
 ## Title
