@@ -6,12 +6,12 @@
 - Pictures: 21 of 40 in `pictures/`, list in `images.md`, what is left and face-reference jobs in `pictures/status.md`.
 - The remaining 19: a reminder is set in the OLD chat for 1 Jan 2027, 6 am IST (Porter free credits refill 5:30 am). It commits to `pictures/`. Pull before using.
 
-## Next job: first 30 seconds (about 0 to 31 s of the voice), show Praveen, then stop
-- 1920x1080, 24 fps, 2.39:1 bars. A new picture or a new crop every 3 seconds or so.
-- Suggested cuts by voice time: 0 doorway 02 | 2.7 bee 01 | 6.7 bee closer | 10.4 garden from behind 31 | 13.5 bees 36 (crop the dark border) | 15.7 Arunasura 25 | 18.3 river 05 | 21.6 tender coconuts 04 | 24.0 tender coconuts closer or 37 | 27.7 islet at dawn 38 | 29.6 river 05 closer.
-- Reuse `../2026-12-23-koti-chennaya-youtube/edit/` (film.py, close.py, assemble.py, sound.py, text2.js). Its depth model in /opt/ai is gone: use slow pan and zoom, plus light mist, dust or flame flicker, unless a small depth model can be had free.
-- Small Kannada subtitles from words.json. English words stay in English letters. Soft river, birds and lamp room tone, low music only after the hook. No whooshes, no bouncing text.
-- Crop when building: 19 (pipe at the left edge), 20 (modern clothes at the left edge), 36 (dark border).
+## First 30 seconds: built 30 Dec 2026, waiting for Praveen's answer
+- `preview_first30.mp4`, subtitles `subtitles_first30.srt`. Build: `edit/film30.py`, `sound30.py`, `assemble30.py`, check with `check30.sh`. Shots and cut times in `edit/plan.py`.
+- Depth model is free again: `onnx-community/depth-anything-v2-small`, file `onnx/model_quantized.onnx` on Hugging Face (Apache-2.0), saved as /tmp/k/da.onnx.
+- Bee stays hidden until the voice says ದುಂಬಿ. Swarm (36) kept for the ending.
+- 38 left out: its upright stone with lamp and flowers looks like the idol. Crop the stone out or remake it before using.
+- Next: his answer, then the full video. Do not start before that.
 
 ## Later
 Full video, thumbnail, title (ದೇವಿಗೆ ದುಂಬಿಯ ಹೆಸರು ಯಾಕೆ? | ಭ್ರಮರಾಂಬಿಕೆ, ಕಟೀಲು ದೇವಿಯ ಕಥೆ), description with sources from research.md, chapters. Last card: "Story scenes made with AI. Voice: AI audio." YouTube AI label on. Playlist PLN2JDgqxqZ8A. Praveen may send his own photos of the river, bridge and temple from outside for the opening and ending.
