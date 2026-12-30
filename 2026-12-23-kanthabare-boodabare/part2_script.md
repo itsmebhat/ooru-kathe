@@ -1,4 +1,4 @@
-# Kantabare Budabare Part 2 (Kannada, draft 5, 30 Dec 2026, not approved)
+# Kantabare Budabare Part 2 (Kannada, draft 6, 30 Dec 2026, not approved)
 
 Shape he asked for: hook 2 (full name challenge) -> one thing left open -> reveal it at the end (the bow) -> comment -> forward.
 His word: write ಗೊತ್ತಂಟು / ಗೊತ್ತಂಟಾ (he says "gothntu"), never ಗೊತ್ತುಂಟು. Simple Mangaluru slang.
@@ -20,6 +20,10 @@ His word: write ಗೊತ್ತಂಟು / ಗೊತ್ತಂಟಾ (he says "go
 
 ಅವರ ಬಿಲ್ಲು, ಬಾಣ! ಅವರದ್ದೇ ಅಂತ ಅಲ್ಲಿಯವರು ನಂಬ್ತಾರೆ. ನೀವು ಕೋಣ ನೋಡ್ತಾ ಇದ್ರಿ, ಬಿಲ್ಲು ಅಲ್ಲೇ ಇತ್ತು.
 
+ಇದೆಲ್ಲ ನಮಗೆ ಹೇಳಿದ್ದು ಸುಶಾನ್ ಕೋಟ್ಯಾನ್. ಇವರ ಬಗ್ಗೆ ತುಳುವಲ್ಲಿ ಒಂದು ಪುಸ್ತಕವೇ ಬರ್ದಿದ್ದಾರೆ. "ಕಾಂತಬಾರೆ ಬೂದಬಾರೆ".
+
+ಕೋಟಿ ಚೆನ್ನಯ, ಇವರಿಬ್ಬರು, ನಾಲ್ಕು ಜನಕ್ಕೂ ಒಂದೇ ಚಾವಡಿ ಇರುವ ಜಾಗ ಸಹ ಉಂಟು. ಎಲ್ಲಿ? ನಾನು ಹೇಳುದಿಲ್ಲ. ಪುಸ್ತಕದಲ್ಲಿ ನೋಡಿ.
+
 ನೀವು ಆ ಬಿಲ್ಲು ನೋಡಿದ್ದೀರಾ? ಹೌದು, ಇಲ್ಲ, ಕಮೆಂಟ್ ಮಾಡಿ.
 
 ಮತ್ತೆ ನಿಮ್ಮ ಕಂಬಳ ಫ್ರೆಂಡಿಗೆ ಇದನ್ನ ಕಳ್ಸಿ. ಫುಲ್ ಹೆಸರು ಕೇಳಿ. ನೋಡುವ, ಗೊತ್ತಂಟಾ ಅಂತ.
@@ -33,3 +37,7 @@ His word: write ಗೊತ್ತಂಟು / ಗೊತ್ತಂಟಾ (he says "go
 ## Sources
 - Sushan Kotian (@_sushan_kotian_), book ಕಾಂತಬಾರೆ ಬೂದಬಾರೆ, ಒಂಜಿ ಸಮಗ್ರ ಅಧ್ಯಯನ (Punname Publications, TCRF), and his DMs.
 - Kambala name and 50th year, Feb 2026: kambala.info, varthabharati.in, megamedianews.
+
+## Book on screen and in the caption
+- Show the cover when his name is said (get his OK first). On-screen: ಸುಶಾನ್ ಕೋಟ್ಯಾನ್ | ಕಾಂತಬಾರೆ ಬೂದಬಾರೆ, ಒಂಜಿ ಸಮಗ್ರ ಅಧ್ಯಯನ
+- Caption: 📖 Story and research help: @_sushan_kotian_, author of the Tulu book "Kantabare Budabare, Onji Samagra Adhyayana" (@tulu_tcrf). Not a paid promotion.
