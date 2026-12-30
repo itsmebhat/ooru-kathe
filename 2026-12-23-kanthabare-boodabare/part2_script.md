@@ -1,7 +1,7 @@
 # Kantabare Budabare Part 2 (Kannada, draft 6, 30 Dec 2026, not approved)
 
 Shape he asked for: hook 2 (full name challenge) -> one thing left open -> reveal it at the end (the bow) -> comment -> forward.
-His word: write ಗೊತ್ತಂಟು / ಗೊತ್ತಂಟಾ (he says "gothntu"), never ಗೊತ್ತುಂಟು. Simple Mangaluru slang.
+His word: write ಗೊತ್ತಂಟು / ಗೊತ್ತಂಟಾ (he says "gothntu"), never ಗೊತ್ತುಂಟು. Simple Mangaluru slang.  English words stay in English letters (full, bet, time, comment, friend, follow). Paste text: voice/part2_eleven_text.txt
 
 ## Voice text
 ಐಕಳ ಕಂಬಳದ ಫುಲ್ ಹೆಸರು ಹೇಳಿ ನೋಡುವ. ತುಂಬಾ ಜನಕ್ಕೆ ಗೊತ್ತಿಲ್ಲ, ಬೆಟ್!
