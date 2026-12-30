@@ -1,0 +1,8 @@
+# Pictures for ChatGPT (40, 16:9). Voice is 7:27, about 150 shots of 3 s, so each picture is used 3 to 4 times with close crops.
+
+STYLE (paste first): see the chat of 30 Dec 2026. Goddess: from behind, far away or as light only, never her face. No copy of the real temple or idol.
+
+1 bee on flower. 2 lamp-lit stone doorway, golden light. 3 demon asking a boon, silhouette. 4 tender coconuts on banana leaf. 5 river splitting around a green islet, no building. 6 cow Nandini in heaven. 7 cracked paddy field, farmer from behind. 8 dry pond, thin cows. 9 Aruna kicking over a homa fire. 10 Jabali watching the dry land.
+11 Jabali walking up into clouds. 12 Indra's hall. 13 Jabali with folded hands before Nandini. 14 Nandini turns away. 15 Jabali angry, hand raised with water. 16 Nandini weeping, Jabali softer. 17 Nandini bowing before golden light. 18 full moon, water breaking out of a rock. 19 river running into the dry fields, people run to it. 20 homa and first rain.
+21 battlefield at dusk, Aruna runs. 22 Aruna in tapas, dry leaves. 23 Aruna in tapas, thin, ant hills. 24 Brahma's light, Aruna joined hands. 25 Aruna counting on fingers. 26 Aruna laughs. 27 Aruna on the heavenly steps, devas flee. 28 devas pray to golden light. 29 Brihaspati and Aruna talk. 30 Aruna throws away his japa beads.
+31 garden, woman from behind. 32 Aruna among trees, shocked. 33 Aruna runs with a sword. 34 great rock glowing from inside. 35 rock split, black bees. 36 sky black with bees, Aruna small. 37 devas pour tender coconut water over golden light. 38 calm river islet, natural stone, lamp. 39 Yakshagana at night, audience from behind. 40 grandmother and child cross a small bridge at dawn.
