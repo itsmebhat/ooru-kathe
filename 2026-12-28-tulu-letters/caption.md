@@ -21,4 +21,4 @@ Palm leaf: Tigalari manuscript, Wikimedia Commons, CC BY-SA 3.0. AI voice, 3D il
 Tulu official language Karnataka order Tulu lipi script Mangalore Udupi government office
 
 ## Status
-Reel built 28 Dec (final.mp4, 1 min 41 s). Not posted. Waiting for Praveen OK.
+Reel built 28 Dec (final.mp4, 1 min 41 s). Approved 30 Dec, scheduled for Instagram 5 pm IST, 30 Dec.
