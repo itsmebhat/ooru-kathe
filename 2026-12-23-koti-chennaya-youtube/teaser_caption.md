@@ -1,6 +1,6 @@
 # Teaser caption (Instagram / Facebook), 30 Dec 2026
 
-38 s, Kannada, cut from the film: python3 edit/teaser.py. Not posted yet.
+38 s, Kannada, cut from the film: python3 edit/teaser.py. Posted by Praveen himself, 30 Dec 2026. Instagram 12:48 pm: https://www.instagram.com/reel/DhkGNhcsJlN/ | Facebook 12:54 pm: https://www.facebook.com/reel/3421438661384127/
 
 ```
 🏹 ಕೋಟಿಗೆ ಬಾಣ ಬಿಟ್ಟದ್ದು ಯಾರು?
