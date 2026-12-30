@@ -30,4 +30,4 @@ Parbu, Nayker, Naikru or Patrao? Which one did you grow up hearing, and where? ð
 Bayamma's husband has 4 names. All hide ONE secret #shorts
 
 ## Status
-Built 30 Dec 2026, waiting for Praveen's OK. Not posted.
+Instagram: posted by Praveen, 30 Dec 2026 16:13 IST, https://www.instagram.com/reel/Dhkde7FgfGw/ (id 18452860870176284). Facebook, YouTube: not checked.
