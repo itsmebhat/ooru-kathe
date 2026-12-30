@@ -1,1 +1,0 @@
-3D look: Blender (pip bpy, Python 3.13), Cycles on CPU. `tex.py` makes the paper textures, `b.py` is the prop library, `scenes.py <scale%> <samples> <ids>` renders each shot plus a depth file, `comp.py` adds camera movement, titles and captions, `sfx.py` makes the sound cues. About 45 min for 32 shots.
