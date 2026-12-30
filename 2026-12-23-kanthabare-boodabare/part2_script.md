@@ -1,37 +1,35 @@
-# Kantabare Budabare Part 2: the two bows (draft 1, 30 Dec 2026, not approved)
+# Kantabare Budabare Part 2 (Kannada, draft 5, 30 Dec 2026, not approved)
 
-Hook question: two villages have the bow, who is right? Answer in the last lines.
+Shape he asked for: hook 2 (full name challenge) -> one thing left open -> reveal it at the end (the bow) -> comment -> forward.
+His word: write ಗೊತ್ತಂಟು / ಗೊತ್ತಂಟಾ (he says "gothntu"), never ಗೊತ್ತುಂಟು. Simple Mangaluru slang.
 
 ## Voice text
-Two villages say the same thing. "The bow is with US."
+ಐಕಳ ಕಂಬಳದ ಫುಲ್ ಹೆಸರು ಹೇಳಿ ನೋಡುವ. ತುಂಬಾ ಜನಕ್ಕೆ ಗೊತ್ತಿಲ್ಲ, ಬೆಟ್!
 
-Whose bow? ಕಾಂತಬಾರೆ, ಬೂದಬಾರೆ. The twin heroes of ಮೂಲ್ಕಿ.
+ಅದು ಇಬ್ಬರು ಅಣ್ಣ ತಮ್ಮನ ಹೆಸರು. ಅವರ ಒಂದು ವಸ್ತು, ಈಗ ಸಹ ಐಕಳದಲ್ಲಿ ಉಂಟು. ಕಂಬಳದ ಟೈಮಲ್ಲಿ ಹೊರಗೆ ಬರ್ತದೆ. ಏನದು? ಕಡೆಗೆ ಹೇಳ್ತೇನೆ.
 
-So who is right? Wait till the end.
+ಮೊದಲು ಹೆಸರು. ಕಾಂತಬಾರೆ, ಬೂದಬಾರೆ ಕಂಬಳ. ಅದೇ ಫುಲ್ ಹೆಸರು. ನಾವು ಬರೀ "ಐಕಳ ಕಂಬಳ" ಅಂತ ಹೇಳಿ, ಸೀದಾ ಗೋಳಿಬಜೆ ತಿನ್ಲಿಕ್ಕೆ ಹೋಗುದು.
 
-If you have gone to ಐಕಳ ಕಂಬಳ, you already know them. That ಕಂಬಳ carries their NAME. You were busy looking at the buffaloes. And the ಗೋಳಿಬಜೆ.
+ಯಾರು ಇವರು? ಅವಳಿ ಜವಳಿ. ಹುಟ್ಟಿದ್ದು ಒಂದು ಮರದ ಕೆಳಗೆ. ತೊಟ್ಟಿಲು ಸಹ ಇಲ್ಲ. ಮರಕ್ಕೆ ಒಂದು ಬಟ್ಟೆ ಕಟ್ಟಿ, ಅದ್ರಲ್ಲೇ ಮಲಗಿಸಿದ್ರು. ಹಾಗೆ ಪಾಡ್ದನ ಹೇಳ್ತದೆ.
 
-Now, the old song says their weapons were kept at ಗುಡ್ಡೆಸಾನ, in ಒರಪಾಡಿ. People say they are still there.
+ದೊಡ್ಡವರಾದ್ರು. ಮೂಲ್ಕಿ ರಾಜನಿಗೆ ಯುದ್ಧ ಮಾಡಿದ್ರು.
 
-But go to one old house in ಐಕಳ. They ALSO have a bow and arrow. And they also believe it belonged to the twins. It still comes out for the ಕೋಲ, at ಕಂಬಳ time.
+ಅವರ ಕಥೆ ಮುಗಿದದ್ದು ಶಿಮಂತೂರಲ್ಲಿ. ಒಂದು ಬಾವಿ ಹತ್ರ. ಆ ಬಾವಿ ಈಗ ಸಹ ಉಂಟು.
 
-And how did their story end? At a well, in ಶಿಮಂತೂರು. Both brothers, together. That well is still there.
+ಈಗ ಆ ವಸ್ತು. ಐಕಳದ ಒಂದು ಮನೆಯಲ್ಲಿ ಇಟ್ಟಿದ್ದಾರೆ. ಕಂಬಳದ ಟೈಮಲ್ಲಿ, ಕೋಲಕ್ಕೆ ಹೊರಗೆ ತೆಗಿತಾರೆ.
 
-Now, most people think they are worshipped only on the ಮೂಲ್ಕಿ side. A Tulu book says NO. Outside ಮೂಲ್ಕಿ, in one place, ಕೋಟಿ ಚೆನ್ನಯ and ಕಾಂತಬಾರೆ ಬೂದಬಾರೆ are worshipped in the same ಚಾವಡಿ. All four!
+ಅವರ ಬಿಲ್ಲು, ಬಾಣ! ಅವರದ್ದೇ ಅಂತ ಅಲ್ಲಿಯವರು ನಂಬ್ತಾರೆ. ನೀವು ಕೋಣ ನೋಡ್ತಾ ಇದ್ರಿ, ಬಿಲ್ಲು ಅಲ್ಲೇ ಇತ್ತು.
 
-Where? The writer told me. Then he told me, don't tell anyone. It's in his book.
+ನೀವು ಆ ಬಿಲ್ಲು ನೋಡಿದ್ದೀರಾ? ಹೌದು, ಇಲ್ಲ, ಕಮೆಂಟ್ ಮಾಡಿ.
 
-So, whose bow is the real one? Think. They were TWO brothers. Maybe BOTH villages are right.
+ಮತ್ತೆ ನಿಮ್ಮ ಕಂಬಳ ಫ್ರೆಂಡಿಗೆ ಇದನ್ನ ಕಳ್ಸಿ. ಫುಲ್ ಹೆಸರು ಕೇಳಿ. ನೋಡುವ, ಗೊತ್ತಂಟಾ ಅಂತ.
 
-ಒರಪಾಡಿ or ಐಕಳ? Comment your side. And send this to that one friend who never misses a ಕಂಬಳ. Follow Ooru Kathe.
+ಊರು ಕಥೆ ಫಾಲೋ ಮಾಡಿ.
 
 ## Check before recording
-- Aikala: is the bow held in Yeru Banta's kola during the kambala? (asked the author)
-- Shared chavadi: he said "outside Orumba Magane", so the script says outside Mulki.
-- "Both villages are right" is our guess, said with maybe.
-- Never name the shared chavadi's place. Do not name the Aikala house without the family's OK.
-- Well: show the place only.
+- Author to confirm: bow and arrow at Aikala, used in the kola at kambala time, and whether the public can see it.
+- Do not name the house, or the place of the shared chavadi. Well: show the place only.
 
 ## Sources
-- Sushan Kotian (@_sushan_kotian_), book ಕಾಂತಬಾರೆ ಬೂದಬಾರೆ, ಒಂಜಿ ಸಮಗ್ರ ಅಧ್ಯಯನ, Punname Publications / TCRF, and his DMs.
-- Aikala Bava Kantabare-Budabare kambala, 50th year 7-8 Feb 2026: kambala.info, varthabharati.in (postal cover), megamedianews.
+- Sushan Kotian (@_sushan_kotian_), book ಕಾಂತಬಾರೆ ಬೂದಬಾರೆ, ಒಂಜಿ ಸಮಗ್ರ ಅಧ್ಯಯನ (Punname Publications, TCRF), and his DMs.
+- Kambala name and 50th year, Feb 2026: kambala.info, varthabharati.in, megamedianews.
