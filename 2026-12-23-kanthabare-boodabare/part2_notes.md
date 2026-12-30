@@ -14,3 +14,9 @@ Sushan Kotian, @_sushan_kotian_, author of the research book on Kantabare Budaba
 - Varapady = old name of Ulepadi (follower @prakashakmedia said so). Matches part 1, which said Ulepadi.
 - Tree age: twins about 400 years ago, so the tree only has to be older than that. 600-800 is belief.
 - The ending: say "their story ends at a well in Shimantoor", no scene showing it.
+
+## Second round (30 Dec, 10:23)
+- The place where both pairs share a chavadi: he told Praveen, but asked us NOT to name it in the video, so people read the book. This repo is public: do not write the place here. Ask Praveen (it is in his DM).
+- Aikala bow: used in the kola of Yeru Banta. So do not say "a man carries a bow at the kambala".
+- Photos: he has them in his Drive and will share. Ask OK for each use, credit his name.
+- Book is in Tulu (Kannada letters). Contents page seen: full story p.1; "only Orumba Magane?" p.35; Guddesana, Orapadi p.38; Aikala p.59; which period they lived p.103; meaning of the word "Baare" p.109; beera texts p.111 on.
