@@ -17,5 +17,5 @@ Hook question: what do all his names hide? Answer near the end: they all mean lo
 - No bindi on Bayamma in the pictures.
 
 ## Spelling and proof
-- Praveen: Nayaker is said "naykar", so the voice uses ನಾಯ್ಕರ್ (not ನಾಯಕರ್).
+- Praveen: it is "nayker", with a short e, not "naykar". Voice uses ನಾಯ್ಕೆರ್.
 - Comments on the Part 1 reel: @sana_omfg 28 Dec 8:22 pm; @josephantonylewis 29 Dec 3:13 pm and 3:17 pm; @machado_exe 29 Dec 3:33 pm ("very sweet when our Tulu neighbours call us Porbhul"). Ask them before showing their names on screen.
