@@ -1,6 +1,6 @@
 # YouTube upload
 
-Status: 30 Dec 2026, re-cut so the picture changes about every 3 s (184 shots, was 99; edit/close.py). Praveen uploads final.mp4 himself; he wants full quality, no smaller copy. Original-file retry 1:37 pm if it is not on the channel.
+Status: LIVE. Praveen uploaded it himself 30 Dec 2026, 12:06 pm IST: https://www.youtube.com/watch?v=58IaTnVKtqw (picture changes about every 3 s; edit/close.py). Do not upload again.
 Files: final.mp4, thumbnail.jpg, subtitles_kn.srt
 
 ## Title
