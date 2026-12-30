@@ -22,4 +22,4 @@ Sources: Kannada Wikipedia, Malavika Shetty (University of Texas, 2008), mangalo
 Same story as the English reel, Kannada voice (Gnani, Avinash). English version on Facebook: https://www.facebook.com/reel/1399414258831691/ , 166 views after 6 days (30 Dec). Compare views at 24 h and 48 h.
 
 ## Status
-Built 30 Dec 2026, waiting for Praveen's OK. Not posted.
+Facebook: posted by Praveen, 30 Dec 2026 16:20 IST. 208 views at 17:38 (78 min); English version had 166 after 6 days. Check 24 h and 48 h.
