@@ -27,6 +27,6 @@ Poojary, Poojari, Pujary or Pujari? Tell us your spelling, and the garodi neares
 Poojary: the priests who trained in a GYM #shorts
 
 ## Status
-- 31 Dec 2026: cover now says POOJARY. Files given to Praveen, he uploads himself.
-- Final video ready, approved 23 Dec 2026. Not posted.
+- Posted by Praveen 31 Dec 2026, 8:28 am: https://www.instagram.com/reel/DhmNFAhsvok/ (id 18127241146972953). Cover says POOJARY.
+- Final video approved 23 Dec 2026.
 - Series: One Name, Many Families (Hegde, Shetty, Bhat, Baidya, Devadiga, Poojary)
