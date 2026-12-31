@@ -29,4 +29,4 @@ Title: Siri: the pregnant Tulu woman who said NO | 400-year-old song #shorts
 How does your ajji tell Siri's story? Tell us your version 👇
 
 ## Status
-Video ready (24 Dec 2026). Not posted.
+Posted by Praveen on Instagram 31 Dec 2026, 16:13 IST: https://www.instagram.com/reel/DhnCZfxAMCl/ (id 18356399020254490)
