@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 IG='17841417608917706'; PG='1467259009804450'
 def cap(s,a):
     try:
-        r,e=run_composio_tool(s,a); return ((r or {}).get('data') or {}) if not e else {'ERR':str(e)[:200]}
+        r,e=run_composio_tool(s,a,account='instagram_leap-medina') if s.startswith('INSTAGRAM') else run_composio_tool(s,a); return ((r or {}).get('data') or {}) if not e else {'ERR':str(e)[:200]}
     except Exception as x: return {'ERR':str(x)[:200]}
 un=lambda c:(c.get('from') or {}).get('username') or c.get('username') or '?'
 def pull(m):
