@@ -1,6 +1,6 @@
 # Caption (Instagram / Facebook)
 
-🙏 Poojary. You think it only means a priest?
+🙏 Poojary. You think it only means a priest? They also trained in a GYM 💪
 
 📜 Puja is worship. A Poojary is the one who does it.
 🏹 The twist: garodi means a GYM. Long ago it was a training school for archery and martial arts. And Billava comes from billu, the bow.
@@ -27,5 +27,6 @@ Poojary, Poojari, Pujary or Pujari? Tell us your spelling, and the garodi neares
 Poojary: the priests who trained in a GYM #shorts
 
 ## Status
+- 31 Dec 2026: cover now says POOJARY. Files given to Praveen, he uploads himself.
 - Final video ready, approved 23 Dec 2026. Not posted.
 - Series: One Name, Many Families (Hegde, Shetty, Bhat, Baidya, Devadiga, Poojary)

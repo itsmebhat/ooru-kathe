@@ -89,4 +89,4 @@ function TEXT(M,t){const T=(...a)=>title(M,a[0],a[1],a[2],a[3],t,a[4],a[5],a[6])
   T('OO or U?',540,430,160,95.0,98.6,G);T('TELL US!',540,430,150,98.7,99.9);T('SHARE IT!',540,430,150,100,101.95,G);
   T('Follow',540,440,110,102.0,104.5);T('@oorukathe',540,590,150,102.3,104.5,G);P('for more ooru stories',540,690,44,102.9,104.5);label(M)}
 function label(M){M.save();M.font='27px Baloo';M.fillStyle='rgba(22,7,5,.82)';M.beginPath();M.roundRect(90,222,164,46,8);M.fill();M.fillStyle=CREAM;M.fillText('Illustration',104,254);M.restore()}
-function COVER(M){s1(M,2,1.26,.86);finish(M,2);title(M,'ONLY A',540,400,140,9,8,12);title(M,'PRIEST?',540,580,190,9,8,12,{c:GOLD});label(M)}
+function COVER(M){s1(M,2,1.26,.86);finish(M,2);title(M,'POOJARY',540,430,205,9,8,12,{c:GOLD});title(M,'ONLY A PRIEST?',540,590,108,9,8,12);label(M)}
