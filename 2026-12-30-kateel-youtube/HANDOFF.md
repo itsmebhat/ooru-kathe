@@ -6,12 +6,13 @@
 - Pictures: 21 of 40 in `pictures/`, list in `images.md`, what is left and face-reference jobs in `pictures/status.md`.
 - The remaining 19: a reminder is set in the OLD chat for 1 Jan 2027, 6 am IST (Porter free credits refill 5:30 am). It commits to `pictures/`. Pull before using.
 
-## First 30 seconds: built 30 Dec 2026, waiting for Praveen's answer
+## First 30 seconds: approved by Praveen 31 Dec 2026 ("Looks good")
 - `preview_first30.mp4`, subtitles `subtitles_first30.srt`. Build: `edit/film30.py`, `sound30.py`, `assemble30.py`, check with `check30.sh`. Shots and cut times in `edit/plan.py`.
 - Depth model is free again: `onnx-community/depth-anything-v2-small`, file `onnx/model_quantized.onnx` on Hugging Face (Apache-2.0), saved as /tmp/k/da.onnx.
 - Bee stays hidden until the voice says ದುಂಬಿ. Swarm (36) kept for the ending.
 - 38 left out: its upright stone with lamp and flowers looks like the idol. Crop the stone out or remake it before using.
-- Next: his answer, then the full video. Do not start before that.
+- His golden rule: the screen changes at least every 3 seconds. All cuts for the full video are in `cutlist.md` (made by `edit/fullplan.py`), longest 3.0 s.
+- Next: when the 19 pictures are in, choose crops for each use, build the full rough cut with the same look and sound, send it to Praveen and stop.
 
 ## Later
 Full video, thumbnail, title (ದೇವಿಗೆ ದುಂಬಿಯ ಹೆಸರು ಯಾಕೆ? | ಭ್ರಮರಾಂಬಿಕೆ, ಕಟೀಲು ದೇವಿಯ ಕಥೆ), description with sources from research.md, chapters. Last card: "Story scenes made with AI. Voice: AI audio." YouTube AI label on. Playlist PLN2JDgqxqZ8A. Praveen may send his own photos of the river, bridge and temple from outside for the opening and ending.

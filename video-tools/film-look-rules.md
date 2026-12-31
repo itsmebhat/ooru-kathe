@@ -9,6 +9,7 @@ Use for Panjurli and Koti Chennaya. This replaces `animated-youtube-rules.md` an
 
 ## Edit
 - 1920x1080, 24 fps. Voice: `voice/part1.mp3`, 0.5 s gap, `voice/part2.mp3`. Do not change its speed. Cut times come from `shotlist.md`. They are estimates made from the pauses, so move a cut up to 0.4 s to land on a pause.
+- Golden rule: a new picture or a clearly different crop at least every 3 seconds. No shot over 3.0 s.
 - Straight cuts. A dissolve only when time passes. No zoom punches, whooshes, stickers, bouncing titles or word-by-word captions.
 - If a clip is short, slow it by 15 percent at most, or use a second part of it. No frozen frames.
 - One colour grade over everything, real and AI together: slightly lower contrast, muted green, warm skin, the same fine film grain, very light vignette. Match brightness between neighbouring shots.

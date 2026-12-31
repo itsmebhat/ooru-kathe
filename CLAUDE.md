@@ -4,6 +4,7 @@ This is Praveen's Ooru Kathe content library. One folder per video, named `YYYY-
 
 - For every new reel, save the research, script, caption, photos, voice recording and final video in that reel's folder, and commit it.
 - When Praveen says "share" a reel, upload `final.mp4` with the caption from `caption.md` to Instagram (@oorukathe), the ಊರு ಕಥೆ Ooru Kathe Facebook page (page id 1467259009804450) and YouTube Shorts. Public file link: `https://raw.githubusercontent.com/itsmebhat/ooru-kathe/main/<folder>/final.mp4`. Then write the post links back into `caption.md`.
+- Golden rule (Praveen, 31 Dec 2026): in every video the screen or picture changes at least every 3 seconds. A new picture or a clearly different crop counts, slow zoom alone does not.
 - Keep files under 100 MB (GitHub's limit).
 - Captions: hook, short story, this-or-that question, a share line, follow line, 3-5 hashtags (no #shorts on Instagram/Facebook), plain keywords last line. YouTube keeps #shorts.
 
