@@ -12,7 +12,9 @@
 - Bee stays hidden until the voice says ದುಂಬಿ. Swarm (36) kept for the ending.
 - 38 left out: its upright stone with lamp and flowers looks like the idol. Crop the stone out or remake it before using.
 - His golden rule: the screen changes at least every 3 seconds. All cuts for the full video are in `cutlist.md` (made by `edit/fullplan.py`), longest 3.0 s.
-- Next: when the 19 pictures are in, choose crops for each use, build the full rough cut with the same look and sound, send it to Praveen and stop.
+- All 40 pictures are in (6 from Praveen, 1 Jan 2027). 27: crop out the modern shoes.
+- Full rough cut built 1 Jan 2027: `rough_cut.mp4` (7:30), subtitles `subtitles_kn.srt`. Build in `edit/`: `film.py`, `sound.py`, `assemble.py out.mp4 1480` (a bigger kbit number gives a sharper file for YouTube). Framings in `crops.py`, picture per line in `fullplan.py`.
+- Waiting for Praveen's notes on the rough cut. Then: final file, thumbnail, title, description, chapters.
 
 ## Later
 Full video, thumbnail, title (ದೇವಿಗೆ ದುಂಬಿಯ ಹೆಸರು ಯಾಕೆ? | ಭ್ರಮರಾಂಬಿಕೆ, ಕಟೀಲು ದೇವಿಯ ಕಥೆ), description with sources from research.md, chapters. Last card: "Story scenes made with AI. Voice: AI audio." YouTube AI label on. Playlist PLN2JDgqxqZ8A. Praveen may send his own photos of the river, bridge and temple from outside for the opening and ending.

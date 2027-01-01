@@ -1,7 +1,5 @@
 # Kateel pictures (Porter, creative.generate)
-- Done 34 of 40. Left: 17, 21, 23, 27, 39, 40.
-- January free credits ran out 1 Jan 2027 (13 pictures). Next refill 1 Feb 2027 UTC. Nothing was bought.
-- The 6 left: Praveen can make them in ChatGPT or Gemini with the prompts below. Attach 13.jpg for 17, and 25.jpg for 21, 23 and 27.
+- Done 40 of 40. The last 6 (17, 21, 23, 27, 39, 40) came from Praveen, 1 Jan 2027.
 - Faces: job 8a2ceb36 (13, Jabali + Nandini) and 6c4c3332 (25, Arunasura). Job ids in jobs.txt.
 - Crop when building: 19 (pipe at left edge), 20 (modern-looking clothes at left edge), 36 (dark border).
 
