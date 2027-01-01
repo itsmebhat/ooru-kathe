@@ -14,6 +14,7 @@
 - His golden rule: the screen changes at least every 3 seconds. All cuts for the full video are in `cutlist.md` (made by `edit/fullplan.py`), longest 3.0 s.
 - All 40 pictures are in (6 from Praveen, 1 Jan 2027). 27: crop out the modern shoes.
 - Full rough cut built 1 Jan 2027: `rough_cut.mp4` (7:30), subtitles `subtitles_kn.srt`. Build in `edit/`: `film.py`, `sound.py`, `assemble.py out.mp4 1480` (a bigger kbit number gives a sharper file for YouTube). Framings in `crops.py`, picture per line in `fullplan.py`.
+- Vertical teaser (59 s): `teaser.mp4`, `teaser_cover.jpg`, `teaser_caption.md`. Build: `edit/teaser.py`, plan in `edit/teaser_plan.py`.
 - Waiting for Praveen's notes on the rough cut. Then: final file, thumbnail, title, description, chapters.
 
 ## Later
