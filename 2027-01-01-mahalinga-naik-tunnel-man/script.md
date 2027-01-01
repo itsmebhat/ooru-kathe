@@ -1,5 +1,5 @@
 # Tunnel Man: Amai Mahalinga Naik (Adyanadka)
-Status: draft v1, 1 Jan 2027. Waiting for Praveen's OK.
+Status: v2, 1 Jan 2027. Hook 1 chosen by Praveen, welcome line after the hook. Current text is voice_text.txt; the text below is v1.
 
 Five tunnels. Five times, NO water. And people laughed at him.
 Then came the sixth one. And later, a Padma Shri.
