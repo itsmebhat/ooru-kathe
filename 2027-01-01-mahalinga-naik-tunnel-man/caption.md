@@ -1,5 +1,5 @@
 # Tunnel Man: caption
-Status: ready, 1 Jan 2027. Praveen uploads (planned 4 pm). Not posted yet.
+Status: posted by Praveen on Instagram, 1 Jan 2027, 4:10 pm (id 18142259482631198).
 
 They called him MAD for digging inside a hill. Then came the Padma Shri 🏅
 
