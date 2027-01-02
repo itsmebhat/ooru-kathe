@@ -1,6 +1,6 @@
-# Teaser caption (Instagram / Facebook), draft 1 Jan 2027, not posted
+# Teaser caption (Instagram / Facebook)
 
-59 s, cut from the film: `python3 edit/teaser.py`. Full video is live: https://youtu.be/dO0H5NlGFdk (put it in the first comment on Facebook). Teaser not posted yet, needs Praveen's OK.
+59 s, cut from the film: `python3 edit/teaser.py`. Full video is live: https://youtu.be/dO0H5NlGFdk (put it in the first comment on Facebook). Posted 2 Jan 2027 on Praveen's request. Instagram 12:28 pm: https://www.instagram.com/reel/DhryVooxxIP/ | Facebook 12:27 pm: https://www.facebook.com/reel/1439542611377419/ . Not on YouTube Shorts.
 
 ```
 🐝 ಇಷ್ಟು ದೊಡ್ಡ ದೇವಿಗೆ, ಸಣ್ಣ ದುಂಬಿಯ ಹೆಸರು ಯಾಕೆ?
