@@ -1,23 +1,23 @@
 # Caption (Instagram / Facebook)
 
-🧵 Shetty and Shettigar. Same word inside. Two DIFFERENT stories.
+🧵 SHETTIGAR. Shetty has the same word inside. But the story is DIFFERENT 👀
 
-📍 One theory: Shettigar began as a title for a weaver community's leader, the one who advises ten.
-📍 A local story says the rulers of Barkur called weavers here about 700 years ago to make sacred cloth.
-🏅 2016: the Udupi saree gets its GI tag.
-😮 2018: only 45 weavers left in two districts. After a revival effort, it grew to 72.
+📖 A 1909 book says one weaver community here called its chief "Settigar", the Setti who advises ten. One theory is the surname came from there
+📍 A local story says Barkur's rulers called weavers here about 700 years ago, to make sacred cloth
+🏅 2016: Udupi saree got its GI tag
+😮 2018: only 45 weavers left in two districts. Then people came back to the loom, and it became 72
 
-Does your ajji have an Udupi saree? Yes / No 👇
+Is there an old Udupi saree in your ajji's cupboard? Yes / No 👇
 
-Share this with your Shettigar friends 📲
+Send this to your Shettigar friend 📲
 
 Follow @oorukathe for more ooru kathegalu ❤️
 
-Voice: AI audio. Sources: Thurston (1909), Udupi District Gazetteer (2012), Kadike Trust, The South First. Images marked Illustration.
+Voice: AI audio. All pictures are illustrations. Sources: Thurston (1909), Udupi District Gazetteer (2012), Kadike Trust, The South First.
 
 #Shettigar #UdupiSaree #Udupi #Tulunadu
 
-Shettigar surname meaning Padmashali weavers Udupi saree handloom Barkur Tulunadu history
+Shettigar surname meaning weavers Udupi saree handloom Barkur Tulunadu history
 
 ## Pinned comment
 Who still has ajji's Udupi saree at home? Tell us its colour 👇
@@ -26,4 +26,4 @@ Who still has ajji's Udupi saree at home? Tell us its colour 👇
 Shettigar: the weavers behind the Udupi saree #shorts
 
 ## Status
-Not shared. Waiting for ElevenLabs audio.
+Given to Praveen 2 Jan 2027, he uploads. Close-up cuts added (punchin.py). Thurston 1909 line checked: chief headman "Settigar, or the Setti who advises the ten" (archive.org in.ernet.dli.2015.532571).
