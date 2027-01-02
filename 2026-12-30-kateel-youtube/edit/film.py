@@ -2,7 +2,7 @@
 import os,sys,subprocess as sp,numpy as np,cv2
 from fullplan import full,END as VEND
 from crops import shots
-SHOTS=shots(full(),VEND,3); END=VEND+3.0   # last 3 s: the card
+SHOTS=shots(full(),VEND,3); END=VEND+12.0   # last 12 s: the end card, room for a YouTube end screen
 H=os.path.dirname(os.path.abspath(__file__)); WK=os.environ.get('WK','/tmp/kf'); W,Hh,FPS=1920,804,24; DA=os.environ.get('DA','/tmp/k/da.onnx'); cv2.setNumThreads(1)
 fr=lambda t:round(t*FPS); YY,XX=np.mgrid[0:Hh,0:W].astype(np.float32)
 def crop(a,c):

@@ -51,4 +51,6 @@ def shots(S,END,CARD):
         if k==o[-1][0] and c==o[-1][2]: used[k]+=1; c=cr[(u+1)%len(cr)]
         if k=='20' and t<100: fx='f' # drought time: no extra rain
         d=(-1)**i; o.append([k,t,c,(d*(22 if c[2]<1.3 else 16),0,(.055 if c[2]<1.3 else .045)*(1 if i%3 else -1)),fx])
-    o.append(['05',END,(.50,.50,1),(14,0,.03),'rmk']); return o
+    o.append(['05',END,(.50,.50,1),(14,0,.03),'rmk'])
+    # 12 s end card: the picture behind still changes every 3 s
+    o+=[['18',END+3,(.33,.48,1.9),(-14,0,.03),'vmk'],['06',END+6,(.50,.43,1),(14,0,.03),'dwk'],['40',END+9,(.50,.50,1),(-14,0,.03),'mwk']]; return o
