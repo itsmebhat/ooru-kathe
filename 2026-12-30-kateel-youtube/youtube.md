@@ -1,6 +1,7 @@
 # YouTube upload
 
-Status: NOT uploaded yet. 2 Jan 2027: Zapier upload refused 4 times (429) and Composio's YouTube quota was used up. Retry set for 1:41 pm IST. Check the channel first, Praveen may upload it himself. Zapier connection "YouTube #2" (@oorukathe). The default Zapier one is the personal channel, never use it.
+Status: LIVE, public 2 Jan 2027: https://www.youtube.com/watch?v=dO0H5NlGFdk (AI label on, Kannada subtitles, thumbnail, in playlist PLN2JDgqxqZ8A). Do not upload again. Left: clickable end screen from 7:27 (only in YouTube Studio).
+How it was uploaded: Zapier "YouTube #2" (@oorukathe). The Upload Video action gave 429, so: raw POST to /upload/youtube/v3/videos?uploadType=resumable, then `curl -X PUT --upload-file` to the returned `location`. Same for captions. Never use the default Zapier connection, it is the personal channel.
 Files: final.mp4 (HEVC, 7:39, last 12 s are the end card from 7:26.8), thumbnail.jpg, subtitles_kn.srt. Title, description and tags: youtube.json. Chapters: chapters.txt.
 
 ## Title

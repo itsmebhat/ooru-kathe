@@ -1,6 +1,6 @@
 # Teaser caption (Instagram / Facebook), draft 1 Jan 2027, not posted
 
-59 s, cut from the film: `python3 edit/teaser.py`. Post only after the full video is live on YouTube. Needs Praveen's OK.
+59 s, cut from the film: `python3 edit/teaser.py`. Full video is live: https://youtu.be/dO0H5NlGFdk (put it in the first comment on Facebook). Teaser not posted yet, needs Praveen's OK.
 
 ```
 🐝 ಇಷ್ಟು ದೊಡ್ಡ ದೇವಿಗೆ, ಸಣ್ಣ ದುಂಬಿಯ ಹೆಸರು ಯಾಕೆ?
