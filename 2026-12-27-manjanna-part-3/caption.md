@@ -25,4 +25,5 @@ Who still owes you money? Tag him, Manjanne is coming 😂👇
 Agoli Manjanna Part 3: hay outside, rice inside #shorts
 
 ## Status
+Posted by Praveen on Instagram 2 Jan 2027, 4:04 pm IST (id 17935217370440141).
 Given to Praveen 2 Jan 2027, he uploads. Close-up cuts added (punchin.py), name put on the cover.

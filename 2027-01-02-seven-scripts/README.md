@@ -12,4 +12,4 @@ Saved by Praveen 2 Jan 2027, 14:52, "will do next". Suggested order: 6, 1, 3, 2,
 | 6 | 6-house-never-locked.txt | Ashwini Jain, The Many Facets of Guttumanes of Tulunadu, Sahapedia | None big. Do not show a real family's daiva room without permission |
 | 7 | 7-jumadi-names.txt | Wikipedia (Jumadi), ThePrint excerpt on bhuta masks (androgynous), Tubingen Tulu Manuscript intro via the PDF | Name meanings (Sarala) with someone who worships Jumadi |
 
-Rules: no joke on a daiva or worship, no real daiva photo used for a different daiva, AI pictures marked as illustration.
+Write years in words, the voice may read digits in Kannada. Rules: no joke on a daiva or worship, no real daiva photo used for a different daiva, AI pictures marked as illustration.
