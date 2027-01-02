@@ -1,6 +1,6 @@
 # Seven scripts from the Dubai lecture PDF (drafts, 2 Jan 2027)
 
-Waiting for Praveen's approval. Text is ElevenLabs format. Once approved, each gets its own reel folder.
+Saved by Praveen 2 Jan 2027, 14:52, "will do next". Suggested order: 6, 1, 3, 2, 7, 5. Script 4 on hold. No image prompts yet. Text is ElevenLabs format. Once approved, each gets its own reel folder.
 
 | # | File | Main sources | Check before recording |
 |---|---|---|---|
