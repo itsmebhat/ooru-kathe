@@ -26,4 +26,5 @@ Who still has ajji's Udupi saree at home? Tell us its colour 👇
 Shettigar: the weavers behind the Udupi saree #shorts
 
 ## Status
+Posted by Praveen on Instagram 2 Jan 2027, 7:57 am: https://www.instagram.com/reel/DhrTHejMg7q/ (id 18087054587737572). Facebook: https://www.facebook.com/reel/4722511387968070/
 Given to Praveen 2 Jan 2027, he uploads. Close-up cuts added (punchin.py). Thurston 1909 line checked: chief headman "Settigar, or the Setti who advises the ten" (archive.org in.ernet.dli.2015.532571).
